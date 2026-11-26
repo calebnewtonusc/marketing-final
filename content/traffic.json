@@ -108,7 +108,12 @@
       },
       {
         "q": "Which audience does Meta's AI build by analyzing the traits of your top converters and finding similar people?",
-        "o": ["Core", "Custom", "Lookalike", "Saved"],
+        "o": [
+          "Core",
+          "Custom",
+          "Lookalike",
+          "Saved"
+        ],
         "a": 2,
         "e": "Lookalike Audiences are new users who resemble your best customers, built by Meta's AI using your Custom Audience as a seed (W11S22 p24)."
       },
@@ -192,7 +197,7 @@
       },
       {
         "h": "Case study: ClarityBridge",
-        "body": "ClarityBridge (ACAD 182, Fall 2024) got 7 leads from an ad-spend run, 9 from friends and family, and 42 leads plus 1 purchase from zero ad spend. Their zero-budget numbers: 8,686 impressions, 149 link clicks, 6.32% CTR, 28.19% lead conversion rate, $0 cost per lead, validated. Their full Facebook ad set: 549 clicks, 6.32% CTR but 0.90% lead conversion, $17.93 per lead, not validated.",
+        "body": "ClarityBridge (ACAD 182, Fall 2024) got 7 leads from an ad-spend run, 9 from friends and family, and 42 leads plus 1 purchase from zero ad spend. Their zero-budget numbers: 149 link clicks, 28.19% lead conversion rate, $0 cost per lead, validated. Their full Facebook ad set: 549 clicks, 6.32% CTR but 0.90% lead conversion, $17.93 per lead, not validated.",
         "cite": "W12S24 p23-25"
       },
       {
@@ -274,7 +279,12 @@
       },
       {
         "q": "ClarityBridge's zero ad spend run got 42 leads from 149 link clicks. What was its lead conversion rate, rounded?",
-        "o": ["3.5%", "6.3%", "28.2%", "42%"],
+        "o": [
+          "3.5%",
+          "6.3%",
+          "28.2%",
+          "42%"
+        ],
         "a": 2,
         "e": "42 / 149 x 100 = 28.19%, which matches the 28.19% L-CR on Swain's slide (W12S24 p24)."
       },
@@ -309,7 +319,7 @@
       },
       {
         "front": "ClarityBridge zero-budget result",
-        "back": "42 leads + 1 purchase, 149 clicks, 6.32% CTR, 28.19% L-CR, $0 CPL, validated. FB ads: 0.90% L-CR, $17.93 CPL. (W12S24 p23-25)"
+        "back": "42 leads + 1 purchase, 149 clicks, 28.19% L-CR, $0 CPL, validated. FB ads: 0.90% L-CR, $17.93 CPL. (W12S24 p23-25)"
       }
     ],
     "scenario": "What are zero budget traffic strategies? Why do they matter for validating a product? How would a product lead at a student startup with no marketing budget get 100+ real target-audience clicks to its landing page in two weeks, and how would they know which channel worked?"
@@ -352,7 +362,7 @@
       },
       {
         "h": "A27 note and a real example",
-        "body": "You are not required to measure CTR for A27 Zero Budget Traffic, but Swain shows how to calculate it. In the ClarityBridge case, the zero-budget run had 149 link clicks on 8,686 impressions for a 6.32% CTR, with an ideal rate key of CTR > 3%.",
+        "body": "You are not required to measure CTR for A27 Zero Budget Traffic, but Swain shows how to calculate it. Careful with the ClarityBridge slide: its zero-budget column repeats the paid ad set's 8,686 impressions and 6.32% CTR (549 / 8,686). 149 clicks on 8,686 impressions would be 1.72%. The number to trust there is lead conversion: 42 / 149 = 28.19%. The slide's ideal rate key is CTR > 3%, L-CR > 20%.",
         "cite": "W13S25 p11; W12S24 p24"
       }
     ],
@@ -417,7 +427,12 @@
       },
       {
         "q": "An Instagram post gets 2,400 impressions and 60 link clicks. What is the CTR?",
-        "o": ["0.4%", "2.5%", "4.0%", "25%"],
+        "o": [
+          "0.4%",
+          "2.5%",
+          "4.0%",
+          "25%"
+        ],
         "a": 1,
         "e": "60 / 2,400 x 100 = 2.5%, which is High (2% to 2.9%) and above the 2% line where creative usually resonates (W13S25 p11-12)."
       },
@@ -487,12 +502,12 @@
       },
       {
         "h": "Benchmark tiers",
-        "body": "CVR benchmarks for landing page validation: 20 to 40%+ CVR = High, validated, strong market signal. 11 to 19% CVR = Medium, promising but not validated. 0 to 10% CVR = Needs Revision, not validated. 20% or more is the Validation Threshold.",
+        "body": "CVR benchmarks for landing page validation: 20 to 40%+ CVR = High, validated, strong market signal. 11 to 19% CVR = Medium, promising but not validated. 0 to 10% CVR = Needs Revision, not validated. 20% or more is the Validation Threshold. Use the W13S25 tiers: exactly 10% is still Needs Revision. Anything under 20% is not validated.",
         "cite": "W13S25 p14"
       },
       {
         "h": "What the tiers mean (W11 version)",
-        "body": "High 20% to 40%+: strong signal of user intent, clear product-audience fit. Medium 11 to 19%: moderate intent, message and landing page work but could improve clarity or incentive. Needs Revision under 10%: weak intent, likely landing page friction or offer mismatch. High CVR = \"People don't just click, they care enough to sign up.\"",
+        "body": "High 20% to 40%+: strong signal of user intent, clear product-audience fit. Medium 11 to 19%: moderate intent, message and landing page work but could improve clarity or incentive. Needs Revision 10% or below: weak intent, likely landing page friction or offer mismatch. High CVR = \"People don't just click, they care enough to sign up.\"",
         "cite": "W11S22 p27"
       },
       {
@@ -508,7 +523,7 @@
     ],
     "what": "CVR, Conversion Rate, is the percentage of landing page visitors who complete the page's goal, such as giving an authentic email address: CVR = Conversions / Clicks x 100. It measures intent, reflecting trust and motivation.",
     "why": "CVR is Swain's validation test for the landing page. 20 to 40%+ is High and validated, 11 to 19% is Medium and promising but not validated, 0 to 10% Needs Revision; 20% is the validation threshold used in early-stage startup validation and YC-style smoke tests.",
-    "how": "Track clicks per source with Bitly or UTM links, count authentic emails, and divide: 350 emails on 1,750 clicks = 20%. A product lead compares against the 20% threshold to decide pursue or pivot, and reads CVR with CTR: CVR above 20% with low CTR means the page works but the ad targeting is off, while CVR under 10% with high CTR means fix the page or value prop.",
+    "how": "Track clicks per source with Bitly or UTM links, count authentic emails, and divide: 350 emails on 1,750 clicks = 20%. A product lead compares against the 20% threshold to decide pursue or pivot, and reads CVR with CTR: CVR above 20% with low CTR means the page works but the ad targeting is off, while CVR 10% or below with high CTR means fix the page or value prop.",
     "keyPoints": [
       {
         "part": "what",

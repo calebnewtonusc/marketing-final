@@ -382,12 +382,12 @@
         "q": "Someone has visited your pricing page three times but hasn't bought. Which ad fits them best?",
         "o": [
           "TOFU entertainment video",
-          "MOFU explainer",
+          "TOFU broad video that educates or entertains",
           "BOFU urgent offer with proof",
           "No ad"
         ],
         "a": 2,
-        "e": "Revisiting a pricing page signals product aware; BOFU targets Product Aware and Most Aware hot leads with urgency, proof, and offers (W11S21 p33, p38)."
+        "e": "Revisiting a pricing page signals product aware and ready to act. BOFU targets hot leads, people ready to take action, with urgency, proof and offers (W11S21 p33, p38). MOFU also includes Product Aware (p36), but its goal is trust, not the sale."
       },
       {
         "q": "What is the goal of a MOFU ad?",

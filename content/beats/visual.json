@@ -44,6 +44,18 @@
         "cite": "W8S16 p22-30"
       },
       {
+        "h": "Vanishing point",
+        "t": "Our eyes go to a <b>vanishing point</b>, since it's pleasing to look where we're going. Put the subject AT it for high intensity.",
+        "fig": "vanishingPoint",
+        "cite": "W8S16 p24-25"
+      },
+      {
+        "h": "The Shining",
+        "t": "The hallway lines pull you to the vanishing point, and you can't see what's ahead of the kid. That's why it feels so intense.",
+        "fig": "vanishingPoint",
+        "cite": "W8S16 p26"
+      },
+      {
         "h": "Types of space",
         "t": "<b>Flat space</b> (Grand Budapest Hotel) = high affinity. <b>Deep space</b> (Inception) = very high contrast. Ambiguous space has no clear depth, so it feels uncertain.",
         "fig": "contrastAffinity",
@@ -59,7 +71,7 @@
         "h": "Tone",
         "t": "<b>Tone</b> is brightness, from black to white. You control it with art direction, lighting, and exposure.",
         "fig": "sevenPillars",
-        "cite": "W8S16 p37"
+        "cite": "W8S16 p50"
       },
       {
         "h": "The Shootout",
@@ -92,6 +104,10 @@
       {
         "t": "Flat space = affinity (Grand Budapest), deep space = contrast (Inception). Don't flip them.",
         "cite": "W8S16 p31-32"
+      },
+      {
+        "t": "Swain lists 'Basic Visual Elements' as its own exam item. It's these same 7 components: space, line, shape, tone, color, movement, rhythm.",
+        "cite": "W8S16 p19"
       }
     ],
     "say": {
@@ -111,7 +127,7 @@
       "intensity": "How strongly the viewer reacts to what they see.",
       "space": "The depth of a scene, how it shows up flat on screen, and the screen's shape.",
       "depth cues": "Tricks that make a flat image look deep, like a vanishing point or focus.",
-      "vanishing point": "The spot where lines meet in the distance. Eyes get pulled to it.",
+      "vanishing point": "the spot where parallel lines seem to meet in the distance, like train tracks",
       "flat space": "An image with little depth. High affinity, like The Grand Budapest Hotel.",
       "deep space": "An image with strong depth. Very high contrast, like Inception.",
       "line": "Edges made by tonal contrast. The most important pillar, it steers attention.",
@@ -158,6 +174,12 @@
         "cite": "W8S16 p31-32"
       },
       {
+        "h": "Limited space",
+        "t": "<b>Limited space</b> mixes deep and flat cues with surface divisions. That DECREASES contrast and INCREASES affinity: calmer, more controlled.",
+        "fig": "contrastAffinity",
+        "cite": "W8S16 p33"
+      },
+      {
         "h": "Line example",
         "t": "<b>Diagonal</b> lines break our world of verticals and horizontals, even the screen's edges. So they're high contrast and grab the eye. Verticals feel orderly.",
         "fig": "lineDiag",
@@ -167,7 +189,7 @@
         "h": "Tone example",
         "t": "With tone, whichever image has the bigger gap between bright and dark is the higher contrast one.",
         "fig": "contrastAffinity",
-        "cite": "W8S16 p41"
+        "cite": "W8S16 p51-52"
       },
       {
         "h": "Swain's button",
@@ -218,7 +240,8 @@
       "affinity": "Things look alike or harmonious. Lowers intensity, feels calm and predictable.",
       "attention": "Where the viewer's eye naturally goes first.",
       "visual intensity": "How strongly the viewer reacts to what they see.",
-      "diagonal": "A tilted line. Breaks the vertical and horizontal order, so it's high contrast."
+      "diagonal": "A tilted line. Breaks the vertical and horizontal order, so it's high contrast.",
+      "limited space": "a frame that mixes deep and flat cues, split into sections, so it feels controlled and calm"
     }
   },
   "linear-motif": {
@@ -351,9 +374,15 @@
       },
       {
         "h": "Hue and brands",
-        "t": "Red = energy, passion (Red Bull, Ferrari). Blue = trust, calm (Chase, PayPal). Green = growth, health (Acorns). Black = luxury (Chanel, Nike).",
+        "t": "Red = energy, passion (Red Bull, Ferrari). Blue = trust, calm (Chase, PayPal). Green = growth, health (Acorns). Black = luxury and strength (Chanel, Nike).",
         "fig": "colorWheel",
         "cite": "W9S18 p14"
+      },
+      {
+        "h": "The rest of the hue map",
+        "t": "Orange = warm, fun (Home Depot). Yellow = joy, attention (McDonald's). Purple = luxury, romance (Cadbury). Pink = optimism (Lyft). Brown = trust, earthy (UPS). White = clean, science (Apple).",
+        "fig": "colorWheel",
+        "cite": "W9S18 p15-33"
       },
       {
         "h": "Brightness",

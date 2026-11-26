@@ -1,719 +1,731 @@
 {
- "f-big-picture": {
-  "title": "Start here: what this whole course is doing",
-  "cite": "W1S1, W3S6, W4S8",
-  "beats": [
-   {
-    "h": "Launching is a gamble",
-    "t": "Launching a product is hard and expensive. Only 22% of crowdfunding campaigns succeed, and just 1.8% hit $100K.",
-    "fig": null,
-    "cite": "W1S1 p7, p25, p27"
-   },
-   {
-    "h": "The fix",
-    "t": "LaunchBoom had a 100% success rate. Their secret: ALWAYS <b>validate</b> first, with data.",
-    "fig": "validationLoop",
-    "cite": "W1S1 p30, p31"
-   },
-   {
-    "h": "Why test small",
-    "t": "A test setting gets you validation data with the least effort, time and money, before the expensive part.",
-    "fig": "validationLoop",
-    "cite": "W4S8 p33"
-   },
-   {
-    "h": "Step 1: talk to people",
-    "t": "<b>Qualitative validation</b> comes first: real conversations with target customers, using the <b>Mom Test</b> so you avoid fake yeses.",
-    "fig": "momTest",
-    "cite": "W3S6 p8, p9"
-   },
-   {
-    "h": "Step 2: measure people",
-    "t": "<b>Quantitative validation</b> comes next: a numbers test in three parts. Traffic, then conversion, then a dashboard.",
-    "fig": "validationLoop",
-    "cite": "W4S8 p33, p36"
-   },
-   {
-    "h": "Traffic",
-    "t": "<b>Traffic</b> = getting eyes on your idea, through online ads or social media posts.",
-    "fig": "fbAd",
-    "cite": "W4S8 p36"
-   },
-   {
-    "h": "Conversion",
-    "t": "<b>Conversion</b> = a landing page turns visitors into email <b>leads</b>, then into paid <b>reservations</b> (pre-sales).",
-    "fig": "landingPage",
-    "cite": "W4S8 p36, p37"
-   },
-   {
-    "h": "Validation",
-    "t": "The dashboard gives an objective read on whether the business makes money. Views, clicks, leads, reservations: that's the funnel.",
-    "fig": "funnelShape",
-    "cite": "W4S8 p36, p46"
-   },
-   {
-    "h": "Then decide",
-    "t": "Numbers say no? Pivot or kill. Numbers say yes? Spend on marketing. Goal: $1 of marketing brings back $3+.",
-    "fig": "adMath",
-    "cite": "W4S8 p35"
-   },
-   {
-    "h": "Your project: Kyber",
-    "t": "Kyber splits group chat costs inside iMessage for college friend groups. Same path: interviews, then ads to a landing page, then a dashboard.",
-    "fig": "validationLoop",
-    "cite": "W4S8 p36"
-   }
-  ],
-  "traps": [
-   {
-    "t": "Qualitative = interviews and stories. Quantitative = numbers from the traffic, conversion, dashboard test. The course does both, interviews first.",
-    "cite": "W3S6 p8; W4S8 p36"
-   },
-   {
-    "t": "A lead gives you an email; a reservation gives you money. Reservations are better, more actionable data.",
-    "cite": "W4S8 p40, p42"
-   },
-   {
-    "t": "A landing page alone isn't validation: the dashboard numbers decide pivot, kill, or spend.",
-    "cite": "W4S8 p35, p36"
-   }
-  ],
-  "say": {
-   "what": "Validation = proving demand with data before building: Mom Test interviews, then a traffic, conversion, dashboard test.",
-   "why": "Launching is expensive and most crowdfunding fails; LaunchBoom always validated first and hit 100%.",
-   "how": "Interview customers, run ads or posts to a landing page, count leads and reservations, then pivot, kill, or spend."
-  },
-  "gloss": {
-   "validate": "Prove real people want your idea, using data, before spending big to build or launch it.",
-   "qualitative validation": "Checking an idea through real conversations with target customers. Stories and evidence, not numbers.",
-   "mom test": "Seven rules for customer interviews that get real facts instead of polite, fake yeses.",
-   "quantitative validation": "Checking an idea with numbers from a small test: traffic, conversion, dashboard.",
-   "traffic": "People you bring to your idea, through online ads or social media posts.",
-   "conversion": "Turning a visitor into a lead or a paying reservation on your landing page.",
-   "leads": "People who give you their email address.",
-   "reservations": "People who pay you money upfront to hold a spot for the product."
-  },
-  "drills": [
-   {
-    "q": "What's the RIGHT order for validating an idea in this course?",
-    "o": [
-     "Build it, launch it, then ask people",
-     "Mom Test interviews, then a traffic, conversion, dashboard test",
-     "Run ads first, then interview whoever clicked",
-     "Raise money, then validate"
+  "f-big-picture": {
+    "title": "Start here: what this whole course is doing",
+    "cite": "W1S1, W3S6, W4S8",
+    "beats": [
+      {
+        "h": "Launching is a gamble",
+        "t": "Launching a product is hard and expensive. Only 22% of crowdfunding campaigns succeed, and just 1.8% hit $100K.",
+        "fig": null,
+        "cite": "W1S1 p7, p25, p27"
+      },
+      {
+        "h": "The fix",
+        "t": "LaunchBoom had a 100% success rate. Their secret: ALWAYS <b>validate</b> first, with data.",
+        "fig": "validationLoop",
+        "cite": "W1S1 p30, p31"
+      },
+      {
+        "h": "Why test small",
+        "t": "A test setting gets you validation data with the least effort, time and money, before the expensive part.",
+        "fig": "validationLoop",
+        "cite": "W4S8 p33"
+      },
+      {
+        "h": "Step 1: talk to people",
+        "t": "<b>Qualitative validation</b> comes first: real conversations with target customers, using the <b>Mom Test</b> so you avoid fake yeses.",
+        "fig": "momTest",
+        "cite": "W3S6 p8, p9"
+      },
+      {
+        "h": "Step 2: measure people",
+        "t": "<b>Quantitative validation</b> comes next: a numbers test in three parts. Traffic, then conversion, then a dashboard.",
+        "fig": "validationLoop",
+        "cite": "W4S8 p33, p36"
+      },
+      {
+        "h": "Traffic",
+        "t": "<b>Traffic</b> = getting eyes on your idea, through online ads or social media posts.",
+        "fig": "fbAd",
+        "cite": "W4S8 p36"
+      },
+      {
+        "h": "Conversion",
+        "t": "<b>Conversion</b> = a landing page turns visitors into email <b>leads</b>, then into paid <b>reservations</b> (pre-sales).",
+        "fig": "landingPage",
+        "cite": "W4S8 p36, p37"
+      },
+      {
+        "h": "Validation",
+        "t": "The dashboard gives an objective read on whether the business makes money. Views, clicks, leads, reservations: that's the funnel.",
+        "fig": "funnelShape",
+        "cite": "W4S8 p36, p46"
+      },
+      {
+        "h": "Then decide",
+        "t": "Numbers say no? Pivot or kill. Numbers say yes? Spend on marketing. Goal: $1 of marketing brings back $3+.",
+        "fig": "adMath",
+        "cite": "W4S8 p35"
+      },
+      {
+        "h": "Your project: Kyber",
+        "t": "Kyber splits group chat costs inside iMessage for college friend groups. Same path: interviews, then ads to a landing page, then a dashboard.",
+        "fig": "validationLoop",
+        "cite": "W4S8 p36"
+      }
     ],
-    "a": 1,
-    "e": "Qualitative validation first (W3S6 p8), then the quantitative test: Traffic, Conversion, Validation (W4S8 p36)."
-   },
-   {
-    "q": "Your test numbers show the business won't work. What does Swain say to do?",
-    "o": [
-     "Spend more on ads",
-     "Pivot or kill",
-     "Launch anyway",
-     "Collect more emails"
+    "traps": [
+      {
+        "t": "Qualitative = interviews and stories. Quantitative = numbers from the traffic, conversion, dashboard test. The course does both, interviews first.",
+        "cite": "W3S6 p8; W4S8 p36"
+      },
+      {
+        "t": "A lead gives you an email; a reservation gives you money. Reservations are better, more actionable data.",
+        "cite": "W4S8 p40, p42"
+      },
+      {
+        "t": "A landing page alone isn't validation: the dashboard numbers decide pivot, kill, or spend.",
+        "cite": "W4S8 p35, p36"
+      }
     ],
-    "a": 1,
-    "e": "If no, pivot or kill. If yes, spend on marketing so $1 yields $3+ (W4S8 p35)."
-   }
-  ]
- },
- "f-mom-test": {
-  "title": "The Mom Test: interviews that don't lie to you",
-  "cite": "W3S6",
-  "beats": [
-   {
-    "h": "What it is",
-    "t": "The <b>Mom Test</b> is a set of rules for customer interviews, so you get real data instead of a <b>false positive</b>.",
-    "fig": "momTest",
-    "cite": "W3S6 p9"
-   },
-   {
-    "h": "Rule 1",
-    "t": "<b>Past behavior</b> over future intent. Ask 'When's the last time you hit this problem? How did you deal with it?'",
-    "fig": "momTest",
-    "cite": "W3S6 p10"
-   },
-   {
-    "h": "Rule 2",
-    "t": "Real needs over opinions. Ask about their biggest challenges and what they've already tried. GET SPECIFIC.",
-    "fig": "momTest",
-    "cite": "W3S6 p11"
-   },
-   {
-    "h": "Rule 3",
-    "t": "Facts, not hypotheticals. NEVER ask 'Would you use this?' Ask what they do right now to solve it.",
-    "fig": "momTest",
-    "cite": "W3S6 p12"
-   },
-   {
-    "h": "Rule 4",
-    "t": "Listen more, talk less. You're there to learn, not pitch. If you're explaining your solution, you're doing it wrong.",
-    "fig": "momTest",
-    "cite": "W3S6 p13"
-   },
-   {
-    "h": "Rule 5",
-    "t": "No <b>leading questions</b>. Not 'What would you pay?' but 'How much have you spent trying to solve this?'",
-    "fig": "momTest",
-    "cite": "W3S6 p14"
-   },
-   {
-    "h": "Rule 6",
-    "t": "Be willing to walk away. Problem too weak? Pick a different audience, iterate the idea, or table it.",
-    "fig": "momTest",
-    "cite": "W3S6 p15"
-   },
-   {
-    "h": "Rule 7",
-    "t": "Close with a next step: 'Who else should I talk to?' or 'Want updates when I launch?'",
-    "fig": "momTest",
-    "cite": "W3S6 p16"
-   },
-   {
-    "h": "Drillmate: the trap",
-    "t": "Contractors eyeballed angles and taped drill bits, said it works fine, then said yes to Drillmate at $50. That yes = false positive.",
-    "fig": "momTest",
-    "cite": "W3S6 p18"
-   },
-   {
-    "h": "Torqly: the real thing",
-    "t": "New audience, airplane and auto mechanics: precise torque dozens of times a day, extremely important, about 3 minutes each. Then yes at $250.",
-    "fig": "momTest",
-    "cite": "W3S6 p19"
-   }
-  ],
-  "traps": [
-   {
-    "t": "'Would you use this?' and 'What would you pay?' are the classic bad questions: hypothetical and leading.",
-    "cite": "W3S6 p12, p14"
-   },
-   {
-    "t": "A yes to buying isn't validation when their past behavior shows no real pain (Drillmate).",
-    "cite": "W3S6 p18"
-   },
-   {
-    "t": "Walking away doesn't only mean quitting: you can change audience or iterate, like Drillmate to Torqly.",
-    "cite": "W3S6 p15, p19"
-   }
-  ],
-  "say": {
-   "what": "Mom Test = 7 interview rules that get past behavior and real needs, not polite opinions about the future.",
-   "why": "Hypothetical yeses are false positives: Drillmate got a yes from people who didn't need it.",
-   "how": "Ask about the last time, what they tried and spent; don't pitch; walk away if weak; ask who else to talk to."
+    "say": {
+      "what": "Validation = proving demand with data before building: Mom Test interviews, then a traffic, conversion, dashboard test.",
+      "why": "Launching is expensive and most crowdfunding fails; LaunchBoom always validated first and hit 100%.",
+      "how": "Interview customers, run ads or posts to a landing page, count leads and reservations, then pivot, kill, or spend."
+    },
+    "gloss": {
+      "validate": "Prove real people want your idea, using data, before spending big to build or launch it.",
+      "qualitative validation": "Checking an idea through real conversations with target customers. Stories and evidence, not numbers.",
+      "mom test": "Seven rules for customer interviews that get real facts instead of polite, fake yeses.",
+      "quantitative validation": "Checking an idea with numbers from a small test: traffic, conversion, dashboard.",
+      "traffic": "People you bring to your idea, through online ads or social media posts.",
+      "conversion": "Turning a visitor into a lead or a paying reservation on your landing page.",
+      "leads": "People who give you their email address.",
+      "reservations": "People who pay you money upfront to hold a spot for the product."
+    },
+    "drills": [
+      {
+        "q": "What's the RIGHT order for validating an idea in this course?",
+        "o": [
+          "Build it, launch it, then ask people",
+          "Mom Test interviews, then a traffic, conversion, dashboard test",
+          "Run ads first, then interview whoever clicked",
+          "Raise money, then validate"
+        ],
+        "a": 1,
+        "e": "Qualitative validation first (W3S6 p8), then the quantitative test: Traffic, Conversion, Validation (W4S8 p36)."
+      },
+      {
+        "q": "Your test numbers show the business won't work. What does Swain say to do?",
+        "o": [
+          "Spend more on ads",
+          "Pivot or kill",
+          "Launch anyway",
+          "Collect more emails"
+        ],
+        "a": 1,
+        "e": "If no, pivot or kill. If yes, spend on marketing so $1 yields $3+ (W4S8 p35)."
+      }
+    ]
   },
-  "gloss": {
-   "mom test": "Seven rules for customer interviews that get real facts instead of polite, fake yeses.",
-   "false positive": "A yes that looks like validation but isn't real, like saying they'd buy just to be nice.",
-   "past behavior": "What someone actually did before. Real evidence, unlike guesses about what they'd do.",
-   "leading questions": "Questions worded to push someone toward the answer you want."
+  "f-mom-test": {
+    "title": "The Mom Test: interviews that don't lie to you",
+    "cite": "W3S6",
+    "beats": [
+      {
+        "h": "What it is",
+        "t": "The <b>Mom Test</b> is a set of rules for customer interviews, so you get real data instead of a <b>false positive</b>.",
+        "fig": "momTest",
+        "cite": "W3S6 p9"
+      },
+      {
+        "h": "Rule 1",
+        "t": "<b>Past behavior</b> over future intent. Ask 'When's the last time you hit this problem? How did you deal with it?'",
+        "fig": "momTest",
+        "cite": "W3S6 p10"
+      },
+      {
+        "h": "Rule 2",
+        "t": "Real needs over opinions. Ask about their biggest challenges and what they've already tried. GET SPECIFIC.",
+        "fig": "momTest",
+        "cite": "W3S6 p11"
+      },
+      {
+        "h": "Rule 3",
+        "t": "Facts, not hypotheticals. NEVER ask 'Would you use this?' Ask what they do right now to solve it.",
+        "fig": "momTest",
+        "cite": "W3S6 p12"
+      },
+      {
+        "h": "Rule 4",
+        "t": "Listen more, talk less. You're there to learn, not pitch. If you're explaining your solution, you're doing it wrong.",
+        "fig": "momTest",
+        "cite": "W3S6 p13"
+      },
+      {
+        "h": "Rule 5",
+        "t": "No <b>leading questions</b>. Not 'What would you pay?' but 'How much have you spent trying to solve this?'",
+        "fig": "momTest",
+        "cite": "W3S6 p14"
+      },
+      {
+        "h": "Rule 6",
+        "t": "Be willing to walk away. Problem too weak? Pick a different audience, iterate the idea, or table it.",
+        "fig": "momTest",
+        "cite": "W3S6 p15"
+      },
+      {
+        "h": "Rule 7",
+        "t": "Close with a next step: 'Who else should I talk to?' or 'Want updates when I launch?'",
+        "fig": "momTest",
+        "cite": "W3S6 p16"
+      },
+      {
+        "h": "Drillmate: the trap",
+        "t": "Contractors eyeballed angles and taped drill bits, said it works fine, then said yes to Drillmate at $50. That yes = false positive.",
+        "fig": "momTest",
+        "cite": "W3S6 p18"
+      },
+      {
+        "h": "Torqly: the real thing",
+        "t": "New audience, airplane and auto mechanics: precise torque dozens of times a day, extremely important, about 3 minutes each. Then yes at $250.",
+        "fig": "momTest",
+        "cite": "W3S6 p19"
+      }
+    ],
+    "traps": [
+      {
+        "t": "'Would you use this?' and 'What would you pay?' are the classic bad questions: hypothetical and leading.",
+        "cite": "W3S6 p12, p14"
+      },
+      {
+        "t": "A yes to buying isn't validation when their past behavior shows no real pain (Drillmate).",
+        "cite": "W3S6 p18"
+      },
+      {
+        "t": "Walking away doesn't only mean quitting: you can change audience or iterate, like Drillmate to Torqly.",
+        "cite": "W3S6 p15, p19"
+      }
+    ],
+    "say": {
+      "what": "Mom Test = 7 interview rules that get past behavior and real needs, not polite opinions about the future.",
+      "why": "Hypothetical yeses are false positives: Drillmate got a yes from people who didn't need it.",
+      "how": "Ask about the last time, what they tried and spent; don't pitch; walk away if weak; ask who else to talk to."
+    },
+    "gloss": {
+      "mom test": "Seven rules for customer interviews that get real facts instead of polite, fake yeses.",
+      "false positive": "A yes that looks like validation but isn't real, like saying they'd buy just to be nice.",
+      "past behavior": "What someone actually did before. Real evidence, unlike guesses about what they'd do.",
+      "leading questions": "Questions worded to push someone toward the answer you want."
+    },
+    "drills": [
+      {
+        "q": "Which question passes the Mom Test?",
+        "o": [
+          "Would you use an app that splits bills?",
+          "Do you think this is a good idea?",
+          "Last time your group split a dinner, how did you collect the money?",
+          "How much would you pay for this?"
+        ],
+        "a": 2,
+        "e": "Rules 1 and 3: ask about past behavior and facts, never 'Would you use this?' (W3S6 p10, p12)."
+      },
+      {
+        "q": "Drillmate's contractors said yes to buying it for $50. Why was that a false positive?",
+        "o": [
+          "The price was too high",
+          "Their past behavior showed they already handled it fine (eyeballing, tape)",
+          "They were airplane mechanics",
+          "They asked who else to talk to"
+        ],
+        "a": 1,
+        "e": "They eyeballed angles and wrapped tape on bits and said it works fine, so the yes was a false positive (W3S6 p18)."
+      }
+    ]
   },
-  "drills": [
-   {
-    "q": "Which question passes the Mom Test?",
-    "o": [
-     "Would you use an app that splits bills?",
-     "Do you think this is a good idea?",
-     "Last time your group split a dinner, how did you collect the money?",
-     "How much would you pay for this?"
+  "f-metrics": {
+    "title": "The metrics vocabulary",
+    "cite": "W4S8",
+    "beats": [
+      {
+        "h": "The customer lifecycle",
+        "t": "Every customer moves through a <b>customer lifecycle</b>: awareness, consideration, conversion, loyalty. Each stage has its own <b>KPIs</b>.",
+        "fig": "funnelShape",
+        "cite": "W4S8 p26, p27"
+      },
+      {
+        "h": "Top two stages",
+        "t": "<b>Awareness</b>: are people finding us? Impressions, visitors, CTR. Consideration: interest beyond a glance? Time on site, bounce rate, waitlists.",
+        "fig": "funnelShape",
+        "cite": "W4S8 p28, p29"
+      },
+      {
+        "h": "Bottom two stages",
+        "t": "Conversion: are they becoming customers? Conversion rate, CAC. Loyalty: are they staying? <b>Retention</b>, repeat purchases, churn.",
+        "fig": "funnelShape",
+        "cite": "W4S8 p30, p31"
+      },
+      {
+        "h": "Impressions and CPM",
+        "t": "An <b>impression</b> = your ad shown once. <b>CPM</b> = cost per 1,000 impressions. Every other ad metric comes from CPM.",
+        "fig": "adMath",
+        "cite": "W4S8 p60"
+      },
+      {
+        "h": "CTR",
+        "t": "<b>CTR</b> (click through rate) = % of impressions that clicked. 80,000 impressions at 4% CTR = 3,200 clicks.",
+        "fig": "ctrCalc",
+        "cite": "W4S8 p66, p85"
+      },
+      {
+        "h": "Landing page and leads",
+        "t": "Clicks land on your <b>landing page</b>. A <b>lead</b> = someone who gives you their email there.",
+        "fig": "landingPage",
+        "cite": "W4S8 p38, p67"
+      },
+      {
+        "h": "CVR",
+        "t": "<b>CVR</b> = conversion rate, the % who take the action. For leads Swain calls it LCR: 3,200 clicks at 25% = 800 leads.",
+        "fig": "cvrCalc",
+        "cite": "W4S8 p62, p68, p87"
+      },
+      {
+        "h": "Reservations",
+        "t": "A <b>reservation</b> = someone who pays upfront. About 30% of reservers end up buying, vs 1 to 8% of leads.",
+        "fig": "funnelShape",
+        "cite": "W4S8 p40, p42, p71"
+      },
+      {
+        "h": "CAC",
+        "t": "<b>CAC</b> = customer acquisition cost. CyberX: $2,000 ÷ 71 reservations = $28.16 per reservation. ÷ 30% = $93.86 CAC. (Slide truncates. Exact: $28.17, about $93.90.)",
+        "fig": "adMath",
+        "cite": "W4S8 p53, p54"
+      },
+      {
+        "h": "The whole funnel",
+        "t": "Spend buys impressions. Impressions become clicks, clicks become leads, leads become reservations. Views, clicks, leads, reservations.",
+        "fig": "funnelShape",
+        "cite": "W4S8 p46"
+      }
     ],
-    "a": 2,
-    "e": "Rules 1 and 3: ask about past behavior and facts, never 'Would you use this?' (W3S6 p10, p12)."
-   },
-   {
-    "q": "Drillmate's contractors said yes to buying it for $50. Why was that a false positive?",
-    "o": [
-     "The price was too high",
-     "Their past behavior showed they already handled it fine (eyeballing, tape)",
-     "They were airplane mechanics",
-     "They asked who else to talk to"
+    "traps": [
+      {
+        "t": "CTR = clicks ÷ impressions (interest in the ad). Lead conversion = leads ÷ clicks (action on the page). Don't swap them.",
+        "cite": "W4S8 p66, p68"
+      },
+      {
+        "t": "CAC isn't spend ÷ reservations. That's CPR. CAC = CPR ÷ 30%, since only about 30% of reservations buy.",
+        "cite": "W4S8 p54"
+      },
+      {
+        "t": "Impressions are awareness KPIs, retention is a loyalty KPI. Know which stage each number belongs to.",
+        "cite": "W4S8 p28, p31"
+      }
     ],
-    "a": 1,
-    "e": "They eyeballed angles and wrapped tape on bits and said it works fine, so the yes was a false positive (W3S6 p18)."
-   }
-  ]
- },
- "f-metrics": {
-  "title": "The metrics vocabulary",
-  "cite": "W4S8",
-  "beats": [
-   {
-    "h": "The customer lifecycle",
-    "t": "Every customer moves through a <b>customer lifecycle</b>: awareness, consideration, conversion, loyalty. Each stage has its own <b>KPIs</b>.",
-    "fig": "funnelShape",
-    "cite": "W4S8 p26, p27"
-   },
-   {
-    "h": "Top two stages",
-    "t": "<b>Awareness</b>: are people finding us? Impressions, visitors, CTR. Consideration: interest beyond a glance? Time on site, bounce rate, waitlists.",
-    "fig": "funnelShape",
-    "cite": "W4S8 p28, p29"
-   },
-   {
-    "h": "Bottom two stages",
-    "t": "Conversion: are they becoming customers? Conversion rate, CAC. Loyalty: are they staying? <b>Retention</b>, repeat purchases, churn.",
-    "fig": "funnelShape",
-    "cite": "W4S8 p30, p31"
-   },
-   {
-    "h": "Impressions and CPM",
-    "t": "An <b>impression</b> = your ad shown once. <b>CPM</b> = cost per 1,000 impressions. Every other ad metric comes from CPM.",
-    "fig": "adMath",
-    "cite": "W4S8 p60"
-   },
-   {
-    "h": "CTR",
-    "t": "<b>CTR</b> (click through rate) = % of impressions that clicked. 80,000 impressions at 4% CTR = 3,200 clicks.",
-    "fig": "ctrCalc",
-    "cite": "W4S8 p66, p85"
-   },
-   {
-    "h": "Landing page and leads",
-    "t": "Clicks land on your <b>landing page</b>. A <b>lead</b> = someone who gives you their email there.",
-    "fig": "landingPage",
-    "cite": "W4S8 p38, p67"
-   },
-   {
-    "h": "CVR",
-    "t": "<b>CVR</b> = conversion rate, the % who take the action. For leads Swain calls it LCR: 3,200 clicks at 25% = 800 leads.",
-    "fig": "cvrCalc",
-    "cite": "W4S8 p62, p68, p87"
-   },
-   {
-    "h": "Reservations",
-    "t": "A <b>reservation</b> = someone who pays upfront. About 30% of reservers end up buying, vs 1 to 8% of leads.",
-    "fig": "funnelShape",
-    "cite": "W4S8 p40, p42, p71"
-   },
-   {
-    "h": "CAC",
-    "t": "<b>CAC</b> = customer acquisition cost. CyberX: $2,000 ÷ 71 reservations = $28.16 per reservation. ÷ 30% = $93.86 CAC.",
-    "fig": "adMath",
-    "cite": "W4S8 p53, p54"
-   },
-   {
-    "h": "The whole funnel",
-    "t": "Spend buys impressions. Impressions become clicks, clicks become leads, leads become reservations. Views, clicks, leads, reservations.",
-    "fig": "funnelShape",
-    "cite": "W4S8 p46"
-   }
-  ],
-  "traps": [
-   {
-    "t": "CTR = clicks ÷ impressions (interest in the ad). Lead conversion = leads ÷ clicks (action on the page). Don't swap them.",
-    "cite": "W4S8 p66, p68"
-   },
-   {
-    "t": "CAC isn't spend ÷ reservations. That's CPR. CAC = CPR ÷ 30%, since only about 30% of reservations buy.",
-    "cite": "W4S8 p54"
-   },
-   {
-    "t": "Impressions are awareness KPIs, retention is a loyalty KPI. Know which stage each number belongs to.",
-    "cite": "W4S8 p28, p31"
-   }
-  ],
-  "say": {
-   "what": "Impressions become clicks (CTR), clicks become leads (CVR), leads become reservations. CPM is the root; CAC is cost per buyer.",
-   "why": "KPIs are the lifeblood of a business: operating the funnel is operating the company.",
-   "how": "Track each lifecycle stage's KPIs, find the weak step, and pull a lever: audience, placement, or ad quality."
+    "say": {
+      "what": "Impressions become clicks (CTR), clicks become leads (CVR), leads become reservations. CPM is the root; CAC is cost per buyer.",
+      "why": "KPIs are the lifeblood of a business: operating the funnel is operating the company.",
+      "how": "Track each lifecycle stage's KPIs, find the weak step, and pull a lever: audience, placement, or ad quality."
+    },
+    "gloss": {
+      "customer lifecycle": "The four stages a customer moves through: awareness, consideration, conversion, loyalty.",
+      "kpis": "Key performance indicators: the few numbers that show whether the business is working.",
+      "awareness": "First lifecycle stage: do people even know you exist?",
+      "retention": "How many customers keep using or buying over time.",
+      "impression": "One time your ad is shown to someone.",
+      "cpm": "Cost per mille: what you pay for 1,000 impressions. The root ad metric.",
+      "ctr": "Click through rate: clicks divided by impressions, as a percent.",
+      "landing page": "The one web page your ad sends people to, built to collect emails and reservations.",
+      "lead": "Someone who gives you their email address.",
+      "cvr": "Conversion rate: the percent of people who take the action you want.",
+      "reservation": "Someone who pays money upfront to hold the product.",
+      "cac": "Customer acquisition cost: what it costs you to win one paying customer."
+    },
+    "drills": [
+      {
+        "q": "Your ad is shown 50,000 times and gets 1,000 clicks. What's the CTR?",
+        "o": [
+          "0.5%",
+          "2%",
+          "5%",
+          "20%"
+        ],
+        "a": 1,
+        "e": "CTR = clicks ÷ impressions = 1,000 ÷ 50,000 = 2% (W4S8 p66)."
+      },
+      {
+        "q": "Which KPI belongs to the LOYALTY stage?",
+        "o": [
+          "Impressions",
+          "Time on site",
+          "Retention rate",
+          "Cost per click"
+        ],
+        "a": 2,
+        "e": "Loyalty asks if people stay: retention, DAU/MAU, repeat purchase, LTV, churn (W4S8 p31)."
+      }
+    ]
   },
-  "gloss": {
-   "customer lifecycle": "The four stages a customer moves through: awareness, consideration, conversion, loyalty.",
-   "kpis": "Key performance indicators: the few numbers that show whether the business is working.",
-   "awareness": "First lifecycle stage: do people even know you exist?",
-   "retention": "How many customers keep using or buying over time.",
-   "impression": "One time your ad is shown to someone.",
-   "cpm": "Cost per mille: what you pay for 1,000 impressions. The root ad metric.",
-   "ctr": "Click through rate: clicks divided by impressions, as a percent.",
-   "landing page": "The one web page your ad sends people to, built to collect emails and reservations.",
-   "lead": "Someone who gives you their email address.",
-   "cvr": "Conversion rate: the percent of people who take the action you want.",
-   "reservation": "Someone who pays money upfront to hold the product.",
-   "cac": "Customer acquisition cost: what it costs you to win one paying customer."
+  "f-diffusion": {
+    "title": "Diffusion of innovation and the beachhead",
+    "cite": "W4S7",
+    "beats": [
+      {
+        "h": "What diffusion is",
+        "t": "<b>Diffusion</b> = a new idea spreading through a social system over time. Adoption follows an <b>S-curve</b>: slow, then rapid, then saturation.",
+        "fig": "diffusion",
+        "cite": "W4S7 p8"
+      },
+      {
+        "h": "Five adopter types",
+        "t": "Five <b>adopter</b> types, in order: innovators, early adopters, early majority, late majority, laggards.",
+        "fig": "diffusion",
+        "cite": "W4S7 p9"
+      },
+      {
+        "h": "The first two",
+        "t": "<b>Innovators</b> are adventurous risk takers. <b>Early adopters</b> are influential role models other people copy.",
+        "fig": "diffusion",
+        "cite": "W4S7 p9"
+      },
+      {
+        "h": "The rest",
+        "t": "Early majority = practical, wait for proof. Late majority = cautious, adopt under pressure. Laggards = resistant, tied to tradition.",
+        "fig": "diffusion",
+        "cite": "W4S7 p9"
+      },
+      {
+        "h": "Two takeaways",
+        "t": "Each adopter type needs a DIFFERENT message. And audience size differs at each stage, like a bell curve.",
+        "fig": "diffusion",
+        "cite": "W4S7 p10, p16"
+      },
+      {
+        "h": "The chasm",
+        "t": "The <b>chasm</b> is the gap between early adopters and the early majority. Many products die right there.",
+        "fig": "diffusion",
+        "cite": "W4S7 p47"
+      },
+      {
+        "h": "Beachhead",
+        "t": "A <b>beachhead</b> is a small, focused <b>niche</b> market you win first, then expand. Facebook started with Harvard, Amazon with books.",
+        "fig": "diffusion",
+        "cite": "W4S7 p44"
+      },
+      {
+        "h": "Why start small",
+        "t": "A beachhead cuts risk and spending, lets you iterate fast, and creates superfans who evangelize for you.",
+        "fig": "diffusion",
+        "cite": "W4S7 p45"
+      },
+      {
+        "h": "Superfans",
+        "t": "<b>Superfans</b>: high pain threshold, already hacking DIY fixes, willing to try new things. Delight them and you're 'default alive.'",
+        "fig": "diffusion",
+        "cite": "W4S7 p46, p48"
+      },
+      {
+        "h": "Kyber's beachhead",
+        "t": "Ask who feels the problem most. For Kyber, maybe college friend groups who already chase each other for money after dinners and trips.",
+        "fig": "diffusion",
+        "cite": "W4S7 p46"
+      }
+    ],
+    "traps": [
+      {
+        "t": "The chasm sits between early adopters and the early majority, not between innovators and early adopters.",
+        "cite": "W4S7 p47"
+      },
+      {
+        "t": "Early adopters are the influencers; the early majority wants proof. They need different messages.",
+        "cite": "W4S7 p9, p10"
+      },
+      {
+        "t": "A beachhead is narrow on purpose: win one niche first, not the whole market.",
+        "cite": "W4S7 p44"
+      }
+    ],
+    "say": {
+      "what": "Diffusion = new ideas spreading on an S-curve through five adopter types. A beachhead is the small niche you win first.",
+      "why": "Each adopter needs a different message, and beachhead superfans cut risk and spread the word.",
+      "how": "Find who feels the problem most, screen for superfans, delight them, then cross the chasm to the early majority."
+    },
+    "gloss": {
+      "diffusion": "How a new idea or product spreads through a group of people over time.",
+      "s-curve": "The adoption shape: slow start, fast middle, then flattening out at saturation.",
+      "adopter": "A type of person sorted by how soon they pick up new things.",
+      "innovators": "The first, most adventurous adopters. They take risks on new things.",
+      "early adopters": "The second group: influential role models that others follow.",
+      "chasm": "The gap between early adopters and the early majority where many products fail.",
+      "beachhead": "A small, focused market you win first before expanding.",
+      "niche": "A narrow, specific group or interest area.",
+      "superfans": "Early users with intense pain who already hack fixes and love trying new things."
+    },
+    "drills": [
+      {
+        "q": "Which adopter group is practical and waits for proof?",
+        "o": [
+          "Innovators",
+          "Early adopters",
+          "Early majority",
+          "Laggards"
+        ],
+        "a": 2,
+        "e": "Early majority: practical, wait for proof (W4S7 p9)."
+      },
+      {
+        "q": "Facebook starting only with Harvard students is an example of:",
+        "o": [
+          "Late majority marketing",
+          "A beachhead",
+          "Skipping the chasm",
+          "Laggard targeting"
+        ],
+        "a": 1,
+        "e": "Beachhead examples: Tesla (EV sports car), Facebook (Harvard students), Amazon (books) (W4S7 p44)."
+      }
+    ]
   },
-  "drills": [
-   {
-    "q": "Your ad is shown 50,000 times and gets 1,000 clicks. What's the CTR?",
-    "o": [
-     "0.5%",
-     "2%",
-     "5%",
-     "20%"
+  "f-brand": {
+    "title": "Brand (CBBE) and social content",
+    "cite": "W5S9, W6S12, W7S13",
+    "beats": [
+      {
+        "h": "Your brand lives in their head",
+        "t": "You don't own your brand; it lives in the consumer's mind. <b>CBBE</b> is a pyramid for shaping it into 'I like this, I want to buy this.'",
+        "fig": "cbbe",
+        "cite": "W5S9 p15"
+      },
+      {
+        "h": "Bottom up",
+        "t": "Four levels, bottom up: salience, then performance and imagery, then judgements and feelings, then resonance. Each builds on the one below.",
+        "fig": "cbbe",
+        "cite": "W5S9 p15, p21"
+      },
+      {
+        "h": "Salience",
+        "t": "<b>Salience</b> = people know you exist. Two parts: the problem you solve, plus your category.",
+        "fig": "cbbe",
+        "cite": "W5S9 p22, p24, p25"
+      },
+      {
+        "h": "Performance and imagery",
+        "t": "<b>Performance</b> = tangible benefits, quality, price, and PODs (how you're different). <b>Imagery</b> = what solving the problem looks and sounds like.",
+        "fig": "cbbe",
+        "cite": "W5S9 p27, p28, p31, p35"
+      },
+      {
+        "h": "Judgements and feelings",
+        "t": "<b>Judgements</b> = opinions, built with testimonials. <b>Feelings</b> = emotions like warmth, fun, excitement, security, social approval, self-respect.",
+        "fig": "cbbe",
+        "cite": "W5S9 p37, p38, p39"
+      },
+      {
+        "h": "Resonance",
+        "t": "<b>Resonance</b> is the top: loyalty, community, advocacy. Customers make the brand part of who they are, like Harley riders.",
+        "fig": "cbbe",
+        "cite": "W5S9 p42, p46"
+      },
+      {
+        "h": "Why social content",
+        "t": "<b>Social artifacts</b> = the posts and videos you make. Reason #1: you need traffic, and social delivers traffic plus test data.",
+        "fig": null,
+        "cite": "W6S12 p14"
+      },
+      {
+        "h": "The algorithm",
+        "t": "The <b>algorithm</b> rewards quality: a small test audience first, then bigger waves if engagement stays strong.",
+        "fig": null,
+        "cite": "W6S12 p18, p23"
+      },
+      {
+        "h": "Quality signals",
+        "t": "Post 1x a day, open with a strong hook so fewer people bounce, hold average watch time over 21 seconds, aim for 10% likes per view.",
+        "fig": null,
+        "cite": "W6S12 p26, p29, p36, p42"
+      },
+      {
+        "h": "Niche and 80/20",
+        "t": "Pick a <b>niche</b>: the intersection of things that interest you. Then <b>80/20</b>: 80% community focused content, 20% product focused.",
+        "fig": null,
+        "cite": "W6S12 p56; W7S13 p14"
+      }
     ],
-    "a": 1,
-    "e": "CTR = clicks ÷ impressions = 1,000 ÷ 50,000 = 2% (W4S8 p66)."
-   },
-   {
-    "q": "Which KPI belongs to the LOYALTY stage?",
-    "o": [
-     "Impressions",
-     "Time on site",
-     "Retention rate",
-     "Cost per click"
+    "traps": [
+      {
+        "t": "You can't skip levels: salience comes first, because nobody has feelings about a brand they don't know exists.",
+        "cite": "W5S9 p15, p26"
+      },
+      {
+        "t": "Judgements are rational opinions; feelings are emotional reactions. Testimonials build judgements.",
+        "cite": "W5S9 p37, p38, p39"
+      },
+      {
+        "t": "80/20 means 80% community content and only 20% product, not the other way around.",
+        "cite": "W7S13 p14"
+      }
     ],
-    "a": 2,
-    "e": "Loyalty asks if people stay: retention, DAU/MAU, repeat purchase, LTV, churn (W4S8 p31)."
-   }
-  ]
- },
- "f-diffusion": {
-  "title": "Diffusion of innovation and the beachhead",
-  "cite": "W4S7",
-  "beats": [
-   {
-    "h": "What diffusion is",
-    "t": "<b>Diffusion</b> = a new idea spreading through a social system over time. Adoption follows an <b>S-curve</b>: slow, then rapid, then saturation.",
-    "fig": "diffusion",
-    "cite": "W4S7 p8"
-   },
-   {
-    "h": "Five adopter types",
-    "t": "Five <b>adopter</b> types, in order: innovators, early adopters, early majority, late majority, laggards.",
-    "fig": "diffusion",
-    "cite": "W4S7 p9"
-   },
-   {
-    "h": "The first two",
-    "t": "<b>Innovators</b> are adventurous risk takers. <b>Early adopters</b> are influential role models other people copy.",
-    "fig": "diffusion",
-    "cite": "W4S7 p9"
-   },
-   {
-    "h": "The rest",
-    "t": "Early majority = practical, wait for proof. Late majority = cautious, adopt under pressure. Laggards = resistant, tied to tradition.",
-    "fig": "diffusion",
-    "cite": "W4S7 p9"
-   },
-   {
-    "h": "Two takeaways",
-    "t": "Each adopter type needs a DIFFERENT message. And audience size differs at each stage, like a bell curve.",
-    "fig": "diffusion",
-    "cite": "W4S7 p10, p16"
-   },
-   {
-    "h": "The chasm",
-    "t": "The <b>chasm</b> is the gap between early adopters and the early majority. Many products die right there.",
-    "fig": "diffusion",
-    "cite": "W4S7 p47"
-   },
-   {
-    "h": "Beachhead",
-    "t": "A <b>beachhead</b> is a small, focused <b>niche</b> market you win first, then expand. Facebook started with Harvard, Amazon with books.",
-    "fig": "diffusion",
-    "cite": "W4S7 p44"
-   },
-   {
-    "h": "Why start small",
-    "t": "A beachhead cuts risk and spending, lets you iterate fast, and creates superfans who evangelize for you.",
-    "fig": "diffusion",
-    "cite": "W4S7 p45"
-   },
-   {
-    "h": "Superfans",
-    "t": "<b>Superfans</b>: high pain threshold, already hacking DIY fixes, willing to try new things. Delight them and you're 'default alive.'",
-    "fig": "diffusion",
-    "cite": "W4S7 p46, p48"
-   },
-   {
-    "h": "Kyber's beachhead",
-    "t": "Ask who feels the problem most. For Kyber, maybe college friend groups who already chase each other for money after dinners and trips.",
-    "fig": "diffusion",
-    "cite": "W4S7 p46"
-   }
-  ],
-  "traps": [
-   {
-    "t": "The chasm sits between early adopters and the early majority, not between innovators and early adopters.",
-    "cite": "W4S7 p47"
-   },
-   {
-    "t": "Early adopters are the influencers; the early majority wants proof. They need different messages.",
-    "cite": "W4S7 p9, p10"
-   },
-   {
-    "t": "A beachhead is narrow on purpose: win one niche first, not the whole market.",
-    "cite": "W4S7 p44"
-   }
-  ],
-  "say": {
-   "what": "Diffusion = new ideas spreading on an S-curve through five adopter types. A beachhead is the small niche you win first.",
-   "why": "Each adopter needs a different message, and beachhead superfans cut risk and spread the word.",
-   "how": "Find who feels the problem most, screen for superfans, delight them, then cross the chasm to the early majority."
+    "say": {
+      "what": "CBBE = salience, performance and imagery, judgements and feelings, resonance. Social = niche posts, 80% community, 20% product.",
+      "why": "Your brand lives in the consumer's mind, and social brings traffic plus test data. The algorithm rewards quality.",
+      "how": "Build bottom up: problem plus category, PODs, imagery, testimonials, community. Post daily in your niche with strong hooks."
+    },
+    "gloss": {
+      "cbbe": "Consumer Based Brand Equity: a four level pyramid for building how people see your brand.",
+      "salience": "Bottom of CBBE: people know you exist, what problem you solve, and your category.",
+      "performance": "What your product tangibly does: benefits, quality, price, and how it's different.",
+      "imagery": "The picture in people's heads of what using your product looks and feels like.",
+      "judgements": "People's rational opinions of your brand, often shaped by testimonials.",
+      "feelings": "People's emotional reactions to your brand, like warmth, fun, or excitement.",
+      "resonance": "Top of CBBE: deep loyalty, community, and the brand becoming part of someone's identity.",
+      "social artifacts": "Social media posts and videos you create to drive traffic and test ideas.",
+      "algorithm": "The platform's system deciding who sees a post, based on engagement.",
+      "niche": "A content space at the intersection of things that interest you.",
+      "80/20": "80% of social content is about your community, 20% about your product."
+    },
+    "drills": [
+      {
+        "q": "Which CBBE level do you build FIRST?",
+        "o": [
+          "Resonance",
+          "Feelings",
+          "Salience",
+          "Imagery"
+        ],
+        "a": 2,
+        "e": "Build bottom up; salience (brand awareness: problem plus category) is the base (W5S9 p21, p22)."
+      },
+      {
+        "q": "Under the 80/20 rule, most of your social content should be:",
+        "o": [
+          "Product demos",
+          "Community focused",
+          "Paid ads",
+          "Discount codes"
+        ],
+        "a": 1,
+        "e": "80% of content should be community focused, 20% product focused (W7S13 p14)."
+      }
+    ]
   },
-  "gloss": {
-   "diffusion": "How a new idea or product spreads through a group of people over time.",
-   "s-curve": "The adoption shape: slow start, fast middle, then flattening out at saturation.",
-   "adopter": "A type of person sorted by how soon they pick up new things.",
-   "innovators": "The first, most adventurous adopters. They take risks on new things.",
-   "early adopters": "The second group: influential role models that others follow.",
-   "chasm": "The gap between early adopters and the early majority where many products fail.",
-   "beachhead": "A small, focused market you win first before expanding.",
-   "niche": "A narrow, specific group or interest area.",
-   "superfans": "Early users with intense pain who already hack fixes and love trying new things."
-  },
-  "drills": [
-   {
-    "q": "Which adopter group is practical and waits for proof?",
-    "o": [
-     "Innovators",
-     "Early adopters",
-     "Early majority",
-     "Laggards"
+  "f-messaging": {
+    "title": "Messaging framework",
+    "cite": "W8S15",
+    "beats": [
+      {
+        "h": "What messaging is",
+        "t": "<b>Messaging</b> is the core story about your brand: it shows your value, hits customer pain points, and guides buying decisions.",
+        "fig": "messaging",
+        "cite": "W8S15 p34"
+      },
+      {
+        "h": "Why it matters",
+        "t": "Up to 80% of conversion performance ties to how well the message resonates. Better messaging often beats tweaking the product.",
+        "fig": "messaging",
+        "cite": "W8S15 p34"
+      },
+      {
+        "h": "It aligns the team",
+        "t": "One shared framework means sales, marketing and support all tell the SAME story. And simple, jargon-free words build trust.",
+        "fig": "messaging",
+        "cite": "W8S15 p34"
+      },
+      {
+        "h": "The framework",
+        "t": "A <b>messaging framework</b> lines your value up with your audience's needs. One source of truth for ads, social, and sales pitches.",
+        "fig": "messaging",
+        "cite": "W8S15 p35"
+      },
+      {
+        "h": "So what?",
+        "t": "It forces the 'So what?': stop saying what the product IS, start saying why it MATTERS to the customer.",
+        "fig": "messaging",
+        "cite": "W8S15 p35"
+      },
+      {
+        "h": "Part 1: persona",
+        "t": "<b>Target persona</b>: who you're talking to. Demographics, psychographics, daily challenges. Give the archetype a name and face.",
+        "fig": "persona",
+        "cite": "W8S15 p17, p18, p36"
+      },
+      {
+        "h": "Part 2: value prop",
+        "t": "<b>Value proposition</b>: the hook. ONE sentence on the unique value you promise.",
+        "fig": "messaging",
+        "cite": "W8S15 p36"
+      },
+      {
+        "h": "Part 3: pillars",
+        "t": "<b>Pillars of value</b>: three to four core benefits holding up the value prop, like speed, affordability, security.",
+        "fig": "messaging",
+        "cite": "W8S15 p36"
+      },
+      {
+        "h": "Part 4: proof",
+        "t": "<b>Proof points</b>: the evidence the pillars are true. Data, testimonials, certifications, features.",
+        "fig": "messaging",
+        "cite": "W8S15 p36"
+      },
+      {
+        "h": "VW Phaeton",
+        "t": "VW's Phaeton was a $100K luxury car, but Volkswagen means 'The People's Car.' That's <b>brand dissonance</b>, and buyers refused it.",
+        "fig": "messaging",
+        "cite": "W8S15 p37"
+      },
+      {
+        "h": "Say less, win more",
+        "t": "Swain's case: a data platform that can do almost anything messages itself narrowly, as a tool for Go To Market campaigns. Narrow is clearer.",
+        "fig": "messaging",
+        "cite": "W8S15 p38"
+      },
+      {
+        "h": "Kyber version",
+        "t": "Kyber: persona = the college friend who fronts the group bill. Value prop = split group chat costs without leaving iMessage.",
+        "fig": "persona",
+        "cite": "W8S15 p36"
+      }
     ],
-    "a": 2,
-    "e": "Early majority: practical, wait for proof (W4S7 p9)."
-   },
-   {
-    "q": "Facebook starting only with Harvard students is an example of:",
-    "o": [
-     "Late majority marketing",
-     "A beachhead",
-     "Skipping the chasm",
-     "Laggard targeting"
+    "traps": [
+      {
+        "t": "The value prop is ONE sentence; pillars are the 3 to 4 benefits under it. Don't list pillars as the value prop.",
+        "cite": "W8S15 p36"
+      },
+      {
+        "t": "Proof points are evidence (data, testimonials), not more claims.",
+        "cite": "W8S15 p36"
+      },
+      {
+        "t": "A persona is an archetype, not one real person, and designing for everyone serves the lowest common denominator.",
+        "cite": "W8S15 p17, p19"
+      }
     ],
-    "a": 1,
-    "e": "Beachhead examples: Tesla (EV sports car), Facebook (Harvard students), Amazon (books) (W4S7 p44)."
-   }
-  ]
- },
- "f-brand": {
-  "title": "Brand (CBBE) and social content",
-  "cite": "W5S9, W6S12, W7S13",
-  "beats": [
-   {
-    "h": "Your brand lives in their head",
-    "t": "You don't own your brand; it lives in the consumer's mind. <b>CBBE</b> is a pyramid for shaping it into 'I like this, I want to buy this.'",
-    "fig": "cbbe",
-    "cite": "W5S9 p15"
-   },
-   {
-    "h": "Bottom up",
-    "t": "Four levels, bottom up: salience, then performance and imagery, then judgements and feelings, then resonance. Each builds on the one below.",
-    "fig": "cbbe",
-    "cite": "W5S9 p15, p21"
-   },
-   {
-    "h": "Salience",
-    "t": "<b>Salience</b> = people know you exist. Two parts: the problem you solve, plus your category.",
-    "fig": "cbbe",
-    "cite": "W5S9 p22, p24, p25"
-   },
-   {
-    "h": "Performance and imagery",
-    "t": "<b>Performance</b> = tangible benefits, quality, price, and PODs (how you're different). <b>Imagery</b> = what solving the problem looks and sounds like.",
-    "fig": "cbbe",
-    "cite": "W5S9 p27, p28, p31, p35"
-   },
-   {
-    "h": "Judgements and feelings",
-    "t": "<b>Judgements</b> = opinions, built with testimonials. <b>Feelings</b> = emotions like warmth, fun, excitement, security, social approval, self-respect.",
-    "fig": "cbbe",
-    "cite": "W5S9 p37, p38, p39"
-   },
-   {
-    "h": "Resonance",
-    "t": "<b>Resonance</b> is the top: loyalty, community, advocacy. Customers make the brand part of who they are, like Harley riders.",
-    "fig": "cbbe",
-    "cite": "W5S9 p42, p46"
-   },
-   {
-    "h": "Why social content",
-    "t": "<b>Social artifacts</b> = the posts and videos you make. Reason #1: you need traffic, and social delivers traffic plus test data.",
-    "fig": null,
-    "cite": "W6S12 p14"
-   },
-   {
-    "h": "The algorithm",
-    "t": "The <b>algorithm</b> rewards quality: a small test audience first, then bigger waves if engagement stays strong.",
-    "fig": null,
-    "cite": "W6S12 p18, p23"
-   },
-   {
-    "h": "Quality signals",
-    "t": "Post 1x a day, open with a strong hook so fewer people bounce, hold average watch time over 21 seconds, aim for 10% likes per view.",
-    "fig": null,
-    "cite": "W6S12 p26, p29, p36, p42"
-   },
-   {
-    "h": "Niche and 80/20",
-    "t": "Pick a <b>niche</b>: the intersection of things that interest you. Then <b>80/20</b>: 80% community focused content, 20% product focused.",
-    "fig": null,
-    "cite": "W6S12 p56; W7S13 p14"
-   }
-  ],
-  "traps": [
-   {
-    "t": "You can't skip levels: salience comes first, because nobody has feelings about a brand they don't know exists.",
-    "cite": "W5S9 p15, p26"
-   },
-   {
-    "t": "Judgements are rational opinions; feelings are emotional reactions. Testimonials build judgements.",
-    "cite": "W5S9 p37, p38, p39"
-   },
-   {
-    "t": "80/20 means 80% community content and only 20% product, not the other way around.",
-    "cite": "W7S13 p14"
-   }
-  ],
-  "say": {
-   "what": "CBBE = salience, performance and imagery, judgements and feelings, resonance. Social = niche posts, 80% community, 20% product.",
-   "why": "Your brand lives in the consumer's mind, and social brings traffic plus test data. The algorithm rewards quality.",
-   "how": "Build bottom up: problem plus category, PODs, imagery, testimonials, community. Post daily in your niche with strong hooks."
-  },
-  "gloss": {
-   "cbbe": "Consumer Based Brand Equity: a four level pyramid for building how people see your brand.",
-   "salience": "Bottom of CBBE: people know you exist, what problem you solve, and your category.",
-   "performance": "What your product tangibly does: benefits, quality, price, and how it's different.",
-   "imagery": "The picture in people's heads of what using your product looks and feels like.",
-   "judgements": "People's rational opinions of your brand, often shaped by testimonials.",
-   "feelings": "People's emotional reactions to your brand, like warmth, fun, or excitement.",
-   "resonance": "Top of CBBE: deep loyalty, community, and the brand becoming part of someone's identity.",
-   "social artifacts": "Social media posts and videos you create to drive traffic and test ideas.",
-   "algorithm": "The platform's system deciding who sees a post, based on engagement.",
-   "niche": "A content space at the intersection of things that interest you.",
-   "80/20": "80% of social content is about your community, 20% about your product."
-  },
-  "drills": [
-   {
-    "q": "Which CBBE level do you build FIRST?",
-    "o": [
-     "Resonance",
-     "Feelings",
-     "Salience",
-     "Imagery"
-    ],
-    "a": 2,
-    "e": "Build bottom up; salience (brand awareness: problem plus category) is the base (W5S9 p21, p22)."
-   },
-   {
-    "q": "Under the 80/20 rule, most of your social content should be:",
-    "o": [
-     "Product demos",
-     "Community focused",
-     "Paid ads",
-     "Discount codes"
-    ],
-    "a": 1,
-    "e": "80% of content should be community focused, 20% product focused (W7S13 p14)."
-   }
-  ]
- },
- "f-messaging": {
-  "title": "Messaging framework",
-  "cite": "W8S15",
-  "beats": [
-   {
-    "h": "What messaging is",
-    "t": "<b>Messaging</b> is the core story about your brand: it shows your value, hits customer pain points, and guides buying decisions.",
-    "fig": "messaging",
-    "cite": "W8S15 p34"
-   },
-   {
-    "h": "Why it matters",
-    "t": "Up to 80% of conversion performance ties to how well the message resonates. Better messaging often beats tweaking the product.",
-    "fig": "messaging",
-    "cite": "W8S15 p34"
-   },
-   {
-    "h": "The framework",
-    "t": "A <b>messaging framework</b> lines your value up with your audience's needs. One source of truth for ads, social, and sales pitches.",
-    "fig": "messaging",
-    "cite": "W8S15 p35"
-   },
-   {
-    "h": "So what?",
-    "t": "It forces the 'So what?': stop saying what the product IS, start saying why it MATTERS to the customer.",
-    "fig": "messaging",
-    "cite": "W8S15 p35"
-   },
-   {
-    "h": "Part 1: persona",
-    "t": "<b>Target persona</b>: who you're talking to. Demographics, psychographics, daily challenges. Give the archetype a name and face.",
-    "fig": "persona",
-    "cite": "W8S15 p17, p18, p36"
-   },
-   {
-    "h": "Part 2: value prop",
-    "t": "<b>Value proposition</b>: the hook. ONE sentence on the unique value you promise.",
-    "fig": "messaging",
-    "cite": "W8S15 p36"
-   },
-   {
-    "h": "Part 3: pillars",
-    "t": "<b>Pillars of value</b>: three to four core benefits holding up the value prop, like speed, affordability, security.",
-    "fig": "messaging",
-    "cite": "W8S15 p36"
-   },
-   {
-    "h": "Part 4: proof",
-    "t": "<b>Proof points</b>: the evidence the pillars are true. Data, testimonials, certifications, features.",
-    "fig": "messaging",
-    "cite": "W8S15 p36"
-   },
-   {
-    "h": "VW Phaeton",
-    "t": "VW's Phaeton was a $100K luxury car, but Volkswagen means 'The People's Car.' That's <b>brand dissonance</b>, and buyers refused it.",
-    "fig": "messaging",
-    "cite": "W8S15 p37"
-   },
-   {
-    "h": "Kyber version",
-    "t": "Kyber: persona = the college friend who fronts the group bill. Value prop = split group chat costs without leaving iMessage.",
-    "fig": "persona",
-    "cite": "W8S15 p36"
-   }
-  ],
-  "traps": [
-   {
-    "t": "The value prop is ONE sentence; pillars are the 3 to 4 benefits under it. Don't list pillars as the value prop.",
-    "cite": "W8S15 p36"
-   },
-   {
-    "t": "Proof points are evidence (data, testimonials), not more claims.",
-    "cite": "W8S15 p36"
-   },
-   {
-    "t": "A persona is an archetype, not one real person, and designing for everyone serves the lowest common denominator.",
-    "cite": "W8S15 p17, p19"
-   }
-  ],
-  "say": {
-   "what": "Messaging framework = target persona, value proposition, 3 to 4 pillars of value, proof points.",
-   "why": "Up to 80% of conversion ties to message resonance, and it keeps every channel telling one story.",
-   "how": "Name the persona, write a one sentence value prop, pick 3 to 4 pillars, back each with proof."
-  },
-  "gloss": {
-   "messaging": "The core story a brand tells about its value and the customer's pain.",
-   "messaging framework": "A structured guide matching your value prop to your audience's needs.",
-   "target persona": "A named, made up archetype of your ideal customer, built from real user patterns.",
-   "value proposition": "One sentence stating the unique value you promise customers.",
-   "pillars of value": "Three to four core benefits that support the value proposition.",
-   "proof points": "Evidence that the pillars are true: data, testimonials, certifications, features.",
-   "brand dissonance": "When a product's message clashes with what people already believe the brand is."
-  },
-  "drills": [
-   {
-    "q": "Which of these is a PROOF POINT?",
-    "o": [
-     "'Split costs without leaving iMessage'",
-     "Speed",
-     "A testimonial from a beta user",
-     "The college student persona"
-    ],
-    "a": 2,
-    "e": "Proof points are data, testimonials, certifications, or features proving the pillars (W8S15 p36)."
-   },
-   {
-    "q": "Why did the VW Phaeton fail?",
-    "o": [
-     "Poor engineering",
-     "It was too cheap",
-     "A luxury message on a 'People's Car' brand: brand dissonance",
-     "It had no persona"
-    ],
-    "a": 2,
-    "e": "It was engineered like a Bentley, but a $100K luxury car under 'The People's Car' brand confused buyers (W8S15 p37)."
-   }
-  ]
- }
+    "say": {
+      "what": "Messaging framework = target persona, value proposition, 3 to 4 pillars of value, proof points.",
+      "why": "Up to 80% of conversion ties to message resonance, and it keeps every channel telling one story.",
+      "how": "Name the persona, write a one sentence value prop, pick 3 to 4 pillars, back each with proof."
+    },
+    "gloss": {
+      "messaging": "The core story a brand tells about its value and the customer's pain.",
+      "messaging framework": "A structured guide matching your value prop to your audience's needs.",
+      "target persona": "A named, made up archetype of your ideal customer, built from real user patterns.",
+      "value proposition": "One sentence stating the unique value you promise customers.",
+      "pillars of value": "Three to four core benefits that support the value proposition.",
+      "proof points": "Evidence that the pillars are true: data, testimonials, certifications, features.",
+      "brand dissonance": "When a product's message clashes with what people already believe the brand is."
+    },
+    "drills": [
+      {
+        "q": "Which of these is a PROOF POINT?",
+        "o": [
+          "'Kyber is the easiest way for friend groups to settle up' (the one-sentence hook)",
+          "Speed",
+          "A testimonial from a beta user",
+          "The college student persona"
+        ],
+        "a": 2,
+        "e": "Proof points are data, testimonials, certifications, or features proving the pillars (W8S15 p36)."
+      },
+      {
+        "q": "Why did the VW Phaeton fail?",
+        "o": [
+          "Poor engineering",
+          "It was too cheap",
+          "A luxury message on a 'People's Car' brand: brand dissonance",
+          "It had no persona"
+        ],
+        "a": 2,
+        "e": "It was engineered like a Bentley, but a $100K luxury car under 'The People's Car' brand confused buyers (W8S15 p37)."
+      }
+    ]
+  }
 }

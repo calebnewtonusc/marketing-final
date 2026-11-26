@@ -56,6 +56,12 @@
         "cite": "W11S22 p24"
       },
       {
+        "h": "Lookalikes in real life",
+        "t": "Warby Parker built lookalikes from its first wave of online buyers. Duolingo built them from its active learners. Start from your BEST people.",
+        "fig": "audiences",
+        "cite": "W11S21 p22-23"
+      },
+      {
         "h": "Why the class builds Core",
         "t": "A student venture has no customer list, so Custom and Lookalike have nothing to start from. The class builds Core only.",
         "fig": "audiences",
@@ -455,7 +461,7 @@
     ],
     "say": {
       "what": "CVR = Conversions / Clicks x 100. The percent of page visitors who sign up. It measures intent.",
-      "why": "It's the landing page validation test. 20%+ is validated, 11 to 19% promising, under 10% revise.",
+      "why": "It's the landing page validation test. 20%+ is validated, 11 to 19% promising, 10% or below revise.",
       "how": "Track clicks per source, count authentic emails, divide: 350 / 1,750 = 0.2, x 100 = 20%."
     },
     "gloss": {

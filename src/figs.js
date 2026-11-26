@@ -1,5 +1,6 @@
 // Figures for lesson beats. Each returns an SVG string or a DOM node (interactive).
 // font-weight 500 repeats on purpose: it is the one body weight in the type scale (Inter 500 for captions, 600 for labels).
+// weight 800 is the one display weight for big numerals and step numbers, same scale as above.
 // Ink on the #1f1c19 card: every meaning-carrying mark is a light ramp color, never a hairline token.
 const INK = "#e9e2d6",
   SOFT = "#a59d92",
@@ -36,10 +37,25 @@ function slider(label, min, max, val, step, on) {
 
 const FIG = {
   validationLoop: () => {
-    const steps = [["1. Idea", A], ["2. Mom Test talks w real ppl", T], ["3. Build a landing page", B], ["4. Send traffic (ads, posts)", L], ["5. Count emails + $ reserved", G], ["6. Dashboard: build or pivot", R]];
+    const steps = [
+      ["1. Idea", A],
+      ["2. Mom Test talks w real ppl", T],
+      ["3. Build a landing page", B],
+      ["4. Send traffic (ads, posts)", L],
+      ["5. Count emails + $ reserved", G],
+      ["6. Dashboard: build or pivot", R],
+    ];
     let s = arrowDef;
-    steps.forEach(([n, c], i) => { const y = 6 + i * 40; s += box(60, y, 200, 28, c) + tx(160, y + 18, n, { s: 10.5 }); if (i < 5) s += arr(160, y + 29, 160, y + 39); });
-    s += tx(160, 262, "Talk to ppl first, then measure. Data before money.", { c: SOFT, s: 10, w: 500 });
+    steps.forEach(([n, c], i) => {
+      const y = 6 + i * 40;
+      s += box(60, y, 200, 28, c) + tx(160, y + 18, n, { s: 10.5 });
+      if (i < 5) s += arr(160, y + 29, 160, y + 39);
+    });
+    s += tx(160, 262, "Talk to ppl first, then measure. Data before money.", {
+      c: SOFT,
+      s: 10,
+      w: 500,
+    });
     return sv(s, 270);
   },
   sevenPillars: () => {
@@ -350,7 +366,11 @@ const FIG = {
         tx(228, 62, "EARNED", { c: T, s: 12, w: 800 }) +
         tx(160, 170, "PAID", { c: R, s: 12, w: 800 }) +
         tx(160, 214, "Owned: your site, ur socials", { s: 10, w: 500, c: A }) +
-        tx(160, 230, "Earned: shares, mentions, reviews", { s: 10, w: 500, c: T }) +
+        tx(160, 230, "Earned: shares, mentions, reviews", {
+          s: 10,
+          w: 500,
+          c: T,
+        }) +
         tx(160, 246, "Paid: ads, paid influencers", { s: 10, w: 500, c: R }),
       254,
     ),
@@ -530,7 +550,11 @@ const FIG = {
       const w = p * 3;
       s +=
         `<rect x="${x}" y="166" width="${w - 2}" height="8" fill="${c}"/>` +
-        tx(i === 0 ? x : x + w / 2, i === 0 ? 202 : 190, n, { s: 8, c, a: i === 0 ? "start" : "middle" });
+        tx(i === 0 ? x : x + w / 2, i === 0 ? 202 : 190, n, {
+          s: 8,
+          c,
+          a: i === 0 ? "start" : "middle",
+        });
       x += w;
     });
     s +=
@@ -577,11 +601,48 @@ const FIG = {
         tx(160, 172, "Proof points: data, testimonials", { s: 11 }),
       196,
     ),
+  vanishingPoint: () => {
+    let s = `<rect x="20" y="10" width="280" height="160" rx="8" fill="none" stroke="${DIMI}"/>`;
+    [
+      [20, 10],
+      [300, 10],
+      [20, 170],
+      [300, 170],
+      [20, 90],
+      [300, 90],
+    ].forEach(
+      ([x, y]) =>
+        (s += `<line x1="${x}" y1="${y}" x2="160" y2="88" stroke="${SOFT}" stroke-width="1.2"/>`),
+    );
+    s +=
+      `<circle cx="160" cy="88" r="9" fill="${A}"/>` +
+      tx(160, 192, "Subject AT the vanishing point = high intensity", {
+        c: A,
+        s: 10.5,
+      });
+    return sv(s, 200);
+  },
   adMath: () => {
-    const rows = [["Spend $1,000", A, "÷ CPM × 1000"], ["Impressions: ppl who saw it", T, "× CTR"], ["Clicks to the landing page", B, "× CVR"], ["Sign-ups (emails)", L, "× % who buy"], ["Customers", G, ""]];
+    const rows = [
+      ["Spend $1,000", A, "÷ CPM × 1000"],
+      ["Impressions: ppl who saw it", T, "× CTR"],
+      ["Clicks to the landing page", B, "× CVR"],
+      ["Sign-ups (emails)", L, "× % who buy"],
+      ["Customers", G, ""],
+    ];
     let s = arrowDef;
-    rows.forEach(([n, c, op], i) => { const y = 6 + i * 42; s += box(40, y, 200, 28, c) + tx(140, y + 18, n, { s: 10.5 }); if (op) s += arr(140, y + 29, 140, y + 41) + tx(150, y + 38, op, { a: "start", s: 9.5, c: SOFT, w: 500 }); });
-    s += tx(160, 226, "CAC = spend ÷ customers you actually got", { c: A, s: 11 });
+    rows.forEach(([n, c, op], i) => {
+      const y = 6 + i * 42;
+      s += box(40, y, 200, 28, c) + tx(140, y + 18, n, { s: 10.5 });
+      if (op)
+        s +=
+          arr(140, y + 29, 140, y + 41) +
+          tx(150, y + 38, op, { a: "start", s: 9.5, c: SOFT, w: 500 });
+    });
+    s += tx(160, 226, "CAC = spend ÷ customers you actually got", {
+      c: A,
+      s: 11,
+    });
     return sv(s, 236);
   },
 };
