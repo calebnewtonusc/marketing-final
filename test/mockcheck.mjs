@@ -5,7 +5,7 @@ const [file, out] = process.argv.slice(2);
 const b = await chromium.launch({ headless: true, channel: "chrome" });
 const p = await b.newPage({ viewport: { width: 390, height: 844 } });
 const errs = []; p.on("pageerror", (e) => errs.push(e.message));
-await p.goto("file://" + file);
+await p.goto(file.startsWith("http") ? file : "file://" + file);
 await p.locator(".link", { hasText: "Mock final" }).click();
 await p.locator(".nav .cta").click();
 const qs = [];
