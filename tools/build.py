@@ -3,6 +3,8 @@ import json, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 data = []
 for f in sorted((root / "content").glob("*.json")):
+    if f.stem == "mock":
+        continue
     data += json.loads(f.read_text())
 ids = [d["id"] for d in data]
 assert len(ids) == len(set(ids)), "duplicate ids"
@@ -40,6 +42,10 @@ print("beats for", len(beats), "of", len(data), "concepts; missing:", missing, "
 src = (root / "src/app.html").read_text()
 dump = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
 src = re.sub(r"/\*BEATS\*/\s*\{\}", lambda m: dump(beats), src, count=1)
+mock = json.loads((root / "content/mock.json").read_text())
+for q in mock:
+    assert all(c in ids for c in q["concepts"]), q["id"]
+src = re.sub(r"/\*MOCKQ\*/\s*\[\]", lambda m: dump(mock), src, count=1)
 src = re.sub(r"/\*FOUND\*/\s*\[\]", lambda m: dump(found), src, count=1)
 src = src.replace("/*FIGS*/", (root / "src/figs.js").read_text(), 1)
 html, n = re.subn(r"/\*DATA\*/\s*\[\]", lambda m: blob, src, count=1)

@@ -705,6 +705,16 @@
       const DATA = /*DATA*/ [];
       const BEATS = /*BEATS*/ {};
       const FOUND = /*FOUND*/ [];
+      const MOCKQ = /*MOCKQ*/ [];
+      // A bank question graded as one unit against every concept it touches, plus its own math points.
+      function qobj(id) {
+        const q = MOCKQ.find((x) => x.id === id);
+        if (!q) return C.find((x) => x.id === id);
+        const cs = q.concepts.map((cid) => C.find((x) => x.id === cid)).filter(Boolean);
+        const join = (k) => cs.map((c) => (cs.length > 1 ? c.title + ": " : "") + c[k]).join("  ");
+        return { id: q.id, isQ: true, concepts: q.concepts, title: q.title, cite: [...new Set(cs.map((c) => c.cite))].join(", "), scenario: q.q,
+          keyPoints: cs.flatMap((c) => c.keyPoints).concat(q.extra || []), what: join("what"), why: join("why"), how: join("how") };
+      }
       /*FIGS*/
       const ORDER = [
         "pillars",
@@ -918,6 +928,11 @@
 
       function header(c) {
         const i = c.isF ? FOUND.indexOf(c) : C.indexOf(c);
+        if (c.isQ) {
+          const hq = $(`<div><button class="back">← Home</button><div class="step" style="margin-top:14px">MOCK FINAL · ${esc(c.cite)}</div><h2>${esc(c.title)}</h2></div>`);
+          hq.querySelector(".back").onclick = () => go(home);
+          return hq;
+        }
         const h = $(
           `<div><button class="back">← All concepts</button><div class="step" style="margin-top:14px">${c.isF ? "START HERE · " + (i + 1) + " OF " + FOUND.length : i + 1 + " OF " + C.length} · ${esc(c.cite)}</div><h2>${esc(c.title)}</h2></div>`,
         );
@@ -1293,7 +1308,7 @@
       function mockStart() {
         root.innerHTML = "";
         const h = $(
-          `<div><button class="back">← Home</button><h2 style="margin-top:14px">Mock final</h2><p class="sub">11 scenario questions from the 18, weak ones more likely. Type real answers: What, Why, How, then apply it. Then u grade each one against Swain's points.</p></div>`,
+          `<div><button class="back">← Home</button><h2 style="margin-top:14px">Mock final</h2><p class="sub">11 Swain-style questions, most mixing 2 concepts like the midterm did, weak ones more likely. Type real answers: What, Why, How, then apply it. Then u grade each one against Swain's points.</p></div>`,
         );
         h.querySelector(".back").onclick = () => go(home);
         root.appendChild(h);
@@ -1344,14 +1359,11 @@
               })
             : null,
           btn(S.mockLive ? "Start over" : "Start", "cta", () => {
-            const ids = C.map((c) => ({
-              id: c.id,
-              r: Math.random() * (1 + (S.miss[c.id] || 0) + (3 - lvl(c.id))),
-            }))
-              .sort((a, b) => b.r - a.r)
-              .slice(0, 11)
-              .map((x) => x.id);
-            ids.sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b));
+            const weak = (cid) => 1 + (S.miss[cid] || 0) + (3 - lvl(cid));
+            const pool = MOCKQ.length ? MOCKQ.map((q) => ({ id: q.id, w: q.concepts.reduce((a, cid) => a + weak(cid), 0) })) : C.map((c) => ({ id: c.id, w: weak(c.id) }));
+            const ids = pool.map((x) => ({ id: x.id, r: Math.random() * x.w })).sort((a, b) => b.r - a.r).slice(0, 11).map((x) => x.id);
+            const order = MOCKQ.length ? MOCKQ.map((q) => q.id) : ORDER;
+            ids.sort((a, b) => order.indexOf(a) - order.indexOf(b));
             MOCK = { ids, ans: {}, k: 0, end: Date.now() + mins * 60000 };
             S.mockLive = MOCK;
             save();
@@ -1360,7 +1372,7 @@
         ]);
       }
       function mockQ() {
-        const c = C.find((x) => x.id === MOCK.ids[MOCK.k]);
+        const c = qobj(MOCK.ids[MOCK.k]);
         root.innerHTML = "";
         root.appendChild(
           $(
@@ -1435,11 +1447,11 @@
             ),
           );
           MOCK.ids.forEach((id, j) => {
-            const c = C.find((x) => x.id === id);
+            const c = qobj(id);
             const r = $(
               `<button class="row" style="grid-template-columns:1fr auto"><span class="t">${esc(c.title)}</span><b style="color:${fr[j] >= 0.6 ? "var(--good)" : "var(--bad)"}">${Math.round(fr[j] * 100)}%</b></button>`,
             );
-            r.onclick = () => go(() => learn(c));
+            r.onclick = () => go(() => learn(c.isQ ? C.find((x) => x.id === c.concepts[0]) : c));
             root.appendChild(r);
           });
           root.appendChild(
@@ -1450,11 +1462,14 @@
           setNav([btn("Home", "cta", () => go(home))]);
           return;
         }
-        const c = C.find((x) => x.id === MOCK.ids[i]);
+        const c = qobj(MOCK.ids[i]);
         grade(
           c,
           MOCK.ans[c.id] || "",
-          (f) => go(() => mockGrade(i + 1, fr.concat(f))),
+          (f) => {
+            (c.concepts || []).forEach((cid) => (f >= 0.6 ? bump(cid, 2) : miss(cid)));
+            go(() => mockGrade(i + 1, fr.concat(f)));
+          },
           `Next (${i + 1}/${MOCK.ids.length})`,
         );
         root.insertBefore(

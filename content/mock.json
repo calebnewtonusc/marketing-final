@@ -1,0 +1,160 @@
+[
+  {
+    "id": "q-energy-drink",
+    "title": "Contrast, affinity and a linear motif",
+    "concepts": [
+      "contrast-affinity",
+      "linear-motif"
+    ],
+    "q": "You're the creative lead for a new energy drink launching with a 15 second TikTok. What do contrast and affinity mean in visual storytelling, and what happens when you dial each up? What is a linear motif and why would you use one? Describe one high-affinity shot and one high-contrast shot for the video, and how a linear motif ties them together.",
+    "extra": []
+  },
+  {
+    "id": "q-meditation-sneaker",
+    "title": "Basic visual elements, movement and rhythm",
+    "concepts": [
+      "pillars",
+      "movement",
+      "rhythm"
+    ],
+    "q": "Name Swain's basic visual elements. Then explain movement and rhythm in terms of contrast and affinity. How would a product lead set movement and rhythm differently in an ad for a meditation app versus an ad for a running shoe, and why?",
+    "extra": []
+  },
+  {
+    "id": "q-mealkit-color",
+    "title": "Color and storytelling with color",
+    "concepts": [
+      "color",
+      "color-story"
+    ],
+    "q": "What are hue, saturation and brightness? Why does color matter to a brand's strategic narrative? A plant-based meal kit startup is picking its brand color and planning a 3-act launch video. Which hue fits and why, and how would you change color across the 3 acts?",
+    "extra": []
+  },
+  {
+    "id": "q-kyber-funnel",
+    "title": "Target persona and building the funnel",
+    "concepts": [
+      "persona",
+      "funnel"
+    ],
+    "q": "What is a target persona, and why give it a name and a face? Walk through how you'd build the landing page funnel for your semester project from the hero to the call to action, and say how the persona shapes each section.",
+    "extra": []
+  },
+  {
+    "id": "q-budget-hero",
+    "title": "Hero's Journey and StoryBrand",
+    "concepts": [
+      "hero"
+    ],
+    "q": "What is the Hero's Journey, and how does StoryBrand turn it into a marketing tool? Why does Swain say the customer is the hero and not the brand? Sketch 5 storyboard frames for a budgeting app for college students, saying which StoryBrand part each frame is.",
+    "extra": []
+  },
+  {
+    "id": "q-coffee-cart",
+    "title": "Owned, earned and paid media",
+    "concepts": [
+      "media",
+      "zero-budget"
+    ],
+    "q": "Explain owned, earned and paid media with an example of each. A new coffee cart on campus has $0 for marketing and needs 100 real visitors to its landing page in a week. Which kinds of media and which zero budget traffic strategies would you use, and how, including the Dream 100?",
+    "extra": []
+  },
+  {
+    "id": "q-portable-ac",
+    "title": "Facebook ad anatomy and Super Ads",
+    "concepts": [
+      "fb-ad",
+      "super-ads"
+    ],
+    "q": "Label the parts of a Facebook ad and the order a viewer's eye moves through them. What is a Super Ad and why would a startup use one? Write a Super Ad's primary text for a portable air conditioner, marking which line is top, middle and bottom of funnel.",
+    "extra": []
+  },
+  {
+    "id": "q-mealprep-stages",
+    "title": "TOFU, MOFU and BOFU",
+    "concepts": [
+      "funnel-stages"
+    ],
+    "q": "What are TOFU, MOFU and BOFU, and how do the goals of the ads differ at each stage? A meal prep startup has 3 groups: people who've never heard of it, people who visited the site last week, and people who left checkout without buying. What ad does each group get, and why?",
+    "extra": []
+  },
+  {
+    "id": "q-new-app-audience",
+    "title": "Audience creation on Meta",
+    "concepts": [
+      "audiences",
+      "persona"
+    ],
+    "q": "What are the 3 types of audiences on Meta, and when do you use each? A brand-new app has 200 email signups and no ads yet. Which audience would you build first, how would you turn your target persona into it, and how big should it be?",
+    "extra": []
+  },
+  {
+    "id": "q-ctr-cvr-math",
+    "title": "CTR and CVR math",
+    "concepts": [
+      "ctr",
+      "cvr"
+    ],
+    "q": "An ad got 12,000 impressions and 180 clicks, and the landing page collected 27 emails. Calculate the CTR and the CVR, show the formula for each, benchmark both against Swain's tiers, and say what you'd change next.",
+    "extra": [
+      {
+        "part": "how",
+        "text": "CTR = 180 / 12,000 x 100 = 1.5%, which is Average (1% to 1.9%)",
+        "cite": "W13S25 p11-12"
+      },
+      {
+        "part": "how",
+        "text": "CVR = 27 / 180 x 100 = 15%, which is Medium: promising but not validated (11 to 19%)",
+        "cite": "W13S25 p13-14"
+      },
+      {
+        "part": "how",
+        "text": "Next: improve the landing page and offer to push CVR past the 20% validation threshold, and test new creative to lift CTR toward 2%+",
+        "cite": "W13S25 p14, p19"
+      }
+    ]
+  },
+  {
+    "id": "q-ctr-cvr-read",
+    "title": "Reading CTR and CVR together",
+    "concepts": [
+      "ctr",
+      "cvr"
+    ],
+    "q": "Your Meta ad has a 0.6% CTR, but the landing page converts 25% of visitors into emails. What does each number mean, what does the pair tell you, and what would you do next?",
+    "extra": [
+      {
+        "part": "what",
+        "text": "0.6% CTR is under 1%: Needs Revision. 25% CVR is High: validated",
+        "cite": "W13S25 p12, p14"
+      },
+      {
+        "part": "how",
+        "text": "CVR above 20% with low CTR means the landing page works but the creative or targeting is off, so fix the ad and audience, not the page",
+        "cite": "W13S25 p19"
+      }
+    ]
+  },
+  {
+    "id": "q-validated",
+    "title": "Is it validated? Funnel plus CVR",
+    "concepts": [
+      "funnel",
+      "cvr",
+      "zero-budget"
+    ],
+    "q": "Your team drove 67 visitors to your landing page with zero budget and collected 18 emails. Is that validated by Swain's standard? Show the math. Then name one reason to be careful with the number, and what you'd do to test it with strangers.",
+    "extra": [
+      {
+        "part": "how",
+        "text": "CVR = 18 / 67 x 100 = 26.9%, at or above the 20% threshold, so it reads as validated",
+        "cite": "W13S25 p13-14"
+      },
+      {
+        "part": "why",
+        "text": "Careful: Swain's traffic has to be real people in your target audience. If most visits came from friends' group chats, that warm traffic can inflate CVR, so test cold traffic next",
+        "cite": "W13S25 p22 (A27 spec)"
+      }
+    ]
+  }
+]
