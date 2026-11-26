@@ -5,10 +5,10 @@ const b = await chromium.launch({ headless: true, channel: "chrome" });
 const fails = []; let n = 0;
 for (const [w, h] of (process.env.SIZES ? JSON.parse(process.env.SIZES) : [[390, 844], [375, 667], [1280, 720], [1440, 900]])) {
   const p = await b.newPage({ viewport: { width: w, height: h } });
-  await p.goto("file://" + file);
+  await p.goto(file.startsWith("http") ? file : "file://" + file);
   const rows = await p.locator(".row").count();
   for (let r = 0; r < rows; r++) {
-    await p.goto("file://" + file);
+    await p.goto(file.startsWith("http") ? file : "file://" + file);
     await p.locator(".row").nth(r).click();
     for (let g = 0; g < 40; g++) {
       n++;
