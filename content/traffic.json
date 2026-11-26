@@ -1,0 +1,632 @@
+[
+  {
+    "id": "audiences",
+    "title": "Audience Creation: 3 Types on Meta",
+    "cite": "W11S22",
+    "oneLiner": "Before you pay Facebook to show an ad, you tell it who should see it, and there are three ways to describe those people: pick traits yourself, use people who already know you, or ask Facebook to find people like your best customers.",
+    "teach": [
+      {
+        "h": "The three types",
+        "body": "Swain's overview slide names three types of audiences on Facebook: Core Audiences, Custom Audiences, and Lookalike Audiences. A footnote adds a fourth, Advantage+ Audiences, which you would use when you have a lot of data and a large budget.",
+        "cite": "W11S22 p21"
+      },
+      {
+        "h": "Core Audiences: you pick the traits",
+        "body": "A Core Audience is one you manually define using filters like location, age, gender, interests, and behaviors. You select traits in Meta Ads Manager and Facebook delivers ads to people who match. Examples: interests like \"sustainability\" or \"fitness\", behaviors like online shoppers or frequent travelers, demographics like age range, city, or education. Use it for early-stage testing when you lack customer data and for validating personas and messaging hypotheses.",
+        "cite": "W11S22 p22"
+      },
+      {
+        "h": "Custom Audiences: people who already interacted with you",
+        "body": "A Custom Audience is built from your own data: website visitors tracked via Meta Pixel, email subscribers or leads, people who engaged with your posts or videos. Facebook matches your data to user profiles so you can retarget, exclude, or build lookalikes. Swain's tip: Custom Audiences often deliver the highest conversion rates. The class does not build these.",
+        "cite": "W11S22 p23"
+      },
+      {
+        "h": "Lookalike Audiences: Meta finds people like your best customers",
+        "body": "A Lookalike Audience is new users who resemble your best customers, built by Meta's AI using a Custom Audience as the seed. You choose a seed list (email subscribers, purchasers, site visitors) and a lookalike size from 1 to 10% to balance precision and reach. Start small (1 to 2%) for accuracy, then broaden as you scale. The class does not build these either.",
+        "cite": "W11S22 p24"
+      },
+      {
+        "h": "Why the class builds a Core Audience",
+        "body": "A student venture has no customer list yet, so Custom and Lookalike have nothing to start from. In Ads Manager you pick Create Audience > Saved Audience, which becomes a Core Audience (Swain: \"Yes, it is confusing\"). You switch to original audience options to see the raw levers instead of the AI-streamlined version.",
+        "cite": "W11S22 p38-39"
+      },
+      {
+        "h": "Size: not too broad, not too narrow",
+        "body": "Adding more than one detailed-targeting item creates a \"narrow\", for example both \"techie\" and \"parents\". Swain says it is better to be more niche, an audience size of about 500,000 to 3,000,000, but a really niche audience may have a high CPM. The meter should sit in the green \"Defined\" zone: \"Too Broad\" wastes spend, \"Too Specific\" may not exit the learning phase.",
+        "cite": "W11S22 p41-42, p44"
+      },
+      {
+        "h": "Swain's pro tips",
+        "body": "Layer 2 to 3 interests that naturally overlap with your persona and avoid stacking 10+, since Facebook treats it as AND logic and shrinks reach. Use demographics to anchor (age, location, language) and let interests and behaviors carry the weight. Exclude irrelevant or converted users so spend goes to new prospects. Geo-target with purpose and avoid global targeting on small budgets.",
+        "cite": "W11S22 p44"
+      }
+    ],
+    "what": "Meta gives you three ways to define who sees an ad. A Core Audience is built by hand from location, age, gender, interests and behaviors; a Custom Audience is built from your own data on people who already interacted with you; a Lookalike Audience is new people Meta's AI finds who resemble a Custom Audience seed.",
+    "why": "The audience is your hypothesis about who will click and convert, so getting it right decides whether ad results mean anything. Too broad wastes spend, too specific may never exit the learning phase, and Custom Audiences often deliver the highest conversion rates once you have data.",
+    "how": "Start from the Target Persona and map it to Ads Manager fields: location, age, gender, language, then 2 to 3 overlapping interests or behaviors, and exclusions for people already converted. Aim for roughly 500,000 to 3,000,000 people in the green Defined zone. Once the landing page collects emails or pixel data, a product lead would build a Custom Audience to retarget or exclude, then seed a 1 to 2% Lookalike to scale.",
+    "keyPoints": [
+      {
+        "part": "what",
+        "text": "Core Audience: manually defined with filters like location, age, gender, interests and behaviors.",
+        "cite": "W11S22 p22"
+      },
+      {
+        "part": "what",
+        "text": "Custom Audience: people who already interacted with your brand, built from your own data (site visitors via Meta Pixel, email lists, post engagers).",
+        "cite": "W11S22 p23"
+      },
+      {
+        "part": "what",
+        "text": "Lookalike Audience: new users resembling your best customers, built by Meta's AI from a Custom Audience seed, sized 1 to 10%.",
+        "cite": "W11S22 p24"
+      },
+      {
+        "part": "why",
+        "text": "Core fits early-stage testing when you lack customer data and for validating personas and messaging hypotheses.",
+        "cite": "W11S22 p22"
+      },
+      {
+        "part": "why",
+        "text": "Custom Audiences often deliver the highest conversion rates; they let you retarget, exclude existing customers, and seed lookalikes.",
+        "cite": "W11S22 p23"
+      },
+      {
+        "part": "how",
+        "text": "Aim for a niche but not tiny audience, about 500,000 to 3,000,000, in the green Defined zone; Too Broad wastes spend, Too Specific may not exit learning phase.",
+        "cite": "W11S22 p42, p44"
+      },
+      {
+        "part": "how",
+        "text": "Layer 2 to 3 overlapping interests (10+ acts as AND logic and shrinks reach), anchor with demographics, and use exclusions to focus spend on new prospects.",
+        "cite": "W11S22 p44"
+      },
+      {
+        "part": "how",
+        "text": "Lookalikes: start small at 1 to 2% for accuracy, then broaden as you scale.",
+        "cite": "W11S22 p24"
+      }
+    ],
+    "kyber": "Kyber has no customer list yet, so it starts with a Core Audience: USA college-age users, English, layered with 2 to 3 overlapping interests that match a student who plans group dinners and trips, sized into the 500,000 to 3,000,000 range. The emails from the 17 A27 reservations are the seed Kyber would later turn into a Custom Audience (to exclude people who already signed up) and then a 1 to 2% Lookalike once that list grows.",
+    "mistakes": [
+      "Mixing up Custom and Lookalike: Custom is people who already know you, Lookalike is new people who resemble them.",
+      "Calling the Saved Audience something other than a Core Audience; Swain notes the Saved Audience becomes a Core Audience.",
+      "Stacking 10+ interests and shrinking reach, since Facebook reads it as AND logic.",
+      "Going ultra-niche without noting the tradeoff: really niche audiences may have a high CPM.",
+      "Saying the class built Custom or Lookalike audiences; Swain says we are not building these in this class."
+    ],
+    "drills": [
+      {
+        "q": "A startup has zero customers and zero email signups and wants to test whether its persona responds to ads. Which Meta audience type fits?",
+        "o": [
+          "Core Audience",
+          "Custom Audience",
+          "Lookalike Audience",
+          "Advantage+ Audience"
+        ],
+        "a": 0,
+        "e": "Core Audiences fit early-stage testing when you lack customer data and for validating personas (W11S22 p22). Custom and Lookalike both need your own data as a starting point (p23-24); Advantage+ is for lots of data and a large budget (p21)."
+      },
+      {
+        "q": "Which audience does Meta's AI build by analyzing the traits of your top converters and finding similar people?",
+        "o": ["Core", "Custom", "Lookalike", "Saved"],
+        "a": 2,
+        "e": "Lookalike Audiences are new users who resemble your best customers, built by Meta's AI using your Custom Audience as a seed (W11S22 p24)."
+      },
+      {
+        "q": "Swain's Ads Manager meter shows \"Too Specific.\" What is the risk he names?",
+        "o": [
+          "It wastes spend",
+          "It may not exit the learning phase",
+          "Meta bans the account",
+          "It automatically becomes a Lookalike"
+        ],
+        "a": 1,
+        "e": "Too Broad wastes spend; Too Specific may not exit the learning phase. Aim for the green Defined zone (W11S22 p44)."
+      },
+      {
+        "q": "You want to stop paying to show ads to people who already signed up. Which tool does Swain point to?",
+        "o": [
+          "Add more interests",
+          "Exclusion filters, e.g. exclude email subscribers or website visitors",
+          "Switch to global targeting",
+          "Raise the lookalike to 10%"
+        ],
+        "a": 1,
+        "e": "Use Exclusion Filters (e.g. exclude website visitors or email subscribers) to focus spend on new prospects (W11S22 p44); Custom Audiences also let you exclude existing customers (p23)."
+      }
+    ],
+    "cards": [
+      {
+        "front": "Core Audience",
+        "back": "Manually defined with location, age, gender, interests, behaviors. For early testing without customer data. (W11S22 p22)"
+      },
+      {
+        "front": "Custom Audience",
+        "back": "People who already interacted with you, from your data: Pixel site visitors, email list, post engagers. Retarget, exclude, seed lookalikes. Often highest conversion. (W11S22 p23)"
+      },
+      {
+        "front": "Lookalike Audience",
+        "back": "New people resembling your best customers, built by Meta's AI from a Custom seed. Size 1 to 10%; start at 1 to 2%. (W11S22 p24)"
+      },
+      {
+        "front": "Swain's target audience size",
+        "back": "More niche: about 500,000 to 3,000,000, green Defined zone. Really niche may have high CPM. (W11S22 p42, p44)"
+      },
+      {
+        "front": "What does adding a second detailed-targeting item do?",
+        "back": "Creates a narrow, e.g. both techie AND parents. 10+ interests shrinks reach too far. (W11S22 p41, p44)"
+      }
+    ],
+    "scenario": "What are the three types of audiences on Meta? Why does choosing the right one matter? How would a product lead at a pre-launch app with no customers yet set up its first audience, and how would that change once the landing page has collected 500 emails?"
+  },
+  {
+    "id": "zero-budget",
+    "title": "Zero Budget Traffic Strategies",
+    "cite": "W12S24",
+    "oneLiner": "Getting real people to visit your landing page without paying for ads, by posting, joining communities, and borrowing other people's audiences, so you can count how many of them sign up.",
+    "teach": [
+      {
+        "h": "Why traffic matters: the funnel",
+        "body": "A conversion funnel maps the stages people go through from awareness of a product to making a purchase, and it narrows at each stage as prospects progress or exit. Swain's point: the data from the funnel is quantitative validation data. You need people entering the top of the funnel (landing page visitors) before you can measure anything.",
+        "cite": "W12S24 p14"
+      },
+      {
+        "h": "The 12 traffic channels",
+        "body": "Swain lists 12 ways to drive traffic to a landing page: online ads, social media ads, content marketing, influencer marketing, email marketing, referral programs, webinars or live events, affiliate marketing, organic social media posts, collaborations with other brands, community engagement, and landing page SEO.",
+        "cite": "W12S24 p17"
+      },
+      {
+        "h": "The no-money four",
+        "body": "When the question becomes \"with no money?\", Swain highlights four: Content Marketing (blog posts, articles, videos with SEO in mind), Influencer Marketing (influencers in your niche share your link, adding credibility), Organic Social Media Posts (content that highlights the value proposition), and Community Engagement (Reddit, Quora, Discord, niche Facebook groups, sharing insights with a link when relevant).",
+        "cite": "W12S24 p19"
+      },
+      {
+        "h": "Dream 100",
+        "body": "Dream 100, popularized by Chet Holmes and Russell Brunson, means listing the 100 people or entities that already have your dream customers. Then \"dig your well before you're thirsty\": build relationships by engaging with their content and adding value before asking for anything. Finally, make the ask to get your product in front of their audience.",
+        "cite": "W12S24 p20"
+      },
+      {
+        "h": "Trojan Horse and micro-influencers",
+        "body": "The Trojan Horse Method: instead of cold-pitching, invite the influencer to be featured in your own content, like a podcast or blog post, so they are likely to share it and drive traffic back to you. For startups, targeting huge celebrities is often unrealistic; micro-influencers with 10k to 50k engaged followers are more accessible and relevant to a niche.",
+        "cite": "W12S24 p20"
+      },
+      {
+        "h": "Case study: ClarityBridge",
+        "body": "ClarityBridge (ACAD 182, Fall 2024) got 7 leads from an ad-spend run, 9 from friends and family, and 42 leads plus 1 purchase from zero ad spend. Their zero-budget numbers: 8,686 impressions, 149 link clicks, 6.32% CTR, 28.19% lead conversion rate, $0 cost per lead, validated. Their full Facebook ad set: 549 clicks, 6.32% CTR but 0.90% lead conversion, $17.93 per lead, not validated.",
+        "cite": "W12S24 p23-25"
+      },
+      {
+        "h": "The A27 assignment",
+        "body": "A27 Zero Budget Traffic: work as a team to drive 100+ legit clicks to your landing page, from real people in your target audience. The report covers your strategy, how many clicks (install Google Analytics or your host's analytics; UTM codes optional), how many emails collected, and whether the project warrants pursuit or pivot.",
+        "cite": "W12S24 p18; W13S25 p15"
+      }
+    ],
+    "what": "Zero budget traffic strategies are ways to drive real target-audience visitors to your landing page without paying for ads. Swain's no-money channels are content marketing, influencer marketing, organic social media posts, and community engagement, plus the Dream 100 framework for borrowing audiences that already exist.",
+    "why": "Funnel data is quantitative validation data, and you cannot measure CTR or CVR without traffic. Free traffic can also outperform paid: ClarityBridge got 42 leads and a purchase at a 28.19% lead conversion rate and $0 cost per lead, versus 0.90% from its full Facebook ad set.",
+    "how": "Pick the communities and creators that already hold your persona's attention (Dream 100), engage before asking, then post your link where it adds value. Give each channel its own Bitly or UTM link so you can see which source drove clicks, and count emails collected against clicks. A product lead would use the results to decide pursue or pivot, as the A27 report requires.",
+    "keyPoints": [
+      {
+        "part": "what",
+        "text": "Swain's 12 traffic channels, with four highlighted for no money: content marketing, influencer marketing, organic social posts, community engagement (Reddit, Quora, Discord, niche Facebook groups).",
+        "cite": "W12S24 p19"
+      },
+      {
+        "part": "what",
+        "text": "Dream 100: list the 100 people or entities that already have your dream customers, build relationships first (dig your well before you're thirsty), then make the ask.",
+        "cite": "W12S24 p20"
+      },
+      {
+        "part": "why",
+        "text": "Data from the conversion funnel is quantitative validation data, and traffic is what fills the top of the funnel.",
+        "cite": "W12S24 p14"
+      },
+      {
+        "part": "why",
+        "text": "ClarityBridge: zero ad spend produced 42 leads and 1 purchase at a 28.19% L-CR and $0 CPL, while the full Facebook ad set got 0.90% L-CR at $17.93 CPL.",
+        "cite": "W12S24 p23-25"
+      },
+      {
+        "part": "how",
+        "text": "Trojan Horse Method: invite an influencer into your own content (podcast, blog) instead of cold-pitching; target micro-influencers with 10k to 50k engaged followers.",
+        "cite": "W12S24 p20"
+      },
+      {
+        "part": "how",
+        "text": "A27: drive 100+ legit clicks from real target-audience people, track them (analytics, optional UTM), count emails, and assess pursue or pivot.",
+        "cite": "W12S24 p18"
+      },
+      {
+        "part": "how",
+        "text": "Track clicks per source with separate Bitly links, UTM parameters (utm_source, utm_medium, utm_campaign), or a team-defined process.",
+        "cite": "W13S25 p15"
+      }
+    ],
+    "kyber": "For A27, Kyber's zero budget traffic produced 23 new landing visitors and 17 reservations. That is a strong sign of intent from the people who arrived, but 23 is below Swain's 100+ legit click requirement, so the next move is more volume from the no-money channels: posting in college group chats and Discord or Reddit communities where students plan trips, and a Dream 100 list of campus clubs and micro-influencers who already reach students splitting group costs.",
+    "mistakes": [
+      "Listing paid channels (online ads, social media ads) as zero budget answers; Swain's no-money highlights are content, influencer, organic social, and community engagement.",
+      "Describing Dream 100 as just a list; the process is identify, build relationships before asking, then the ask.",
+      "Counting clicks from friends or teammates who are not the target audience; A27 requires clicks from real people in your target audience.",
+      "Not tracking source, so you cannot tell which channel worked; use Bitly or UTM links per source.",
+      "Forgetting the purpose: traffic exists to generate funnel data for quantitative validation."
+    ],
+    "drills": [
+      {
+        "q": "Which of these is NOT one of the four channels Swain highlights for driving traffic with no money?",
+        "o": [
+          "Community Engagement",
+          "Social Media Ads",
+          "Content Marketing",
+          "Organic Social Media Posts"
+        ],
+        "a": 1,
+        "e": "Social Media Ads cost money. The highlighted no-money channels are Content Marketing, Influencer Marketing, Organic Social Media Posts, and Community Engagement (W12S24 p19)."
+      },
+      {
+        "q": "In the Dream 100 framework, what does \"dig your well before you're thirsty\" mean?",
+        "o": [
+          "Buy ads before launch",
+          "Build relationships with influencers by engaging and adding value before asking for anything",
+          "Collect emails before building the product",
+          "Target celebrities first"
+        ],
+        "a": 1,
+        "e": "Start building relationships with these influencers before asking for anything: engage with their content, comment, add value (W12S24 p20)."
+      },
+      {
+        "q": "ClarityBridge's zero ad spend run got 42 leads from 149 link clicks. What was its lead conversion rate, rounded?",
+        "o": ["3.5%", "6.3%", "28.2%", "42%"],
+        "a": 2,
+        "e": "42 / 149 x 100 = 28.19%, which matches the 28.19% L-CR on Swain's slide (W12S24 p24)."
+      },
+      {
+        "q": "What is the A27 Zero Budget Traffic click target?",
+        "o": [
+          "10+ clicks",
+          "50+ clicks",
+          "100+ legit clicks from real people in your target audience",
+          "1,000+ impressions"
+        ],
+        "a": 2,
+        "e": "Objective: drive 100+ legit clicks to your landing page; they must be clicks from real people in your target audience (W12S24 p18; W13S25 p15)."
+      }
+    ],
+    "cards": [
+      {
+        "front": "Swain's 4 no-money traffic channels",
+        "back": "Content marketing, influencer marketing, organic social media posts, community engagement (Reddit, Quora, Discord, niche FB groups). (W12S24 p19)"
+      },
+      {
+        "front": "Dream 100 steps",
+        "back": "1 Identify the 100 who already have your dream customers. 2 Dig your well before you're thirsty. 3 The ask. (W12S24 p20)"
+      },
+      {
+        "front": "Trojan Horse Method",
+        "back": "Invite the influencer to be featured in your content (podcast, blog) instead of cold-pitching, so they share it. (W12S24 p20)"
+      },
+      {
+        "front": "Micro-influencer",
+        "back": "10k to 50k engaged followers, accessible and niche-relevant; better for startups than celebrities. (W12S24 p20)"
+      },
+      {
+        "front": "ClarityBridge zero-budget result",
+        "back": "42 leads + 1 purchase, 149 clicks, 6.32% CTR, 28.19% L-CR, $0 CPL, validated. FB ads: 0.90% L-CR, $17.93 CPL. (W12S24 p23-25)"
+      }
+    ],
+    "scenario": "What are zero budget traffic strategies? Why do they matter for validating a product? How would a product lead at a student startup with no marketing budget get 100+ real target-audience clicks to its landing page in two weeks, and how would they know which channel worked?"
+  },
+  {
+    "id": "ctr",
+    "title": "CTR: How to Calculate and Benchmark",
+    "cite": "W13S25",
+    "oneLiner": "Out of everyone who saw your ad or post, CTR is the percent who clicked it, so it tells you whether people found it interesting.",
+    "teach": [
+      {
+        "h": "Definition",
+        "body": "Click-Through Rate is the percentage of people who see your ad and click on it. Swain says it measures interest. It reflects the desirability of your concept and the clarity of your messaging.",
+        "cite": "W11S22 p27"
+      },
+      {
+        "h": "The formula",
+        "body": "CTR = (Clicks / Impressions) x 100. Clicks are clicks on ads or a post; impressions are how many times it was seen. Swain's worked example: 1,750 clicks / 10,000 impressions x 100 = 17.5% CTR.",
+        "cite": "W13S25 p11"
+      },
+      {
+        "h": "Benchmark tiers",
+        "body": "Swain's CTR benchmarks for ad creative validation: Excellent: 3%+. High: 2% to 2.9%. Average: 1% to 1.9%. Needs Revision: < 1%. A CTR above 2% usually means the creative and messaging are resonating.",
+        "cite": "W13S25 p12"
+      },
+      {
+        "h": "What each tier means",
+        "body": "On the W11 version of the slide: Excellent 3.0%+ means strong interest, message and creative resonate. High 2.0 to 2.9% is promising, audience targeting and message are aligned. Average 1.0 to 1.9% is okay. Needs Revision under 1.0% means message or targeting is likely misaligned, so test new creative or audience. High CTR = \"People are curious enough to learn more.\"",
+        "cite": "W11S22 p27"
+      },
+      {
+        "h": "CTR is set before launch",
+        "body": "Swain's step 4 for preparing a Meta audience: define success metrics before you launch, setting initial targets for CTR and CVR. These benchmarks guide how you interpret ad performance later.",
+        "cite": "W11S22 p25"
+      },
+      {
+        "h": "Reading CTR with CVR",
+        "body": "If CVR is below 10% but CTR is high, the creative is good but the landing page or value prop is weak. If CVR is above 20% but CTR is low, the landing page is good but the creative targeting is off. CTR diagnoses the ad; CVR diagnoses the page.",
+        "cite": "W13S25 p16"
+      },
+      {
+        "h": "A27 note and a real example",
+        "body": "You are not required to measure CTR for A27 Zero Budget Traffic, but Swain shows how to calculate it. In the ClarityBridge case, the zero-budget run had 149 link clicks on 8,686 impressions for a 6.32% CTR, with an ideal rate key of CTR > 3%.",
+        "cite": "W13S25 p11; W12S24 p24"
+      }
+    ],
+    "what": "CTR, Click-Through Rate, is the percentage of people who saw an ad or post and clicked it: CTR = (Clicks / Impressions) x 100. It measures interest, the desirability of the concept and the clarity of the message.",
+    "why": "CTR tells you whether the ad creative and targeting are working before you spend more. Swain's tiers are Excellent 3%+, High 2% to 2.9%, Average 1% to 1.9%, Needs Revision under 1%; above 2% usually means the creative and messaging resonate, under 1% means message or targeting is likely misaligned.",
+    "how": "Set a CTR target before launch, then divide clicks by impressions and compare to the tiers. Example: 1,750 clicks on 10,000 impressions is 17.5%. A product lead would pair CTR with CVR: high CTR but CVR under 10% means fix the landing page, while low CTR with good CVR means fix the creative or targeting.",
+    "keyPoints": [
+      {
+        "part": "what",
+        "text": "CTR = (Clicks / Impressions) x 100; percentage of people who see your ad and click it.",
+        "cite": "W13S25 p11; W11S22 p27"
+      },
+      {
+        "part": "what",
+        "text": "CTR measures interest: desirability of the concept and clarity of messaging.",
+        "cite": "W11S22 p27"
+      },
+      {
+        "part": "why",
+        "text": "Benchmarks: Excellent 3%+, High 2% to 2.9%, Average 1% to 1.9%, Needs Revision under 1%.",
+        "cite": "W13S25 p12"
+      },
+      {
+        "part": "why",
+        "text": "Above 2% usually means creative and messaging resonate; under 1% means message or targeting likely misaligned, test new creative or audience.",
+        "cite": "W13S25 p12; W11S22 p27"
+      },
+      {
+        "part": "how",
+        "text": "Worked example: 1,750 clicks / 10,000 impressions x 100 = 17.5% CTR.",
+        "cite": "W13S25 p11"
+      },
+      {
+        "part": "how",
+        "text": "Set CTR and CVR targets before launch so you can interpret results.",
+        "cite": "W11S22 p25"
+      },
+      {
+        "part": "how",
+        "text": "High CTR plus CVR below 10% means good creative but weak landing page or value prop.",
+        "cite": "W13S25 p16"
+      }
+    ],
+    "kyber": "If a Kyber ad aimed at college students planning group trips got 30 clicks on 1,000 impressions (a made-up practice example, not real Kyber data), CTR = 30 / 1,000 x 100 = 3.0%, Excellent on Swain's scale, meaning the split-the-bill message resonates. A27 did not require CTR, and Kyber's A27 numbers (23 visitors, 17 reservations) include no impression count, so its CTR can't be calculated from them.",
+    "mistakes": [
+      "Dividing by clicks instead of impressions, or forgetting the x 100.",
+      "Swapping CTR and CVR: CTR is clicks over impressions (interest), CVR is conversions over clicks (intent).",
+      "Misplacing the tier edges: 2% is High, not Average; 1% to 1.9% is Average; 3%+ is Excellent.",
+      "Blaming the landing page for a low CTR; CTR reflects the ad creative and targeting."
+    ],
+    "drills": [
+      {
+        "q": "An ad gets 45 clicks on 3,000 impressions. What is the CTR and Swain's tier?",
+        "o": [
+          "0.15%, Needs Revision",
+          "1.5%, Average",
+          "4.5%, Excellent",
+          "15%, Excellent"
+        ],
+        "a": 1,
+        "e": "45 / 3,000 x 100 = 1.5%. Swain's Average tier is 1% to 1.9% (W13S25 p11-12)."
+      },
+      {
+        "q": "An Instagram post gets 2,400 impressions and 60 link clicks. What is the CTR?",
+        "o": ["0.4%", "2.5%", "4.0%", "25%"],
+        "a": 1,
+        "e": "60 / 2,400 x 100 = 2.5%, which is High (2% to 2.9%) and above the 2% line where creative usually resonates (W13S25 p11-12)."
+      },
+      {
+        "q": "Your CTR is 0.7%. What does Swain say this likely means?",
+        "o": [
+          "Landing page friction",
+          "Message or targeting is likely misaligned; test new creative or audience",
+          "Strong product-audience fit",
+          "The ad is validated"
+        ],
+        "a": 1,
+        "e": "Needs Revision < 1.0%: message or targeting likely misaligned; test new creative or audience (W11S22 p27)."
+      },
+      {
+        "q": "CTR is high but CVR is under 10%. What is the diagnosis?",
+        "o": [
+          "Creative is weak",
+          "Creative is good but the landing page or value prop is weak",
+          "Targeting is off",
+          "Everything is validated"
+        ],
+        "a": 1,
+        "e": "Swain: CVR below 10% but CTR high means the creative is good but the landing page/value prop is weak (W13S25 p16)."
+      }
+    ],
+    "cards": [
+      {
+        "front": "CTR formula",
+        "back": "(Clicks / Impressions) x 100. Example: 1,750 / 10,000 x 100 = 17.5%. (W13S25 p11)"
+      },
+      {
+        "front": "CTR tiers",
+        "back": "Excellent 3%+. High 2% to 2.9%. Average 1% to 1.9%. Needs Revision < 1%. (W13S25 p12)"
+      },
+      {
+        "front": "What CTR measures",
+        "back": "Interest: desirability of the concept and clarity of messaging. High CTR = people are curious enough to learn more. (W11S22 p27)"
+      },
+      {
+        "front": "CTR above 2% usually means...",
+        "back": "The creative and messaging are resonating. (W13S25 p12)"
+      }
+    ],
+    "scenario": "What does CTR mean and how do you calculate it? Why does it matter? A product lead at a meal-kit startup runs an Instagram ad that gets 8,000 impressions and 120 clicks: calculate the CTR, place it on Swain's benchmark scale, and say what they should do next."
+  },
+  {
+    "id": "cvr",
+    "title": "CVR: How to Calculate and Benchmark",
+    "cite": "W13S25",
+    "oneLiner": "Out of everyone who clicked through to your landing page, CVR is the percent who actually signed up, so it tells you whether people care enough to act.",
+    "teach": [
+      {
+        "h": "Definition",
+        "body": "Conversion Rate is the percentage of people who complete your landing page goal, for example an email sign-up. Swain says it measures intent. It reflects trust and motivation.",
+        "cite": "W11S22 p27"
+      },
+      {
+        "h": "What counts as a conversion",
+        "body": "For A27 Zero Budget Traffic, a Conversion (aka a Lead) is an authentic email address that you collect from traffic that arrives at your landing page.",
+        "cite": "W13S25 p13"
+      },
+      {
+        "h": "The formula and Swain's example",
+        "body": "Step 1: sum the clicks you acquired, e.g. visitors to your landing page. Step 2: sum the email addresses collected. Step 3: CVR = Conversions / Clicks x 100. Example: 350 conversions divided by 1,750 clicks = 0.2 x 100 = 20%.",
+        "cite": "W13S25 p13"
+      },
+      {
+        "h": "Benchmark tiers",
+        "body": "CVR benchmarks for landing page validation: 20 to 40%+ CVR = High, validated, strong market signal. 11 to 19% CVR = Medium, promising but not validated. 0 to 10% CVR = Needs Revision, not validated. 20% or more is the Validation Threshold.",
+        "cite": "W13S25 p14"
+      },
+      {
+        "h": "What the tiers mean (W11 version)",
+        "body": "High 20% to 40%+: strong signal of user intent, clear product-audience fit. Medium 11 to 19%: moderate intent, message and landing page work but could improve clarity or incentive. Needs Revision under 10%: weak intent, likely landing page friction or offer mismatch. High CVR = \"People don't just click, they care enough to sign up.\"",
+        "cite": "W11S22 p27"
+      },
+      {
+        "h": "Where the 20% threshold is used",
+        "body": "Swain says the 20% threshold is widely used in early-stage startup validation, DTC growth marketing, SaaS pre-launch waitlists, no-code product testing communities like Product Hunt, and YC-style smoke test validation. You are graded on sound process for calculating CVR, not on whether you are validated.",
+        "cite": "W13S25 p14"
+      },
+      {
+        "h": "Counting the clicks",
+        "body": "Swain gives three ways to measure clicks: Bitly (3 to 10 links, one per source, check the Bitly dashboard), UTM parameters (utm_source, utm_medium, utm_campaign, one link per source, check Google Analytics or Bitly), or a team-defined process. The A27 report must explain how you tracked clicks.",
+        "cite": "W13S25 p15"
+      }
+    ],
+    "what": "CVR, Conversion Rate, is the percentage of landing page visitors who complete the page's goal, such as giving an authentic email address: CVR = Conversions / Clicks x 100. It measures intent, reflecting trust and motivation.",
+    "why": "CVR is Swain's validation test for the landing page. 20 to 40%+ is High and validated, 11 to 19% is Medium and promising but not validated, 0 to 10% Needs Revision; 20% is the validation threshold used in early-stage startup validation and YC-style smoke tests.",
+    "how": "Track clicks per source with Bitly or UTM links, count authentic emails, and divide: 350 emails on 1,750 clicks = 20%. A product lead compares against the 20% threshold to decide pursue or pivot, and reads CVR with CTR: CVR above 20% with low CTR means the page works but the ad targeting is off, while CVR under 10% with high CTR means fix the page or value prop.",
+    "keyPoints": [
+      {
+        "part": "what",
+        "text": "CVR = Conversions / Clicks x 100; percentage who complete the landing page goal (e.g. email sign-up).",
+        "cite": "W13S25 p13; W11S22 p27"
+      },
+      {
+        "part": "what",
+        "text": "For A27 a conversion (aka a lead) is an authentic email address collected from landing page traffic.",
+        "cite": "W13S25 p13"
+      },
+      {
+        "part": "why",
+        "text": "CVR measures intent and reflects trust and motivation.",
+        "cite": "W11S22 p27"
+      },
+      {
+        "part": "why",
+        "text": "Tiers: 20 to 40%+ High, validated; 11 to 19% Medium, promising but not validated; 0 to 10% Needs Revision, not validated; 20% is the validation threshold.",
+        "cite": "W13S25 p14"
+      },
+      {
+        "part": "how",
+        "text": "Worked example: 350 conversions / 1,750 clicks = 0.2 x 100 = 20%.",
+        "cite": "W13S25 p13"
+      },
+      {
+        "part": "how",
+        "text": "Measure clicks with Bitly links per source, UTM parameters, or a team-defined process, and explain the method in the report.",
+        "cite": "W13S25 p15"
+      },
+      {
+        "part": "how",
+        "text": "CVR above 20% but CTR low means the landing page is good but creative targeting is off.",
+        "cite": "W13S25 p16"
+      },
+      {
+        "part": "why",
+        "text": "Graded on sound process for calculating CVR, not on whether you hit validation.",
+        "cite": "W13S25 p14"
+      }
+    ],
+    "kyber": "Kyber's A27 zero budget traffic brought 23 new landing visitors and 17 reservations: CVR = 17 / 23 x 100 = 73.9%, well above Swain's 20% validation threshold, a strong signal that college students planning group dinners and trips care enough to sign up. Two process caveats to state on the exam: count a reservation as a conversion only if it captured an authentic email, per Swain's A27 definition, and 23 clicks is under the 100+ click requirement, so the sample is small.",
+    "mistakes": [
+      "Dividing conversions by impressions; CVR's denominator is clicks (landing page visitors).",
+      "Calling 11 to 19% validated; it is Medium, promising but not validated. Validation starts at 20%.",
+      "Counting fake or teammate emails; Swain requires authentic email addresses from real traffic.",
+      "Skipping how clicks were tracked; the A27 report must explain the tracking method.",
+      "Forgetting that the grade is on sound process for calculating CVR, not on the result."
+    ],
+    "drills": [
+      {
+        "q": "A landing page gets 120 visitors from tracked links and collects 30 authentic emails. What is the CVR and Swain's tier?",
+        "o": [
+          "4%, Needs Revision",
+          "25%, High, validated",
+          "15%, Medium",
+          "30%, Medium"
+        ],
+        "a": 1,
+        "e": "30 / 120 x 100 = 25%. 20 to 40%+ is High, validated, and 25% clears the 20% validation threshold (W13S25 p13-14)."
+      },
+      {
+        "q": "A team drives 400 clicks and collects 52 emails. What is the CVR and what does it mean?",
+        "o": [
+          "13%, Medium: promising but not validated",
+          "13%, High: validated",
+          "7.7%, Needs Revision",
+          "52%, High"
+        ],
+        "a": 0,
+        "e": "52 / 400 x 100 = 13%. 11 to 19% is Medium, promising but not validated (W13S25 p14)."
+      },
+      {
+        "q": "Under Swain's A27 definition, what counts as a conversion?",
+        "o": [
+          "Any click on the ad",
+          "A page view longer than 10 seconds",
+          "An authentic email address collected from landing page traffic",
+          "A like or share"
+        ],
+        "a": 2,
+        "e": "For A27, a Conversion (aka a Lead) is an authentic email address collected from traffic that arrives at your landing page (W13S25 p13)."
+      },
+      {
+        "q": "CVR is 28% but CTR is 0.6%. What does Swain say this indicates?",
+        "o": [
+          "Landing page is weak",
+          "Landing page is good but the creative targeting is off",
+          "Product is not validated",
+          "Need more emails"
+        ],
+        "a": 1,
+        "e": "CVR above 20% but CTR low means the landing page is good but the creative targeting is off (W13S25 p16)."
+      }
+    ],
+    "cards": [
+      {
+        "front": "CVR formula",
+        "back": "Conversions / Clicks x 100. Example: 350 / 1,750 = 0.2 x 100 = 20%. (W13S25 p13)"
+      },
+      {
+        "front": "CVR tiers",
+        "back": "20 to 40%+ High, validated. 11 to 19% Medium, promising not validated. 0 to 10% Needs Revision. 20%+ = validation threshold. (W13S25 p14)"
+      },
+      {
+        "front": "A27 conversion",
+        "back": "An authentic email address collected from traffic arriving at your landing page (aka a Lead). (W13S25 p13)"
+      },
+      {
+        "front": "What CVR measures",
+        "back": "Intent; reflects trust and motivation. High CVR = people don't just click, they care enough to sign up. (W11S22 p27)"
+      },
+      {
+        "front": "3 ways to track clicks",
+        "back": "Bitly link per source; UTM parameters (source, medium, campaign); team-defined process. (W13S25 p15)"
+      }
+    ],
+    "scenario": "What is CVR and how do you calculate it? Why does it matter for validating a product? A product lead at a campus food-delivery startup sends 600 people to a waitlist page and collects 90 emails: calculate the CVR, place it on Swain's scale, and explain what they should do next and how they would have tracked the clicks."
+  }
+]
