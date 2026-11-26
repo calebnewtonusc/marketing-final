@@ -1,5 +1,5 @@
 import { chromium, webkit } from "playwright";
-const url = "file://" + process.argv[2];
+const url = process.argv[2].startsWith("http") ? process.argv[2] : "file://" + process.argv[2];
 const out = process.argv[3];
 const errs = [];
 for (const [name, engine] of [["chromium", chromium], ["webkit", webkit]]) {
