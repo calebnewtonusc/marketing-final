@@ -1,0 +1,16 @@
+import { chromium } from "playwright";
+const [file, out] = process.argv.slice(2);
+const b = await chromium.launch({ headless: true, channel: "chrome" });
+const p = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+await p.goto("file://" + file);
+await p.screenshot({ path: `${out}/o-home.png` });
+await p.click(".hero-cta"); await p.waitForTimeout(450);
+await p.screenshot({ path: `${out}/o-f1.png` });
+await p.locator(".nav .cta").click(); await p.locator(".nav .cta").click(); await p.waitForTimeout(450);
+await p.screenshot({ path: `${out}/o-f3.png` });
+await p.goto("file://" + file);
+await p.locator(".row:not(.startrow)").nth(3).click();
+for (let i = 0; i < 2; i++) await p.locator(".nav .cta").click();
+await p.waitForTimeout(450);
+await p.screenshot({ path: `${out}/o-color.png` });
+await b.close();

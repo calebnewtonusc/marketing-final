@@ -15,8 +15,15 @@ for (const [name, engine] of [["chromium", chromium], ["webkit", webkit]]) {
     if (name === "chromium") await p.screenshot({ path: `${out}/home-${w}.png`, fullPage: false });
     // learn flow
     await p.click(".hero-cta");
+    let fsteps = 0;
+    while (!/Quick check/.test(await p.locator(".nav .cta").textContent())) { await p.click(".nav .cta"); fsteps++; }
+    await p.click(".nav .cta");
+    while (await p.locator(".opt:not([disabled])").count()) { await p.locator(".opt").first().click(); await p.click(".nav .cta"); }
+    const fdone = await p.locator(".big").textContent();
+    await p.locator(".nav .ghost", { hasText: "Home" }).click();
+    await p.locator(".row:not(.startrow)").first().click();
     let steps = 0;
-    while (await p.locator(".nav .cta", { hasText: /^Next$/ }).count()) { await p.click(".nav .cta"); steps++; }
+    while (!/Say it back/.test(await p.locator(".nav .cta").textContent())) { await p.click(".nav .cta"); steps++; }
     if (name === "chromium" && w === 390) await p.screenshot({ path: `${out}/lesson-${w}.png` });
     await p.locator(".nav .cta", { hasText: "Say it back" }).click();
     await p.fill("textarea", "What: contrast is difference, affinity is similarity. Why: controls emotional intensity. How: increase contrast at the climax of an ad");
@@ -45,7 +52,7 @@ for (const [name, engine] of [["chromium", chromium], ["webkit", webkit]]) {
     await p.locator(".nav .ghost", { hasText: "Home" }).click();
     await p.locator(".link", { hasText: "Cheat sheet" }).click();
     const sheetCards = await p.locator(".card").count();
-    console.log(`${name} ${w}: rows=${rows} scrollW=${sw} lessonSteps=${steps} kps=${kps} hints=${hints} checks=${checks} mock=${pct} drill=${dres} sheet=${sheetCards}`);
+    console.log(`${name} ${w}: rows=${rows} scrollW=${sw} foundation=${fsteps}cards ${fdone} lessonCards=${steps} kps=${kps} hints=${hints} checks=${checks} mock=${pct} drill=${dres} sheet=${sheetCards}`);
     await p.close();
   }
   await b.close();

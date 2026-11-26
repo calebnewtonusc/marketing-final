@@ -638,6 +638,34 @@
           padding: 18px;
         }
       }
+      .lprog{height:4px;border-radius:9px;background:var(--g3);overflow:hidden;margin:4px 0 14px}
+      .lprog i{display:block;height:100%;width:100%;background:var(--acc);transform-origin:left;transition:transform .3s var(--ease)}
+      .lcard{display:block;width:100%;text-align:left;background:var(--g2);border-radius:20px;padding:18px;box-shadow:inset 0 0 0 1px var(--hair);cursor:pointer;animation:in .3s var(--ease)}
+      .lcard.trap{box-shadow:inset 0 0 0 1.5px #ff7a6688;background:#2a1d1a}
+      .lcard.say{box-shadow:inset 0 0 0 1.5px #f4b24a88}
+      .lfig{background:#171513;border-radius:14px;padding:12px;margin-bottom:16px}
+      .lfig svg{display:block;width:100%;height:auto;max-height:46vh}
+      .lkick{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--acc);font-weight:800;margin-bottom:6px;font-family:Inter,sans-serif}
+      .lcard.trap .lkick{color:var(--bad)}
+      .ltext{font-size:clamp(19px,4.6vw,23px);line-height:1.38;font-weight:550;letter-spacing:-.01em;margin:0}
+      .ltext b{font-weight:800;color:#fff3dd;border-bottom:2px dotted var(--acc);cursor:help}
+      .ldef{margin-top:14px;font-size:15px;color:#d9d2c7;background:#171513;border-radius:12px;padding:12px 14px}
+      .ldef b{color:var(--acc)}
+      .lhint{font-size:12px;color:var(--dim);margin-top:12px;font-family:"JetBrains Mono",monospace}
+      .sayrow{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--hair);font-size:17px;line-height:1.4}
+      .sayrow:first-of-type{border-top:0}
+      .sayrow span{font-size:11px;font-weight:800;letter-spacing:.09em;color:var(--acc);text-transform:uppercase;padding-top:4px}
+      .fig-i{display:grid;gap:10px}
+      .swatch{height:110px;border-radius:12px}
+      .sl{display:grid;grid-template-columns:96px 1fr 64px;gap:10px;align-items:center;font-size:13px;color:var(--mut)}
+      .sl input{width:100%;accent-color:var(--acc);height:28px}
+      .sl b{text-align:right;color:var(--tx);font-family:"JetBrains Mono",monospace;font-size:12px}
+      .calcbig{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+      .calcbig span{font-weight:800;color:var(--mut)}
+      .calcbig b{font-size:46px;font-weight:900;letter-spacing:-.03em}
+      .calcbig em{font-style:normal;font-weight:800}
+      .figcap{font-size:13px;color:var(--mut);margin:0}
+      .startrow .num{color:var(--acc)}
     </style>
   </head>
   <body>
@@ -645,6 +673,9 @@
     <div class="nav hide" id="nav"><div class="in" id="navin"></div></div>
     <script>
       const DATA = /*DATA*/ [];
+      const BEATS = /*BEATS*/ {};
+      const FOUND = /*FOUND*/ [];
+      /*FIGS*/
       const ORDER = [
         "pillars",
         "contrast-affinity",
@@ -724,6 +755,7 @@
       }
       function go(fn) {
         clearInterval(timerId);
+        keyFn = null;
         window.scrollTo(0, 0);
         fn();
       }
@@ -774,7 +806,9 @@
         }
         const done = C.filter((c) => lvl(c.id) >= 2).length,
           mastered = C.filter((c) => lvl(c.id) >= 3).length;
-        const nextC = C.find((c) => lvl(c.id) < 2);
+        const fd = S.fdone || {};
+        const nextF = FOUND.find((f) => !fd[f.id]);
+        const nextC = nextF || C.find((c) => lvl(c.id) < 2);
         const lastMock = S.mocks[S.mocks.length - 1];
         root.innerHTML = "";
         root.appendChild(
@@ -788,7 +822,7 @@
           ),
         );
         const cta = $(
-          `<button class="hero-cta"><span class="k">${nextC ? `Next up · ${C.indexOf(nextC) + 1} of ${C.length}` : "Everything learned"}</span><b>${esc(nextC ? nextC.title : "Take a mock final")}</b><small>${nextC ? "Short lesson, say it back from memory, 3 quick checks. About 10 min." : "11 scenario questions, timed, graded on Swain's points"}</small></button>`,
+          `<button class="hero-cta"><span class="k">${nextF ? `Start here · ${FOUND.indexOf(nextF) + 1} of ${FOUND.length}` : nextC ? `Next up · ${C.indexOf(nextC) + 1} of ${C.length}` : "Everything learned"}</span><b>${esc(nextC ? nextC.title : "Take a mock final")}</b><small>${nextF ? "The midterm basics the final builds on, one idea per card. About 5 min." : nextC ? "One idea per card w a picture, then say it back and 3 quick checks. About 12 min." : "11 scenario questions, timed, graded on Swain's points"}</small></button>`,
         );
         cta.onclick = () => go(() => (nextC ? learn(nextC) : mockStart()));
         root.appendChild(cta);
@@ -824,7 +858,17 @@
           ),
         );
         root.appendChild(pl);
-        root.appendChild($(`<h2 class="label">The 18, in Swain's order</h2>`));
+        if (FOUND.length) {
+          root.appendChild($(`<h2 class="label">Start here: the midterm basics, rebuilt</h2>`));
+          const fl = $(`<div class="list"></div>`);
+          FOUND.forEach((f, i) => {
+            const r = $(`<button class="row startrow"><span class="num">${String.fromCharCode(65 + i)}</span><span><span class="t">${esc(f.title)}</span><br><span class="c">${esc(f.cite)}</span></span><span class="dot ${fd[f.id] ? "l3" : ""}"></span></button>`);
+            r.onclick = () => go(() => learn(f));
+            fl.appendChild(r);
+          });
+          root.appendChild(fl);
+        }
+        root.appendChild($(`<h2 class="label">The 18 on the final, in Swain's order</h2>`));
         const list = $(`<div class="list"></div>`);
         C.forEach((c, i) => {
           const r = $(
@@ -843,15 +887,93 @@
       }
 
       function header(c) {
-        const i = C.indexOf(c);
+        const i = c.isF ? FOUND.indexOf(c) : C.indexOf(c);
         const h = $(
-          `<div><button class="back">← All concepts</button><div class="step" style="margin-top:14px">${i + 1} OF ${C.length} · ${esc(c.cite)}</div><h2>${esc(c.title)}</h2></div>`,
+          `<div><button class="back">← All concepts</button><div class="step" style="margin-top:14px">${c.isF ? "START HERE · " + (i + 1) + " OF " + FOUND.length : i + 1 + " OF " + C.length} · ${esc(c.cite)}</div><h2>${esc(c.title)}</h2></div>`,
         );
         h.querySelector(".back").onclick = () => go(home);
         return h;
       }
 
+      const tagsafe = (t) => esc(t).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
       function learn(c) {
+        const isF = !!c.isF, bt = isF ? c : BEATS[c.id];
+        if (!bt || !bt.beats) return legacyLearn(c);
+        if (!isF) bump(c.id, 1);
+        const cards = bt.beats.map((b) => ({ kind: "beat", ...b }));
+        (bt.traps || []).forEach((t) => cards.push({ kind: "trap", h: "Exam trap", t: t.t, cite: t.cite }));
+        if (bt.say) cards.push({ kind: "say" });
+        if (!isF && c.kyber) cards.push({ kind: "kyber" });
+        let k = 0;
+        root.innerHTML = "";
+        root.appendChild(header(c));
+        const prog = $(`<div class="lprog"><i></i></div>`);
+        const holder = $(`<div></div>`);
+        root.append(prog, holder);
+        const gloss = Object.assign({}, ...FOUND.map((f) => f.gloss || {}), ...Object.values(BEATS).map((x) => x.gloss || {}));
+        function paint() {
+          const cd = cards[k];
+          prog.firstChild.style.transform = `scaleX(${(k + 1) / cards.length})`;
+          const card = $(`<button class="lcard ${cd.kind === "trap" ? "trap" : cd.kind === "say" ? "say" : ""}"></button>`);
+          if (cd.fig && FIG[cd.fig]) {
+            const f = $(`<div class="lfig"></div>`);
+            const out = FIG[cd.fig]();
+            typeof out === "string" ? (f.innerHTML = out) : f.appendChild(out);
+            card.appendChild(f);
+          }
+          if (cd.kind === "say") {
+            card.appendChild($(`<div><div class="lkick">Memorize this answer skeleton</div><div class="sayrow"><span>What</span><div>${esc(bt.say.what)}</div></div><div class="sayrow"><span>Why</span><div>${esc(bt.say.why)}</div></div><div class="sayrow"><span>How</span><div>${esc(bt.say.how)}</div></div></div>`));
+          } else if (cd.kind === "kyber") {
+            card.appendChild($(`<div><div class="lkick">On the exam, apply it. Ur team's version</div><p class="ltext" style="font-size:18px">${esc(c.kyber)}</p></div>`));
+          } else {
+            card.appendChild($(`<div><div class="lkick">${esc(cd.h || "")}</div><p class="ltext">${tagsafe(cd.t)}</p>${cd.cite ? `<span class="cite" style="margin-top:12px">${esc(cd.cite)}</span>` : ""}</div>`));
+          }
+          const def = $(`<div class="ldef hide"></div>`);
+          card.appendChild(def);
+          card.querySelectorAll(".ltext b").forEach((b) => {
+            const d = gloss[b.textContent.trim().toLowerCase()];
+            if (!d) return;
+            b.onclick = (e) => { e.stopPropagation(); def.innerHTML = `<b>${esc(b.textContent.trim())}</b>: ${esc(d)}`; def.classList.remove("hide"); };
+          });
+          if (k === 0) card.appendChild($(`<div class="lhint">Tap the card for next. Tap an underlined word to define it.</div>`));
+          card.onclick = () => step(1);
+          holder.innerHTML = "";
+          holder.appendChild(card);
+          setNav([
+            k ? btn("Back", "ghost", () => step(-1)) : null,
+            btn(k === cards.length - 1 ? (isF ? "Quick check" : "Say it back") : `Next · ${k + 1}/${cards.length}`, "cta", () => step(1)),
+          ]);
+        }
+        function step(d) {
+          if (d > 0 && k === cards.length - 1) return go(() => (isF ? foundCheck(c) : sayBack(c)));
+          k = Math.max(0, Math.min(cards.length - 1, k + d));
+          window.scrollTo(0, 0);
+          paint();
+        }
+        keyFn = (e) => { if (e.target.closest && e.target.closest("textarea,input")) return; if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); step(1); } if (e.key === "ArrowLeft") step(-1); };
+        paint();
+      }
+      let keyFn = null;
+      document.addEventListener("keydown", (e) => keyFn && keyFn(e));
+      function foundCheck(c) {
+        let k = 0, right = 0;
+        const ds = c.drills || [];
+        const nx = FOUND[FOUND.indexOf(c) + 1];
+        function show() {
+          root.innerHTML = ""; root.appendChild(header(c));
+          root.appendChild(mcq(ds[k], (ok) => { if (ok) right++; setNav([btn(k + 1 < ds.length ? "Next check" : "Done", "cta", () => { k++; k < ds.length ? go(show) : go(fin); })]); }, `CHECK ${k + 1} OF ${ds.length}`));
+          setNav([]);
+        }
+        function fin() {
+          S.fdone = S.fdone || {}; S.fdone[c.id] = true; save();
+          root.innerHTML = ""; root.appendChild(header(c));
+          root.appendChild($(`<div class="card" style="text-align:center;padding:30px 20px"><p class="big">${right}/${ds.length}</p><p class="sub" style="margin:10px 0 0">${nx ? "Foundation down. Next one builds on it." : "Foundations done. Now the 18 final concepts will make sense."}</p></div>`));
+          setNav([btn("Home", "ghost", () => go(home)), btn(nx ? "Next foundation" : "Start the 18", "cta", () => go(() => learn(nx || C[0])))]);
+        }
+        ds.length ? show() : fin();
+      }
+      function legacyLearn(c) {
+
         let k = 0;
         bump(c.id, 1);
         root.innerHTML = "";

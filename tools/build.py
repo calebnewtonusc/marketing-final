@@ -13,7 +13,35 @@ for d in data:
     for q in d["drills"]:
         assert 0 <= q["a"] < len(q["o"]), (d["id"], q["q"])
 blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+FIGIDS = set(re.findall(r"^  (\w+): \(", (root / "src/figs.js").read_text(), re.M))
+beats, found = {}, []
+for f in sorted((root / "content/beats").glob("*.json")):
+    d = json.loads(f.read_text())
+    if f.stem == "foundations":
+        for k, v in d.items():
+            found.append({"id": k, "isF": True, **v})
+    else:
+        beats.update(d)
+for k, v in list(beats.items()) + [(f["id"], f) for f in found]:
+    bs = v["beats"]
+    figs = [b.get("fig") for b in bs]
+    for i, b in enumerate(bs):  # a card w no figure borrows the nearest one in its lesson, like the bio app
+        if not b.get("fig"):
+            near = [figs[j] for j in sorted(range(len(bs)), key=lambda j: abs(j - i)) if figs[j]]
+            b["fig"] = near[0] if near else None
+    for b in bs:
+        if k == "media" and not b.get("fig"):
+            b["fig"] = "oep"
+        assert not b.get("fig") or b["fig"] in FIGIDS, (k, b.get("fig"))
+        n = len(re.sub(r"<[^>]+>", "", b["t"]).split())
+        assert n <= 32, (k, n, b["t"])
+missing = [d["id"] for d in data if d["id"] not in beats]
+print("beats for", len(beats), "of", len(data), "concepts; missing:", missing, "| foundations:", len(found))
 src = (root / "src/app.html").read_text()
+dump = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
+src = re.sub(r"/\*BEATS\*/\s*\{\}", lambda m: dump(beats), src, count=1)
+src = re.sub(r"/\*FOUND\*/\s*\[\]", lambda m: dump(found), src, count=1)
+src = src.replace("/*FIGS*/", (root / "src/figs.js").read_text(), 1)
 html, n = re.subn(r"/\*DATA\*/\s*\[\]", lambda m: blob, src, count=1)
 assert n == 1, "DATA placeholder not found"
 bad = [c for c in ("—", "–") if c in html]
