@@ -20,10 +20,38 @@
         "cite": "W8S16 p20, p22, p37"
       },
       {
+        "h": "Space has three meanings",
+        "t": "Space means the physical scene, its flattened screen image, and the screen's size and shape. Each affects how you arrange a picture.",
+        "fig": "sevenPillars",
+        "cite": "W8S16 p22",
+        "labMode": 0
+      },
+      {
+        "h": "Shape changes feeling",
+        "t": "Swain asks which shape is Kiki and which is Buuba. The names fit differently because visual cues can affect feeling before an explanation.",
+        "fig": "kikiBouba",
+        "cite": "W8S16 p17-18",
+        "labMode": 2
+      },
+      {
         "h": "Tone and color",
         "t": "Tone means light and dark. Color means the colors you choose. A bright button against a dark background catches attention.",
         "fig": "hsb",
         "cite": "W8S16 p20, p49; W9S18 p39"
+      },
+      {
+        "h": "Light creates visible edges",
+        "t": "Light and shadow let you perceive lines and patterns. Change the brightness difference between objects and their edges become more or less apparent.",
+        "fig": "contrastAffinity",
+        "cite": "W8S16 p49-50",
+        "labMode": 3
+      },
+      {
+        "h": "Where tone comes from",
+        "t": "Tone ranges from black to white. You control it through scene design, lighting, and exposure: how much light the camera records.",
+        "fig": "hsb",
+        "cite": "W8S16 p50",
+        "labMode": 3
       },
       {
         "h": "Movement and rhythm",
@@ -42,6 +70,20 @@
         "t": "For a signup page, use tone to brighten the signup button and line to lead the eye toward it. Each choice has a job.",
         "fig": "landingPage",
         "cite": "W8S16 p13, p46, p49; W9S18 p39"
+      },
+      {
+        "h": "Worked example: find the problem",
+        "t": "Imagine a signup button as dark as its background. The action is hard to distinguish. Changing its wording alone leaves that visual problem.",
+        "fig": "landingPage",
+        "cite": "W8S16 p20, p49; W9S18 p39",
+        "labMode": 3
+      },
+      {
+        "h": "Worked example: change a pillar",
+        "t": "Brighten only the button. The tonal difference increases; attention moves toward the action. You used a pillar deliberately, rather than decorating everything.",
+        "fig": "landingPage",
+        "cite": "W8S16 p20, p49; W9S18 p39",
+        "labMode": 3
       }
     ],
     "traps": [
@@ -51,9 +93,9 @@
       }
     ],
     "say": {
-      "what": "Seven components: space, line, shape, tone, color, movement, rhythm.",
-      "why": "Their contrast or similarity controls attention and emotional intensity.",
-      "how": "Name two components and explain how each guides attention toward your page goal."
+      "what": "Seven visual components: space, line, shape, tone, color, movement, rhythm. Space includes the physical scene, screen image, and screen shape.",
+      "why": "Changing their contrast or similarity controls attention and emotional intensity. Light and shadow make lines and patterns visible.",
+      "how": "Use tone to distinguish the action button and line to guide the eye toward it; explain the intended effect of both."
     },
     "gloss": {
       "space": "How elements occupy the frame and create a feeling of depth.",
@@ -94,6 +136,20 @@
         "cite": "W8S16 p20"
       },
       {
+        "h": "Start with a quiet scene",
+        "t": "Picture four similar product boxes. Their repeated shapes and similar tones create affinity. Nothing strongly differs from its neighbors.",
+        "fig": "contrastAffinity",
+        "cite": "W8S16 p20",
+        "labMode": 0
+      },
+      {
+        "h": "Now change one thing",
+        "t": "Make one box much brighter. You added tonal contrast. That box now has a stronger claim on attention because its surroundings stayed similar.",
+        "fig": "contrastAffinity",
+        "cite": "W8S16 p20",
+        "labMode": 1
+      },
+      {
         "h": "Try it on a page",
         "t": "A <b>call to action</b> asks the visitor to act, such as Sign up. Swain makes a green page's button red.",
         "fig": "landingPage",
@@ -104,6 +160,20 @@
         "t": "Use similarity around the page for calm, then difference at the signup button to guide attention. Explain the intended effect.",
         "fig": "landingPage",
         "cite": "W8S16 p20; W9S18 p40"
+      },
+      {
+        "h": "It applies beyond color",
+        "t": "In a video, matching movement and regular editing can create affinity. Suddenly reverse movement or break the editing pattern to introduce contrast.",
+        "fig": "movement",
+        "cite": "W8S16 p20; W9S18 p49, p51-53",
+        "labMode": 1
+      },
+      {
+        "h": "Explain the cause, not a preference",
+        "t": "For a calm checkout page, keep the layout consistent but distinguish the payment button. Say which similarity creates calm and which difference attracts attention.",
+        "fig": "landingPage",
+        "cite": "W8S16 p20; W9S18 p40",
+        "labMode": 1
       }
     ],
     "traps": [
@@ -134,6 +204,20 @@
         "cite": "W8S16 p39"
       },
       {
+        "h": "Why line has so much influence",
+        "t": "Lines help control space, movement, rhythm, and attention. Shapes are constructed from lines. This is why Swain calls line the most important component.",
+        "fig": "linearMotif",
+        "cite": "W8S16 p37",
+        "labMode": 0
+      },
+      {
+        "h": "Some lines exist only in your mind",
+        "t": "An imaginary line appears when your eye connects separate points of interest. This mental connection is called closure; no drawn line is necessary.",
+        "fig": "linearMotif",
+        "cite": "W8S16 p38",
+        "labMode": 0
+      },
+      {
         "h": "Lines steer attention",
         "t": "A line can lead the eye toward a subject. Swain shows a diagonal leading to a soldier's face in Saving Private Ryan.",
         "fig": "lineDiag",
@@ -162,6 +246,27 @@
         "t": "For a shoe ad, arrange a leg or trail diagonally toward the shoe. The main line should lead to what matters.",
         "fig": "lineDiag",
         "cite": "W8S16 p46"
+      },
+      {
+        "h": "Worked example: a missed subject",
+        "t": "Imagine a shoe ad where the trail points away from the shoe. Its dominant line guides attention away from the subject you need noticed.",
+        "fig": "lineDiag",
+        "cite": "W8S16 p46",
+        "labMode": 0
+      },
+      {
+        "h": "Change the composition",
+        "t": "Reframe the photograph so the trail angles toward the shoe. The shoe stays the same; the line arrangement changes the viewer's path.",
+        "fig": "lineDiag",
+        "cite": "W8S16 p41, p46",
+        "labMode": 1
+      },
+      {
+        "h": "Check the result",
+        "t": "Squint again: can you trace the main line to the subject? Explain how the arrangement directs attention, not merely that diagonals look exciting.",
+        "fig": "linearMotif",
+        "cite": "W8S16 p39, p46",
+        "labMode": 1
       }
     ],
     "traps": [
@@ -171,9 +276,9 @@
       }
     ],
     "say": {
-      "what": "Linear motif is the arrangement of still or moving lines in a frame.",
-      "why": "It simplifies composition so you can control attention and intensity.",
-      "how": "Squint at an ad and arrange dominant lines to guide the eye toward its subject or action."
+      "what": "Linear motif is the arrangement of still or moving lines in a frame. Some lines are imaginary connections made through closure.",
+      "why": "Lines help control space, movement, rhythm, and attention. Their arrangement changes visual intensity and where the eye goes.",
+      "how": "Squint at the layout, find its dominant lines, and arrange them to lead toward the subject or action."
     },
     "gloss": {
       "linear motif": "The arrangement of stationary or moving lines in a frame.",
@@ -193,6 +298,36 @@
         "t": "Hue is position on the color wheel: red, green, blue, and so on. It helps set the emotional character of a brand.",
         "fig": "colorWheel",
         "cite": "W9S18 p36-37"
+      },
+      {
+        "h": "Swain's warm hues",
+        "t": "Swain associates red with energy, danger, love, passion; orange with warmth, friendliness, fun, energy. Choose the association that fits the story.",
+        "fig": "colorWheel",
+        "cite": "W9S18 p13-16"
+      },
+      {
+        "h": "Yellow and green",
+        "t": "Swain associates yellow with joy, intellect, attention, concentration; green with growth, success, health, peace, nature, environment. These are strategic associations, not guarantees.",
+        "fig": "colorWheel",
+        "cite": "W9S18 p17-20"
+      },
+      {
+        "h": "Blue and purple",
+        "t": "Swain associates blue with trustworthiness, professionalism, calm, refreshment; purple with romance, luxury, success, abundance. His examples include PayPal for trust and Cadbury for luxury.",
+        "fig": "colorWheel",
+        "cite": "W9S18 p21-24"
+      },
+      {
+        "h": "Pink and brown",
+        "t": "Swain associates pink with innocence, optimism, femininity; brown with outdoors, restraint, trust, earthiness. His brand examples include Lyft for optimism and UPS for trust.",
+        "fig": "colorWheel",
+        "cite": "W9S18 p25-31"
+      },
+      {
+        "h": "White and black",
+        "t": "Swain associates white with spirituality, science, purity, cleanliness; black with luxury, prestige, strength, mystery. The intended brand story helps choose among them.",
+        "fig": "colorWheel",
+        "cite": "W9S18 p32-35"
       },
       {
         "h": "Brightness: light or dark",
@@ -217,6 +352,18 @@
         "t": "For a calm app, try muted backgrounds, a brand hue fitting its mood, and a brighter action button. Explain each control's job.",
         "fig": "hsb",
         "cite": "W9S18 p36-39"
+      },
+      {
+        "h": "Worked example: calm telehealth",
+        "t": "Try blue for the calm, trustworthy association Swain teaches. That chooses hue. It does not yet decide how bright or vivid the screen should be.",
+        "fig": "hsb",
+        "cite": "W9S18 p21-22, p36-39"
+      },
+      {
+        "h": "Finish the same example",
+        "t": "Mute the background for a softer mood, then brighten the booking button for attention. Name saturation and brightness separately when explaining those changes.",
+        "fig": "hsb",
+        "cite": "W9S18 p36-39"
       }
     ],
     "traps": [
@@ -226,15 +373,118 @@
       }
     ],
     "say": {
-      "what": "Hue is which color; brightness is light or dark; saturation is vivid or muted.",
-      "why": "They shape emotional character, attention, and mood.",
-      "how": "Choose a hue for brand tone, brightness for focus, and saturation for the intended energy."
+      "what": "Hue is which color; brightness is light or dark; saturation is vivid or muted. Swain gives hue associations such as blue for trust.",
+      "why": "The controls shape emotional character, attention, and mood. Use the intended brand story to justify the color choices.",
+      "how": "Choose hue for a fitting association, brightness to emphasize the action, and saturation for the intended energy."
     },
     "gloss": {
       "hue": "Which color, represented by position on a color wheel.",
       "brightness": "How light or dark a color is.",
       "saturation": "How vivid or muted a color is."
-    }
+    },
+    "atlas": [
+      {
+        "hue": "Red",
+        "associations": [
+          "Energy",
+          "Danger",
+          "Love",
+          "Passion"
+        ],
+        "cite": "W9S18 p13-14"
+      },
+      {
+        "hue": "Orange",
+        "associations": [
+          "Warm",
+          "Friendly",
+          "Fun",
+          "Energy"
+        ],
+        "cite": "W9S18 p15-16"
+      },
+      {
+        "hue": "Yellow",
+        "associations": [
+          "Joy",
+          "Intellect",
+          "Attention",
+          "Concentration"
+        ],
+        "cite": "W9S18 p17-18"
+      },
+      {
+        "hue": "Green",
+        "associations": [
+          "Growth",
+          "Success",
+          "Health",
+          "Peace",
+          "Nature",
+          "Environment"
+        ],
+        "cite": "W9S18 p19-20"
+      },
+      {
+        "hue": "Blue",
+        "associations": [
+          "Trustworthy",
+          "Professional",
+          "Calm",
+          "Refreshing"
+        ],
+        "cite": "W9S18 p21-22"
+      },
+      {
+        "hue": "Purple",
+        "associations": [
+          "Romance",
+          "Luxury",
+          "Success",
+          "Abundance"
+        ],
+        "cite": "W9S18 p23-24"
+      },
+      {
+        "hue": "Pink",
+        "associations": [
+          "Innocence",
+          "Optimism",
+          "Femininity"
+        ],
+        "cite": "W9S18 p25-26"
+      },
+      {
+        "hue": "Brown",
+        "associations": [
+          "Outdoors",
+          "Restraint",
+          "Trust",
+          "Earthy"
+        ],
+        "cite": "W9S18 p27-31"
+      },
+      {
+        "hue": "White",
+        "associations": [
+          "Spirituality",
+          "Science",
+          "Pureness",
+          "Cleanliness"
+        ],
+        "cite": "W9S18 p32-33"
+      },
+      {
+        "hue": "Black",
+        "associations": [
+          "Luxury",
+          "Prestige",
+          "Strength",
+          "Mystery"
+        ],
+        "cite": "W9S18 p34-35"
+      }
+    ]
   },
   "color-story": {
     "beats": [
@@ -279,6 +529,34 @@
         "t": "In a video, plan colors across its scenes. A palette change can signal a character's changing emotional state.",
         "fig": "colorArc",
         "cite": "W9S18 p37, p43"
+      },
+      {
+        "h": "Worked example: first scene",
+        "t": "A sleep-app video begins in cool, muted colors while the character feels disconnected. The palette supports that emotional state rather than adding random decoration.",
+        "fig": "colorArc",
+        "cite": "W9S18 p36-38, p42",
+        "labMode": 2
+      },
+      {
+        "h": "Worked example: transformation",
+        "t": "After the character finds relief, change the palette to support that changed state. Explain the emotional difference between the scenes, not just their color names.",
+        "fig": "colorArc",
+        "cite": "W9S18 p36-37, p43",
+        "labMode": 2
+      },
+      {
+        "h": "Follow a character across time",
+        "t": "Swain's Breaking Bad chart tracks characters' clothing colors across story events. The lesson is to plan visual change across a narrative, not isolated frames.",
+        "fig": "colorArc",
+        "cite": "W9S18 p43",
+        "labMode": 2
+      },
+      {
+        "h": "Separate mood from focus",
+        "t": "For the landing page, analogous backgrounds maintain calm. A complementary action button adds one deliberate contrast point. The page and button have different jobs.",
+        "fig": "landingPage",
+        "cite": "W9S18 p40",
+        "labMode": 1
       }
     ],
     "traps": [
@@ -318,6 +596,19 @@
         "cite": "W9S18 p47"
       },
       {
+        "h": "A closer view changes the feeling",
+        "t": "A camera push-in moves closer to a subject. Swain says it can communicate intimacy or tension while directing attention to that subject.",
+        "fig": "movement",
+        "cite": "W9S18 p45",
+        "labMode": 2
+      },
+      {
+        "h": "Movement is perceived relatively",
+        "t": "In induced movement, a moving object can make a nearby stationary object seem to move. The effect depends on perceiving objects relative to each other.",
+        "fig": "movement",
+        "cite": "W9S18 p48"
+      },
+      {
         "h": "Matching movement: affinity",
         "t": "When objects move in the same direction at a matched pace, movement has affinity. It feels controlled, cohesive, and predictable.",
         "fig": "movement",
@@ -334,6 +625,27 @@
         "t": "For an e-bike ad, opposing traffic can show stress. Then smoothly follow the rider to show the calmer experience after using the bike.",
         "fig": "movement",
         "cite": "W9S18 p45-49"
+      },
+      {
+        "h": "Worked example: show the problem",
+        "t": "In an e-bike ad, let traffic move against the rider's path. The conflicting directions create contrast and can communicate stress.",
+        "fig": "movement",
+        "cite": "W9S18 p49",
+        "labMode": 1
+      },
+      {
+        "h": "Worked example: show the resolution",
+        "t": "Now smoothly follow the rider at a matched pace. The motion becomes consistent, creating affinity and continuity instead of the earlier conflict.",
+        "fig": "movement",
+        "cite": "W9S18 p45, p49",
+        "labMode": 0
+      },
+      {
+        "h": "Explain what actually changed",
+        "t": "The rider did not have to stop. Direction and pace became consistent. Describe that cause before naming the calmer feeling it is meant to create.",
+        "fig": "movement",
+        "cite": "W9S18 p49",
+        "labMode": 0
       }
     ],
     "traps": [
@@ -343,9 +655,9 @@
       }
     ],
     "say": {
-      "what": "Movement comes from objects, the camera, or changing viewer attention.",
-      "why": "Matching movement feels stable; sudden or conflicting movement raises tension and attracts attention.",
-      "how": "Use contrasting motion to show a problem, then smooth matching motion to show the outcome."
+      "what": "Movement comes from objects, camera motion, or changing viewer attention. Matching movement creates affinity; sudden or conflicting movement creates contrast.",
+      "why": "Movement attracts attention. Consistency feels controlled; disruption can create tension, instability, or surprise.",
+      "how": "Show conflicting motion during the problem, then smoothly match the subject's pace during the resolution. Explain the change and its emotional effect."
     },
     "gloss": {}
   },
@@ -398,6 +710,27 @@
         "t": "Show three evenly timed product shots, then break the rhythm at the reveal. Establish the pattern first so its change can be noticed.",
         "fig": "rhythm",
         "cite": "W9S18 p51-53"
+      },
+      {
+        "h": "Worked example: establish the beat",
+        "t": "A fitness ad cuts between a runner and a timer at equal intervals. Repetition and alternation make the sequence predictable.",
+        "fig": "rhythm",
+        "cite": "W9S18 p51-53",
+        "labMode": 0
+      },
+      {
+        "h": "Worked example: interrupt it",
+        "t": "Hold one shot longer at the breakthrough moment. The timing now differs from the established beat, creating contrast and drawing attention to that moment.",
+        "fig": "rhythm",
+        "cite": "W9S18 p51-53",
+        "labMode": 1
+      },
+      {
+        "h": "Fast can still be consistent",
+        "t": "If every cut stays equally fast, the tempo has affinity. Contrast happens when the established pace changes suddenly, not merely because it is fast.",
+        "fig": "rhythm",
+        "cite": "W9S18 p52",
+        "labMode": 2
       }
     ],
     "traps": [

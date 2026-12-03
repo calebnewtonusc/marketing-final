@@ -11,3 +11,12 @@ Acceptance: all 18 mapped to source deck/pages; short text per step; all terms d
 Falsifier: recognizing the displayed example without being able to explain or apply it to a new example means the lesson has failed. Automated tests verify mechanics and source coverage, not Caleb's learning.
 
 Preserve the current Railway URL and old local storage. Use a new progress key so old completion flags do not imply this course was learned. Do not publish the personal conversation or midterm admission. No external model or account needed to study.
+
+
+## Full walkthrough revision
+
+The user rejected slideshow-to-writing and self-grading. The correct reference is BIO f1c419d before final-stretch simplification: a persistent changing diagram, checks within teaching, actual picture targets, finite practice with two separated correct retrievals per item, specific saved misses, and one linear learn/practice path. No prose writing or self-assessment in the app. Writing practice is optional in chat later.
+
+Audit every subskill within the revised18 topics against the slide source; retaining a heading is not complete coverage. Teach source nuances and worked applications before checking them. Check distractors for plausible conceptual confusions, not obviously unrelated choices. Objective application and fresh numerical cases test more than recognition. Completion is measured exercise performance, not a promised exam score.
+
+The expanded course has204 short teaching beats,73 varied exercises, and additional scenario checks. A correct answer after help never clears a practice item. Question-level queues and help state persist through reload. The new objective practice has its own completion state; previous drafts and completion history stay saved. The mixed test is automatically scored and does not pretend to replicate the professor's unknown questions.

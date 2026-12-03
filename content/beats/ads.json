@@ -38,6 +38,36 @@
         "cite": "W11S21 p18"
       },
       {
+        "h": "Why use paid during validation?",
+        "t": "Swain uses paid ads for precise targeting, small-budget entry, and numerical feedback. Those numbers help distinguish interest from intent.",
+        "fig": "oep",
+        "cite": "W11S21 p19-20"
+      },
+      {
+        "h": "KPI means a useful measured number",
+        "t": "A KPI is a key performance indicator. CTR measures interest in the ad; email conversion measures intent to take the next step.",
+        "fig": "ctrCalc",
+        "cite": "W11S21 p20"
+      },
+      {
+        "h": "What RoAS means",
+        "t": "Return on ad spend compares ad-attributed revenue with ad spending. A 300% return means $3 revenue for each $1 spent.",
+        "fig": "adMath",
+        "cite": "W11S21 p19"
+      },
+      {
+        "h": "Keep his claim in context",
+        "t": "Swain describes RoAS above 300% as removing investor risk. Treat that as his validation shorthand, not a universal guarantee of profit or safety.",
+        "fig": "adMath",
+        "cite": "W11S21 p19"
+      },
+      {
+        "h": "Read the mix as a journey",
+        "t": "Practice: a paid cafe ad earns a click to its owned page. A delighted visitor freely shares that page: earned exposure.",
+        "fig": "oep",
+        "cite": "W11S21 p18"
+      },
+      {
         "h": "Choose for the situation",
         "t": "Practice example: a cafe uses its website, local customers' free reviews, and a paid neighborhood ad. Each channel has a different job.",
         "fig": "oep",
@@ -89,6 +119,24 @@
         "t": "Design in attention order: image, headline, primary text, everything else. The image and headline matter most.",
         "fig": "fbAd",
         "cite": "W11S21 p28, p32"
+      },
+      {
+        "h": "Separate layout from reading order",
+        "t": "The page name and primary text sit above the image. That layout does not mean they receive the viewer's attention first.",
+        "fig": "fbAd",
+        "cite": "W11S21 p31-32"
+      },
+      {
+        "h": "Work through the image choice",
+        "t": "Practice: for a portable lamp, show someone reading outdoors after dark. The picture makes the use and benefit visible before any explanation.",
+        "fig": "fbAd",
+        "cite": "W11S21 p28, p32"
+      },
+      {
+        "h": "Now add the headline",
+        "t": "Practice headline: Read anywhere after sunset. It explains the image's promise. Primary text adds context; the description and button support the next action.",
+        "fig": "fbAd",
+        "cite": "W11S21 p31-32"
       },
       {
         "h": "Apply it to one promise",
@@ -150,6 +198,30 @@
         "cite": "W11S21 p34, p36, p38"
       },
       {
+        "h": "Map awareness to the top",
+        "t": "Swain places Unaware, Problem Aware, and Solution Aware people at TOFU. The common goal is earning attention from a cold audience.",
+        "fig": "tofu",
+        "cite": "W11S21 p34"
+      },
+      {
+        "h": "Map awareness to the middle",
+        "t": "MOFU includes Problem Aware, Solution Aware, and Product Aware people. These overlap with other stages; useful persuasion depends on the person's situation.",
+        "fig": "tofu",
+        "cite": "W11S21 p36"
+      },
+      {
+        "h": "Map awareness to the bottom",
+        "t": "BOFU includes Product Aware and Most Aware people. They know the product; proof and the right offer help them act.",
+        "fig": "tofu",
+        "cite": "W11S21 p38"
+      },
+      {
+        "h": "Work from a signal",
+        "t": "Practice: someone asks why hiking feels so hot. Begin with the problem. Someone repeatedly opens your cooler's price page needs product-specific reassurance.",
+        "fig": "tofu",
+        "cite": "W11S21 p33, p36, p38"
+      },
+      {
         "h": "Stages are not rigid boxes",
         "t": "Awareness levels overlap across stages. Match the ad's goal to the person: attention, trust, then action.",
         "fig": "tofu",
@@ -201,6 +273,30 @@
         "t": "Practice: Tired of noisy fans? Meet a quiet desk fan. Join the launch list for a discount. Hook, reason, action.",
         "fig": "superAd",
         "cite": "W11S21 p40, p44"
+      },
+      {
+        "h": "Work the hook into the image",
+        "t": "Practice: show a dark campsite and a lit reading area. A short opening question gets a stranger curious about your portable lamp.",
+        "fig": "superAd",
+        "cite": "W11S21 p32, p40, p44"
+      },
+      {
+        "h": "Do not stop after the hook",
+        "t": "Practice: follow with the lamp's useful difference. Then offer launch access. Each line moves the same person from attention toward action.",
+        "fig": "superAd",
+        "cite": "W11S21 p40, p44"
+      },
+      {
+        "h": "Swain's example produced real responses",
+        "t": "His Zero Breeze example generated 50,000 leads in two weeks at under $0.25 per lead. It illustrates the small-budget format, not a promised outcome.",
+        "fig": "superAd",
+        "cite": "W11S21 p41"
+      },
+      {
+        "h": "How to inspect another ad",
+        "t": "Look at its hook, its reason to choose the product, and its offer. Label the top, middle, and bottom elements separately.",
+        "fig": "superAd",
+        "cite": "W11S21 p44-45"
       },
       {
         "h": "Know why you chose it",

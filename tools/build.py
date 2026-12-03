@@ -3,7 +3,7 @@ import json, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 data = []
 for f in sorted((root / "content").glob("*.json")):
-    if f.stem == "mock":
+    if f.stem == "mock" or f.stem.startswith("exercises-"):
         continue
     data += json.loads(f.read_text())
 ids = [d["id"] for d in data]
@@ -53,6 +53,17 @@ src = re.sub(r"/\*MOCKQ\*/\s*\[\]", lambda m: dump(mock), src, count=1)
 src = re.sub(r"/\*FOUND\*/\s*\[\]", lambda m: "[]", src, count=1)
 src = src.replace("/*FIGS*/", (root / "src/figs.js").read_text(), 1)
 src = src.replace("/*LABS*/", (root / "src/labs.js").read_text(), 1)
+exercises = []
+for f in sorted((root / "content").glob("exercises-*.json")):
+    exercises += json.loads(f.read_text())
+assert len({t['id'] for t in exercises}) == len(exercises), "duplicate exercise ids"
+assert {t['concept'] for t in exercises} == set(ids), "exercise bank must cover all 18"
+for task in exercises:
+    assert task['type'] in {'tap','match','order','number','choice'}, task['id']
+    assert task.get('cite') and task.get('why') and task.get('hint'), task['id']
+src = re.sub(r"/\*EXERCISES\*/\s*\[\]", lambda m: dump(exercises), src, count=1)
+src = src.replace("/*EXERCISE_RENDERER*/", (root / "src/exercises.js").read_text(), 1)
+src = src.replace("/*GUIDED*/", (root / "src/guided.js").read_text(), 1)
 html, n = re.subn(r"/\*DATA\*/\s*\[\]", lambda m: blob, src, count=1)
 assert n == 1, "DATA placeholder not found"
 bad = [c for c in ("—", "–") if c in html]

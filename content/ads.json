@@ -36,13 +36,38 @@
         "cite": "W11S21 p18"
       },
       {
+        "h": "Why use paid during validation?",
+        "body": "Swain uses paid ads for precise targeting, small-budget entry, and numerical feedback. Those numbers help distinguish interest from intent.",
+        "cite": "W11S21 p19-20"
+      },
+      {
+        "h": "KPI means a useful measured number",
+        "body": "A KPI is a key performance indicator. CTR measures interest in the ad; email conversion measures intent to take the next step.",
+        "cite": "W11S21 p20"
+      },
+      {
+        "h": "What RoAS means",
+        "body": "Return on ad spend compares ad-attributed revenue with ad spending. A 300% return means $3 revenue for each $1 spent.",
+        "cite": "W11S21 p19"
+      },
+      {
+        "h": "Keep his claim in context",
+        "body": "Swain describes RoAS above 300% as removing investor risk. Treat that as his validation shorthand, not a universal guarantee of profit or safety.",
+        "cite": "W11S21 p19"
+      },
+      {
+        "h": "Read the mix as a journey",
+        "body": "Practice: a paid cafe ad earns a click to its owned page. A delighted visitor freely shares that page: earned exposure.",
+        "cite": "W11S21 p18"
+      },
+      {
         "h": "Choose for the situation",
         "body": "Practice example: a cafe uses its website, local customers' free reviews, and a paid neighborhood ad. Each channel has a different job.",
         "cite": "W11S21 p18"
       }
     ],
     "what": "Owned means control, earned means free attention from others, paid means purchased promotion.",
-    "why": "The three channels reinforce each other and bring people to your product.",
+    "why": "The three channels reinforce one another. Swain uses paid media for targeting, low entry cost, and measurable validation signals including RoAS.",
     "how": "Build your page, choose paid or free distribution, and encourage genuine sharing.",
     "keyPoints": [
       {
@@ -69,6 +94,16 @@
         "part": "how",
         "text": "Classify a concrete channel example and explain its job for this product.",
         "cite": "W11S21 p18"
+      },
+      {
+        "part": "why",
+        "text": "Swain uses paid media because it generates measurable KPIs; RoAS compares ad-attributed revenue with ad spending.",
+        "cite": "W11S21 p19-20"
+      },
+      {
+        "part": "why",
+        "text": "His slide frames RoAS above 300% as reducing investor risk; it is a course claim, not a universal profit guarantee.",
+        "cite": "W11S21 p19"
       }
     ],
     "kyber": "Practice: Kyber controls its landing page (owned), buys an ad to it (paid), and receives unpaid student shares (earned). Each sends attention toward the same product.",
@@ -149,6 +184,21 @@
         "h": "Reading order guides design",
         "body": "Design in attention order: image, headline, primary text, everything else. The image and headline matter most.",
         "cite": "W11S21 p28, p32"
+      },
+      {
+        "h": "Separate layout from reading order",
+        "body": "The page name and primary text sit above the image. That layout does not mean they receive the viewer's attention first.",
+        "cite": "W11S21 p31-32"
+      },
+      {
+        "h": "Work through the image choice",
+        "body": "Practice: for a portable lamp, show someone reading outdoors after dark. The picture makes the use and benefit visible before any explanation.",
+        "cite": "W11S21 p28, p32"
+      },
+      {
+        "h": "Now add the headline",
+        "body": "Practice headline: Read anywhere after sunset. It explains the image's promise. Primary text adds context; the description and button support the next action.",
+        "cite": "W11S21 p31-32"
       },
       {
         "h": "Apply it to one promise",
@@ -273,6 +323,26 @@
         "cite": "W11S21 p34, p36, p38"
       },
       {
+        "h": "Map awareness to the top",
+        "body": "Swain places Unaware, Problem Aware, and Solution Aware people at TOFU. The common goal is earning attention from a cold audience.",
+        "cite": "W11S21 p34"
+      },
+      {
+        "h": "Map awareness to the middle",
+        "body": "MOFU includes Problem Aware, Solution Aware, and Product Aware people. These overlap with other stages; useful persuasion depends on the person's situation.",
+        "cite": "W11S21 p36"
+      },
+      {
+        "h": "Map awareness to the bottom",
+        "body": "BOFU includes Product Aware and Most Aware people. They know the product; proof and the right offer help them act.",
+        "cite": "W11S21 p38"
+      },
+      {
+        "h": "Work from a signal",
+        "body": "Practice: someone asks why hiking feels so hot. Begin with the problem. Someone repeatedly opens your cooler's price page needs product-specific reassurance.",
+        "cite": "W11S21 p33, p36, p38"
+      },
+      {
         "h": "Stages are not rigid boxes",
         "body": "Awareness levels overlap across stages. Match the ad's goal to the person: attention, trust, then action.",
         "cite": "W11S21 p34, p36, p38"
@@ -306,6 +376,11 @@
         "part": "how",
         "text": "Explain why the selected message fits the specific person's behavior.",
         "cite": "W11S21 p33"
+      },
+      {
+        "part": "what",
+        "text": "Awareness mapping: TOFU Unaware/Problem/Solution; MOFU Problem/Solution/Product; BOFU Product/Most Aware. Levels overlap.",
+        "cite": "W11S21 p34, p36, p38"
       }
     ],
     "kyber": "Practice: a stranger sees an intriguing group-bill scene. An interested visitor sees how splitting works. A ready user sees proof and a clear early-access offer.",
@@ -388,6 +463,26 @@
         "h": "Put the three together",
         "body": "Practice: Tired of noisy fans? Meet a quiet desk fan. Join the launch list for a discount. Hook, reason, action.",
         "cite": "W11S21 p40, p44"
+      },
+      {
+        "h": "Work the hook into the image",
+        "body": "Practice: show a dark campsite and a lit reading area. A short opening question gets a stranger curious about your portable lamp.",
+        "cite": "W11S21 p32, p40, p44"
+      },
+      {
+        "h": "Do not stop after the hook",
+        "body": "Practice: follow with the lamp's useful difference. Then offer launch access. Each line moves the same person from attention toward action.",
+        "cite": "W11S21 p40, p44"
+      },
+      {
+        "h": "Swain's example produced real responses",
+        "body": "His Zero Breeze example generated 50,000 leads in two weeks at under $0.25 per lead. It illustrates the small-budget format, not a promised outcome.",
+        "cite": "W11S21 p41"
+      },
+      {
+        "h": "How to inspect another ad",
+        "body": "Look at its hook, its reason to choose the product, and its offer. Label the top, middle, and bottom elements separately.",
+        "cite": "W11S21 p44-45"
       },
       {
         "h": "Know why you chose it",
