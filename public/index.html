@@ -4901,7 +4901,8 @@ STUDIOS.cvr = (concept, memory, persist, complete) => metricStudio('cvr', concep
       }
 
       function learn(c) {
-        if (STUDIOS[c.id]) return studioFor(c);
+        // Teach first: the picture walkthrough with interleaved checks, then the workshop.
+        if (STUDIOS[c.id] && S.readDone?.[c.id]) return studioFor(c);
         return readLesson(c);
       }
       function studioFor(c){
@@ -5055,6 +5056,10 @@ STUDIOS.cvr = (concept, memory, persist, complete) => metricStudio('cvr', concep
           if (direction > 0 && k === cards.length - 1) {
             S.readDone = S.readDone || {};
             S.readDone[c.id] = true;
+            if (STUDIOS[c.id] && !S.studios?.[c.id]?.completed) {
+              save();
+              return go(() => studioFor(c));
+            }
             S.session = { id: c.id, stage: "practice" };
             save();
             return go(() => drillsFor(c));
