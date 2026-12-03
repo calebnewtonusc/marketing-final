@@ -1464,6 +1464,7 @@
         return EXERCISES.filter((task) => task.concept === c.id);
       }
       function resumeConcept(c) {
+        return conceptPage(c);
         if (S.session?.id === c.id && S.session.stage === "practice")
           return drillsFor(c);
         if (S.session?.id === c.id && S.session.stage === "learn")
@@ -1541,7 +1542,42 @@
         S.positions[c.id]=0;S.session=null;save();
       }
 
+      // Caleb 12/2: "Dawg do I need 14 slides". One screen per concept: read it, then produce it.
+      function conceptPage(c) {
+        S.session = { id: c.id, stage: "page" }; save();
+        root.innerHTML = ""; root.appendChild(header(c)); setNav([]);
+        const lab = makeLab(c.id, () => {});
+        lab.style.maxWidth = "560px"; lab.style.margin = "8px 0 16px";
+        root.appendChild(lab);
+        const parts = { what: [], why: [], how: [] };
+        (c.keyPoints || []).forEach((k) => (parts[k.part] || parts.how).push(k.text));
+        const core = $('<div class="card" style="line-height:1.55;font-size:18px"></div>');
+        ["what", "why", "how"].forEach((p) => {
+          if (!parts[p].length) return;
+          core.appendChild($(`<p style="margin:0 0 10px"><b style="color:#f4b24a;letter-spacing:.06em">${p.toUpperCase()}</b> ${esc(parts[p].join(" "))}</p>`));
+        });
+        root.appendChild(core);
+        root.appendChild($('<h2 class="label" style="margin-top:26px">Now produce it, no peeking up</h2>'));
+        const all = exercisesFor(c);
+        const tasks = all.filter((t) => t.type === "recall" && !t.skeleton)
+          .concat(all.filter((t) => t.skeleton))
+          .concat(practicePool(c).filter((t) => String(t.id).includes("-scenario-")).slice(0, 1));
+        let left = tasks.length;
+        tasks.forEach((task) => {
+          const wrap = $('<div class="card" style="margin:14px 0"></div>');
+          wrap.appendChild(renderExercise(task, (ok) => {
+            S.responseLog.push({ seq: ++S.responseSeq, taskId: task.id, concept: c.id, ok: !!ok, assisted: false, kind: "page" });
+            if (!ok) S.missQueue = [...new Set([...(S.missQueue || []), task.id])];
+            if (--left === 0) practiced(c);
+            save();
+          }));
+          root.appendChild(wrap);
+        });
+        const next = C[C.indexOf(c) + 1];
+        setNav([btn("All concepts", "ghost", () => go(home)), next ? btn("Next: " + next.title, "cta", () => go(() => conceptPage(next))) : null]);
+      }
       function learn(c) {
+        return conceptPage(c);
         // Teach with the picture walkthrough, then practice. Workshops stay optional (Caleb 12/2: abstract, not teaching).
         return readLesson(c);
       }

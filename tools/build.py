@@ -3,7 +3,7 @@ import json, math, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 data = []
 for f in sorted((root / "content").glob("*.json")):
-    if f.stem == "mock" or f.stem.startswith(("exercises-", "transfer-")):
+    if f.stem in ("mock", "skeleton") or f.stem.startswith(("exercises-", "transfer-")):
         continue
     data += json.loads(f.read_text())
 ids = [d["id"] for d in data]
