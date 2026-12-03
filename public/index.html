@@ -4771,7 +4771,30 @@ STUDIOS.cvr = (concept, memory, persist, complete) => metricStudio('cvr', concep
         );
         cta.onclick = () =>
           go(() => (next ? resumeConcept(next) : mixedStart()));
-        root.appendChild(cta);
+        // Caleb 12/2 8:51pm: "get everything onto the main page and make it straightforward sequence".
+        const path = $('<div class="tonight" style="margin:6px 0 30px"></div>');
+        const chip = (c) => {
+          const b = btn(`${S.completed[c.id] ? "✓ " : ""}${C.indexOf(c) + 1}. ${c.title.split(":")[0]}`, "link", () => go(() => conceptPage(c)));
+          b.style.cssText = "display:inline-block;margin:4px 6px 4px 0;padding:8px 12px;border:1px solid #ffffff30;border-radius:8px;" + (S.completed[c.id] ? "opacity:.55" : "");
+          return b;
+        };
+        const steps = [
+          ["9:00", "Funnel math", "Impressions, clicks, leads, cost per lead, CTR and CVR tiers. Formulas shown for the first two.", "math.html"],
+          ["9:20", "Concepts 8 to 18", "One screen each: read it, then produce it. About 8 minutes each.", ['funnel','persona','hero','media','fb-ad','funnel-stages','super-ads','audiences','zero-budget','ctr','cvr'].map((id) => C.find((c) => c.id === id)).filter(Boolean)],
+          ["10:50", "Visual 1 to 7, fast", "Same frame every time: pick a component, contrast or affinity, say the effect.", ['pillars','contrast-affinity','linear-motif','color','color-story','movement','rhythm'].map((id) => C.find((c) => c.id === id)).filter(Boolean)],
+          ["11:10", "Lock the lists, then the key words", "Type every list from memory, then What / Why / How key words.", "cram.html", "skeleton.html"],
+          ["11:40", "Mini mock in chat", "Two Brand Manager scenarios, typed like the exam.", null],
+        ];
+        steps.forEach(([time, title, note, target, extra], i) => {
+          const card = $(`<div class="card" style="margin:12px 0"><div class="lkick">STEP ${i + 1} / ${time}</div><p style="font-size:20px;font-weight:700;margin:6px 0">${esc(title)}</p><p style="margin:0 0 10px;color:#c9c2b9">${esc(note)}</p></div>`);
+          if (Array.isArray(target)) target.forEach((c) => card.appendChild(chip(c)));
+          else if (target) {
+            card.appendChild($(`<a class="hero-cta" style="display:inline-block;padding:10px 16px;text-decoration:none" href="${target}">Open</a>`));
+            if (extra) card.appendChild($(`<a class="hero-cta" style="display:inline-block;padding:10px 16px;margin-left:10px;text-decoration:none" href="${extra}">Then key words</a>`));
+          }
+          path.appendChild(card);
+        });
+        root.appendChild(path);
         root.appendChild(
           $(
             `<div class="stats"><span>Practiced <b>${done}/18</b></span><span>Remaining <b>${remaining}</b></span></div><div class="bar"><i style="transform:scaleX(${done / 18})"></i></div>`,
