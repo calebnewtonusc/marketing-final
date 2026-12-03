@@ -79,10 +79,10 @@
     "id": "pillars-shape-feeling",
     "concept": "pillars",
     "type": "tap",
-    "q": "A meditation brand wants a calm, reassuring visual identity. With hue and brightness held constant, which silhouette better supports that direction?",
+    "q": "In Swain's Kiki/Buuba comparison, select the outline associated with Buuba.",
     "cite": "W8S16 p17-18",
-    "why": "The jagged outline has sharp changes of direction. Shape itself can affect the feeling of an image.",
-    "hint": "Compare the outlines: pointed versus rounded.",
+    "why": "Swain pairs the rounded outline with Buuba and the jagged outline with Kiki. Shape can carry a felt association before a viewer reads a message.",
+    "hint": "Compare the rounded and jagged contours; the softer-sounding name is paired with the rounded outline.",
     "after": 4,
     "scene": "pillars",
     "choices": [
@@ -97,7 +97,7 @@
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><ellipse cx=\"160\" cy=\"80\" rx=\"85\" ry=\"58\" fill=\"#f4b24a\"/></svg>"
       }
     ],
-    "answer": "spiky"
+    "answer": "rounded"
   },
   {
     "id": "contrast-affinity-standout",

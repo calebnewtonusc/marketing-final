@@ -9,7 +9,10 @@
     <meta name="theme-color" content="#0e0d0c" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <title>ACAD 185 Final</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23f4b24a%22/%3E%3C/svg%3E" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23f4b24a%22/%3E%3C/svg%3E"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap"
@@ -638,82 +641,499 @@
           padding: 18px;
         }
       }
-      .lprog{height:4px;border-radius:9px;background:var(--g3);overflow:hidden;margin:4px 0 14px}
-      .lprog i{display:block;height:100%;width:100%;background:var(--acc);transform-origin:left;transition:transform .3s var(--ease)}
-      .lcard{display:block;width:100%;text-align:left;background:var(--g2);border-radius:20px;padding:18px;box-shadow:inset 0 0 0 1px var(--hair);cursor:pointer;animation:in .3s var(--ease)}
-      .lcard.trap{box-shadow:inset 0 0 0 1.5px #ff7a6688;background:#2a1d1a}
-      .lcard.say{box-shadow:inset 0 0 0 1.5px #f4b24a88}
-      .lfig{background:#171513;border-radius:14px;padding:12px;margin-bottom:16px}
-      .lfig svg{display:block;width:100%;height:auto;max-height:46vh}
-      .lkick{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--acc);font-weight:800;margin-bottom:6px;font-family:Inter,sans-serif}
-      .lcard.trap .lkick{color:var(--bad)}
-      .ltext{font-size:clamp(19px,4.6vw,23px);line-height:1.38;font-weight:550;letter-spacing:-.01em;margin:0}
-      .ltext b{font-weight:800;color:#fff3dd;border-bottom:2px dotted var(--acc);cursor:help}
-      .ldef{margin-top:14px;font-size:15px;color:#d9d2c7;background:#171513;border-radius:12px;padding:12px 14px}
-      .ldef b{color:var(--acc)}
-      .lhint{font-size:12px;color:var(--dim);margin-top:12px;font-family:"JetBrains Mono",monospace}
-      .sayrow{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--hair);font-size:17px;line-height:1.4}
-      .sayrow:first-of-type{border-top:0}
-      .sayrow span{font-size:11px;font-weight:800;letter-spacing:.09em;color:var(--acc);text-transform:uppercase;padding-top:4px}
-      .fig-i{display:grid;gap:10px}
-      .swatch{height:110px;border-radius:12px}
-      .sl{display:grid;grid-template-columns:96px 1fr 64px;gap:10px;align-items:center;font-size:13px;color:var(--mut)}
-      .sl input{width:100%;accent-color:var(--acc);height:28px}
-      .sl b{text-align:right;color:var(--tx);font-family:"JetBrains Mono",monospace;font-size:12px}
-      .calcbig{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-      .calcbig span{font-weight:800;color:var(--mut)}
-      .calcbig b{font-size:46px;font-weight:900;letter-spacing:-.03em}
-      .calcbig em{font-style:normal;font-weight:800}
-      .figcap{font-size:13px;color:var(--mut);margin:0}
-      .startrow .num{color:var(--acc)}
-      .lfig svg{max-height:34vh}
-      @media (min-width:760px){
-        .wrap{max-width:1040px}
-        .lcard{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center;padding:24px}
-        .lcard>.lfig{margin:0;grid-row:1 / span 3}
-        .lcard>.lfig svg{max-height:min(56vh,440px)}
-        .lcard:not(:has(.lfig)){grid-template-columns:1fr;max-width:720px}
-        .nav .in{width:min(1008px,100%)}
+      .lprog {
+        height: 4px;
+        border-radius: 9px;
+        background: var(--g3);
+        overflow: hidden;
+        margin: 4px 0 14px;
       }
-      @media (max-height:720px) and (max-width:759px){
-        .wrap{padding-top:12px}
-        .wrap h2{font-size:21px}
-        .back{padding:4px 0}
-        .lprog{margin:2px 0 10px}
-        .lcard{padding:14px}
-        .lfig{padding:8px;margin-bottom:10px}
-        .lfig svg{max-height:25vh}
-        .ltext{font-size:17.5px}
-        .lkick{font-size:11px;margin-bottom:4px}
-        .lhint{display:none}
-        .nav{padding-top:10px}
-        .nav .cta,.nav .ghost{padding:13px 18px}
-        .swatch{height:56px}
-        .fig-i{gap:4px}
-        .sl input{height:22px}
-        .calcbig b{font-size:34px}
-        .figcap{font-size:12px}
-        .sayrow{font-size:15px;padding:7px 0}
-        .lcard .ltext[style]{font-size:16px!important}
+      .lprog i {
+        display: block;
+        height: 100%;
+        width: 100%;
+        background: var(--acc);
+        transform-origin: left;
+        transition: transform 0.3s var(--ease);
+      }
+      .lcard {
+        display: block;
+        width: 100%;
+        text-align: left;
+        background: var(--g2);
+        border-radius: 20px;
+        padding: 18px;
+        box-shadow: inset 0 0 0 1px var(--hair);
+        cursor: pointer;
+        animation: in 0.3s var(--ease);
+      }
+      .lcard.trap {
+        box-shadow: inset 0 0 0 1.5px #ff7a6688;
+        background: #2a1d1a;
+      }
+      .lcard.say {
+        box-shadow: inset 0 0 0 1.5px #f4b24a88;
+      }
+      .lfig {
+        background: #171513;
+        border-radius: 14px;
+        padding: 12px;
+        margin-bottom: 16px;
+      }
+      .lfig svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 46vh;
+      }
+      .lkick {
+        font-size: 12px;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--acc);
+        font-weight: 800;
+        margin-bottom: 6px;
+        font-family: Inter, sans-serif;
+      }
+      .lcard.trap .lkick {
+        color: var(--bad);
+      }
+      .ltext {
+        font-size: clamp(19px, 4.6vw, 23px);
+        line-height: 1.38;
+        font-weight: 550;
+        letter-spacing: -0.01em;
+        margin: 0;
+      }
+      .ltext b {
+        font-weight: 800;
+        color: #fff3dd;
+        border-bottom: 2px dotted var(--acc);
+        cursor: help;
+      }
+      .ldef {
+        margin-top: 14px;
+        font-size: 15px;
+        color: #d9d2c7;
+        background: #171513;
+        border-radius: 12px;
+        padding: 12px 14px;
+      }
+      .ldef b {
+        color: var(--acc);
+      }
+      .lhint {
+        font-size: 12px;
+        color: var(--dim);
+        margin-top: 12px;
+        font-family: "JetBrains Mono", monospace;
+      }
+      .sayrow {
+        display: grid;
+        grid-template-columns: 52px 1fr;
+        gap: 10px;
+        padding: 10px 0;
+        border-top: 1px solid var(--hair);
+        font-size: 17px;
+        line-height: 1.4;
+      }
+      .sayrow:first-of-type {
+        border-top: 0;
+      }
+      .sayrow span {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.09em;
+        color: var(--acc);
+        text-transform: uppercase;
+        padding-top: 4px;
+      }
+      .fig-i {
+        display: grid;
+        gap: 10px;
+      }
+      .swatch {
+        height: 110px;
+        border-radius: 12px;
+      }
+      .sl {
+        display: grid;
+        grid-template-columns: 96px 1fr 64px;
+        gap: 10px;
+        align-items: center;
+        font-size: 13px;
+        color: var(--mut);
+      }
+      .sl input {
+        width: 100%;
+        accent-color: var(--acc);
+        height: 28px;
+      }
+      .sl b {
+        text-align: right;
+        color: var(--tx);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 12px;
+      }
+      .calcbig {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .calcbig span {
+        font-weight: 800;
+        color: var(--mut);
+      }
+      .calcbig b {
+        font-size: 46px;
+        font-weight: 900;
+        letter-spacing: -0.03em;
+      }
+      .calcbig em {
+        font-style: normal;
+        font-weight: 800;
+      }
+      .figcap {
+        font-size: 13px;
+        color: var(--mut);
+        margin: 0;
+      }
+      .startrow .num {
+        color: var(--acc);
+      }
+      .lfig svg {
+        max-height: 34vh;
+      }
+      @media (min-width: 760px) {
+        .wrap {
+          max-width: 1040px;
+        }
+        .lcard {
+          display: grid;
+          grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+          gap: 28px;
+          align-items: center;
+          padding: 24px;
+        }
+        .lcard > .lfig {
+          margin: 0;
+          grid-row: 1 / span 3;
+        }
+        .lcard > .lfig svg {
+          max-height: min(56vh, 440px);
+        }
+        .lcard:not(:has(.lfig)) {
+          grid-template-columns: 1fr;
+          max-width: 720px;
+        }
+        .nav .in {
+          width: min(1008px, 100%);
+        }
+      }
+      @media (max-height: 720px) and (max-width: 759px) {
+        .wrap {
+          padding-top: 12px;
+        }
+        .wrap h2 {
+          font-size: 21px;
+        }
+        .back {
+          padding: 4px 0;
+        }
+        .lprog {
+          margin: 2px 0 10px;
+        }
+        .lcard {
+          padding: 14px;
+        }
+        .lfig {
+          padding: 8px;
+          margin-bottom: 10px;
+        }
+        .lfig svg {
+          max-height: 25vh;
+        }
+        .ltext {
+          font-size: 17.5px;
+        }
+        .lkick {
+          font-size: 11px;
+          margin-bottom: 4px;
+        }
+        .lhint {
+          display: none;
+        }
+        .nav {
+          padding-top: 10px;
+        }
+        .nav .cta,
+        .nav .ghost {
+          padding: 13px 18px;
+        }
+        .swatch {
+          height: 56px;
+        }
+        .fig-i {
+          gap: 4px;
+        }
+        .sl input {
+          height: 22px;
+        }
+        .calcbig b {
+          font-size: 34px;
+        }
+        .figcap {
+          font-size: 12px;
+        }
+        .sayrow {
+          font-size: 15px;
+          padding: 7px 0;
+        }
+        .lcard .ltext[style] {
+          font-size: 16px !important;
+        }
       }
 
-      h1 span{color:var(--acc)!important}.path-state{font-size:13px;color:var(--mut)}.path-state.now{color:var(--acc)}.path-state.done{color:var(--good)}
-      button:disabled{cursor:default;opacity:.55}.question{font-size:18px;font-weight:650;line-height:1.4}
-      .lesson-pace{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--acc);font-weight:700}.lesson-pace span{color:var(--mut);font-weight:400;text-align:right}
-      .lab-card,.picture-check{display:block!important;max-width:760px;margin:auto}.lab-intro{font-size:16px;margin:4px 0 12px}
-      .term-help{font-size:14px;color:var(--mut);grid-column:2}.term-help summary{cursor:pointer;color:var(--acc)}.term-help span{display:block;margin-top:8px}
-      .cite{display:block;margin-top:10px}.picture-check>.card{margin-bottom:0}.lcard{cursor:default}
-      .lab button{min-height:38px}.lab input{max-width:100%}.lab{min-width:0}.lfig{overflow:hidden}
-      .wrap{padding-bottom:120px}.nav{background:var(--g0)}.lcard>.term-help{margin-top:8px}
-      @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-      @media(max-width:759px){.term-help{grid-column:auto}.lesson-pace{font-size:11px}.picture-check{padding:14px}}
+      h1 span {
+        color: var(--acc) !important;
+      }
+      .path-state {
+        font-size: 13px;
+        color: var(--mut);
+      }
+      .path-state.now {
+        color: var(--acc);
+      }
+      .path-state.done {
+        color: var(--good);
+      }
+      button:disabled {
+        cursor: default;
+        opacity: 0.55;
+      }
+      .question {
+        font-size: 18px;
+        font-weight: 650;
+        line-height: 1.4;
+      }
+      .lesson-pace {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 12px;
+        color: var(--acc);
+        font-weight: 700;
+      }
+      .lesson-pace span {
+        color: var(--mut);
+        font-weight: 400;
+        text-align: right;
+      }
+      .lab-card,
+      .picture-check {
+        display: block !important;
+        max-width: 760px;
+        margin: auto;
+      }
+      .lab-intro {
+        font-size: 16px;
+        margin: 4px 0 12px;
+      }
+      .term-help {
+        font-size: 14px;
+        color: var(--mut);
+        grid-column: 2;
+      }
+      .term-help summary {
+        cursor: pointer;
+        color: var(--acc);
+      }
+      .term-help span {
+        display: block;
+        margin-top: 8px;
+      }
+      .cite {
+        display: block;
+        margin-top: 10px;
+      }
+      .picture-check > .card {
+        margin-bottom: 0;
+      }
+      .lcard {
+        cursor: default;
+      }
+      .lab button {
+        min-height: 38px;
+      }
+      .lab input {
+        max-width: 100%;
+      }
+      .lab {
+        min-width: 0;
+      }
+      .lfig {
+        overflow: hidden;
+      }
+      .wrap {
+        padding-bottom: 120px;
+      }
+      .nav {
+        background: var(--g0);
+      }
+      .lcard > .term-help {
+        margin-top: 8px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+      @media (max-width: 759px) {
+        .term-help {
+          grid-column: auto;
+        }
+        .lesson-pace {
+          font-size: 11px;
+        }
+        .picture-check {
+          padding: 14px;
+        }
+      }
 
-      .walk-card{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:24px}.walk-picture{min-width:0}.walk-words{min-width:0}
-      .guided-lab .vnote{display:none}.walk-card .vlab{background:transparent;padding:0}.walk-card .vscene{transition:opacity .2s ease}
-      .exercise-card{margin:12px 0 20px}.exercise-card button{min-height:44px}.exercise-card input,.exercise-card select{font:inherit;max-width:100%}
-      .flow-check{max-width:900px;margin:auto}.lesson-title{font-size:clamp(22px,3vw,34px)}.walk-words .ltext{font-size:clamp(19px,2.1vw,24px)}
-      @media(max-width:759px){.walk-card{display:flex;flex-direction:column;gap:12px;padding:16px}.walk-picture,.walk-words{width:100%}.walk-card .vscene svg{max-height:220px}.walk-card .vcontrols{gap:5px}.walk-card .vcontrols button{padding:6px 8px;min-height:34px;font-size:13px}.walk-card .vlab .vrange{font-size:13px}.lesson-title{font-size:23px;margin-bottom:10px}.walk-words .ltext{font-size:19px}.walk-card .cite{font-size:11px;margin-top:7px}}
-      @media(max-height:720px) and (max-width:759px){.walk-card .vscene svg{max-height:150px}.walk-card{gap:8px;padding:12px}.walk-words .ltext{font-size:17px}.walk-card .vcontrols{display:none}}
+      .walk-card {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        align-items: center;
+        gap: 24px;
+      }
+      .walk-picture {
+        min-width: 0;
+      }
+      .walk-words {
+        min-width: 0;
+      }
+      .guided-lab .vnote {
+        display: none;
+      }
+      .walk-card .vlab {
+        background: transparent;
+        padding: 0;
+      }
+      .walk-card .vscene {
+        transition: opacity 0.2s ease;
+      }
+      .exercise-card {
+        margin: 12px 0 20px;
+      }
+      .exercise-card button {
+        min-height: 44px;
+      }
+      .exercise-card input,
+      .exercise-card select {
+        font: inherit;
+        max-width: 100%;
+      }
+      .flow-check {
+        max-width: 900px;
+        margin: auto;
+      }
+      .lesson-title {
+        font-size: clamp(22px, 3vw, 34px);
+      }
+      .walk-words .ltext {
+        font-size: clamp(19px, 2.1vw, 24px);
+      }
+      @media (max-width: 759px) {
+        .walk-card {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+          padding: 16px;
+        }
+        .walk-picture,
+        .walk-words {
+          width: 100%;
+        }
+        .walk-card .vscene svg {
+          max-height: 220px;
+        }
+        .walk-card .vcontrols {
+          gap: 5px;
+        }
+        .walk-card .vcontrols button {
+          padding: 6px 8px;
+          min-height: 34px;
+          font-size: 13px;
+        }
+        .walk-card .vlab .vrange {
+          font-size: 13px;
+        }
+        .lesson-title {
+          font-size: 23px;
+          margin-bottom: 10px;
+        }
+        .walk-words .ltext {
+          font-size: 19px;
+        }
+        .walk-card .cite {
+          font-size: 11px;
+          margin-top: 7px;
+        }
+      }
+      @media (max-height: 720px) and (max-width: 759px) {
+        .walk-card .vscene svg {
+          max-height: 150px;
+        }
+        .walk-card {
+          gap: 8px;
+          padding: 12px;
+        }
+        .walk-words .ltext {
+          font-size: 17px;
+        }
+        .walk-card .vcontrols {
+          display: none;
+        }
+      }
+      .path-entry {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        border-bottom: 1px solid var(--hair);
+      }
+      .path-entry .row {
+        width: 100%;
+        border-bottom: 0;
+      }
+      .mark-toggle {
+        font-size: 12px;
+        color: var(--mut);
+        padding: 12px;
+        max-width: 95px;
+        line-height: 1.3;
+        text-decoration: underline;
+      }
+      .mark-toggle:hover {
+        color: var(--acc);
+      }
+      #save-status {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        top: 8px;
+        background: #60281c;
+        color: white;
+        padding: 12px;
+        border: 1px solid #ff7a66;
+        border-radius: 8px;
+        z-index: 999;
+        font-size: 14px;
+      }
     </style>
   </head>
   <body>
@@ -728,16 +1148,33 @@
       function qobj(id) {
         const q = MOCKQ.find((x) => x.id === id);
         if (!q) return C.find((x) => x.id === id);
-        const cs = q.concepts.map((cid) => C.find((x) => x.id === cid)).filter(Boolean);
-        const join = (k) => cs.map((c) => (cs.length > 1 ? c.title + ": " : "") + c[k]).join("  ");
-        return { id: q.id, isQ: true, concepts: q.concepts, title: q.title, cite: [...new Set(cs.map((c) => c.cite))].join(", "), scenario: q.q,
-          keyPoints: cs.flatMap((c) => c.keyPoints).concat(q.extra || []), what: join("what"), why: join("why"), how: join("how") };
+        const cs = q.concepts
+          .map((cid) => C.find((x) => x.id === cid))
+          .filter(Boolean);
+        const join = (k) =>
+          cs
+            .map((c) => (cs.length > 1 ? c.title + ": " : "") + c[k])
+            .join("  ");
+        return {
+          id: q.id,
+          isQ: true,
+          concepts: q.concepts,
+          title: q.title,
+          cite: [...new Set(cs.map((c) => c.cite))].join(", "),
+          scenario: q.q,
+          keyPoints: cs.flatMap((c) => c.keyPoints).concat(q.extra || []),
+          what: join("what"),
+          why: join("why"),
+          how: join("how"),
+        };
       }
       /*FIGS*/
       /*LABS*/
       const EXERCISES = /*EXERCISES*/ [];
       /*EXERCISE_RENDERER*/
       /*GUIDED*/
+      const STUDIOS = {};
+      /*STUDIOS*/
       const ORDER = [
         "pillars",
         "contrast-affinity",
@@ -763,23 +1200,76 @@
       );
       const KEY = "acad185final.v2";
       let S;
+      let storageUnavailable = false;
       try {
         S = Object.assign(
-          { lvl: {}, miss: {}, mocks: [], draft: {}, positions: {}, labDone: {}, pictureMiss: {}, practice: {}, written: {}, completed: {} },
+          {
+            lvl: {},
+            miss: {},
+            mocks: [],
+            draft: {},
+            positions: {},
+            labDone: {},
+            pictureMiss: {},
+            practice: {},
+            written: {},
+            completed: {},
+          },
           JSON.parse(localStorage.getItem(KEY) || "{}"),
         );
       } catch (e) {
-        S = { lvl: {}, miss: {}, mocks: [], draft: {}, positions: {}, labDone: {}, pictureMiss: {}, practice: {}, written: {}, completed: {} };
+        storageUnavailable = true;
+        S = {
+          lvl: {},
+          miss: {},
+          mocks: [],
+          draft: {},
+          positions: {},
+          labDone: {},
+          pictureMiss: {},
+          practice: {},
+          written: {},
+          completed: {},
+        };
       }
-      if(S.flowVersion!==3){
-        S.previousCompleted={...S.completed};S.previousPositions={...S.positions};S.completed={};S.positions={};S.flowVersion=3;
-        S.rounds={};S.missbank={};S.flowChecks={};S.session=null;
+      if (S.flowVersion !== 3) {
+        S.previousCompleted = {
+          ...(S.previousCompleted || {}),
+          ...S.completed,
+        };
+        S.previousPositions = {
+          ...(S.previousPositions || {}),
+          ...S.positions,
+        };
+        S.completed = { ...S.previousCompleted, ...S.completed };
+        S.positions = { ...S.previousPositions, ...S.positions };
+        Object.entries(S.manualMarks || {}).forEach(([id, done]) => {
+          S.completed[id] = done;
+        });
+        S.flowVersion = 3;
+        S.rounds = S.rounds || {};
+        S.missbank = S.missbank || {};
+        S.flowChecks = S.flowChecks || {};
       }
       const save = () => {
         try {
           localStorage.setItem(KEY, JSON.stringify(S));
-        } catch (e) { document.body.dataset.saveError = "true"; }
+        } catch (e) {
+          storageUnavailable = true;
+          showStorageWarning();
+        }
       };
+      function showStorageWarning() {
+        document.body.dataset.saveError = "true";
+        if (document.getElementById("save-status")) return;
+        const warning = document.createElement("div");
+        warning.id = "save-status";
+        warning.role = "alert";
+        warning.textContent =
+          "Progress could not be saved in this browser. Keep this tab open.";
+        document.body.appendChild(warning);
+      }
+      if (storageUnavailable) showStorageWarning();
       const $ = (h) => {
         const t = document.createElement("template");
         t.innerHTML = h.trim();
@@ -825,32 +1315,108 @@
         fn();
       }
       function home() {
-        const done = C.filter(c => S.completed[c.id]).length;
-        const next = C.find(c => !S.completed[c.id]);
+        const done = C.filter((c) => S.completed[c.id]).length;
+        const active = C.find(
+          (c) => c.id === S.session?.id && !S.completed[c.id],
+        );
+        const next = active || C.find((c) => !S.completed[c.id]);
         const remaining = C.length - done;
         root.innerHTML = `<div class="top"><span class="course">ACAD 185 / FINAL PREP</span><span class="pill">18 concepts / 11 questions</span></div>
           <h1>Make it<br><span>make sense.</span></h1>
           <p class="sub">Start from zero. See it, try it, practice until it sticks. Only Swain's 18 final concepts.</p>`;
-        const cta = $(`<button class="hero-cta"><span class="k">${next ? `Continue / concept ${C.indexOf(next)+1} of 18` : "All 18 practiced"}</span><b>${esc(next ? next.title : "Try the mock final")}</b><small>${next ? "A changing picture, checks along the way, then practice each skill twice." : "Mix pictures, matching, ordering and calculations across all 18 concepts."}</small></button>`);
-        cta.onclick = () => go(() => next ? resumeConcept(next) : mixedStart()); root.appendChild(cta);
-        root.appendChild($(`<div class="stats"><span>Practiced <b>${done}/18</b></span><span>Remaining <b>${remaining}</b></span></div><div class="bar"><i style="transform:scaleX(${done/18})"></i></div>`));
-        root.appendChild($(`<p class="note">One path: learn with the picture, answer small checks, then clear the practice round. Every skill needs two correct answers without help.</p>`));
-        if (document.body.dataset.saveError) root.appendChild($('<p class="mistake">This browser could not save progress. Keep this tab open.</p>'));
-        const links=$('<div class="links"></div>');
-        [["Review misses",drill],["Mixed test",mixedStart],["Quick reference",sheet]].forEach(([label,fn])=>links.appendChild(btn(label,"link",()=>go(fn)))); root.appendChild(links);
-        root.appendChild($('<h2 class="label">Your path / Swain\'s 18 final concepts</h2>'));
-        const list=$('<div class="list"></div>');
-        C.forEach((c,i)=>{const state=S.completed[c.id]?"Done":c===next?"Now":"Next";
-          const row=$(`<button class="row"><span class="num">${String(i+1).padStart(2,"0")}</span><span><span class="t">${esc(c.title)}</span><br><span class="c">${esc(c.cite)}</span></span><span class="path-state ${state.toLowerCase()}">${state}</span></button>`);
-          row.onclick=()=>go(()=>resumeConcept(c));list.appendChild(row);}); root.appendChild(list);
-        root.appendChild($('<p class="sub" style="font-size:13px">Scope: W14S27 revised list. Practice questions are original examples, not the actual exam. Progress stays in this browser.</p>'));
+        const cta = $(
+          `<button class="hero-cta"><span class="k">${next ? `Continue / concept ${C.indexOf(next) + 1} of 18` : "All 18 practiced"}</span><b>${esc(next ? next.title : "Try the mock final")}</b><small>${next ? "A changing picture, checks along the way, then practice each skill twice." : "Mix pictures, matching, ordering and calculations across all 18 concepts."}</small></button>`,
+        );
+        cta.onclick = () =>
+          go(() => (next ? resumeConcept(next) : mixedStart()));
+        root.appendChild(cta);
+        root.appendChild(
+          $(
+            `<div class="stats"><span>Practiced <b>${done}/18</b></span><span>Remaining <b>${remaining}</b></span></div><div class="bar"><i style="transform:scaleX(${done / 18})"></i></div>`,
+          ),
+        );
+        root.appendChild(
+          $(
+            `<p class="note">One path: learn with the picture, answer small checks, then clear the practice round. Every skill needs two correct answers without help.</p>`,
+          ),
+        );
+        if (document.body.dataset.saveError)
+          root.appendChild(
+            $(
+              '<p class="mistake">This browser could not save progress. Keep this tab open.</p>',
+            ),
+          );
+        const links = $('<div class="links"></div>');
+        [
+          ["Review misses", drill],
+          ["Mixed test", mixedStart],
+          ["Quick reference", sheet],
+        ].forEach(([label, fn]) =>
+          links.appendChild(btn(label, "link", () => go(fn))),
+        );
+        root.appendChild(links);
+        root.appendChild(
+          $('<h2 class="label">Your path / Swain\'s 18 final concepts</h2>'),
+        );
+        const list = $('<div class="list"></div>');
+        C.forEach((c, i) => {
+          const state = S.completed[c.id]
+            ? "Done"
+            : c === next
+              ? "Now"
+              : "Next";
+          const row = $(
+            `<button class="row"><span class="num">${String(i + 1).padStart(2, "0")}</span><span><span class="t">${esc(c.title)}</span><br><span class="c">${esc(c.cite)}</span></span><span class="path-state ${state.toLowerCase()}">${state}</span></button>`,
+          );
+          row.onclick = () => go(() => resumeConcept(c));
+          const entry = $('<div class="path-entry"></div>');
+          entry.appendChild(row);
+          const mark = btn(
+            S.completed[c.id] ? "Mark not done" : "Mark done",
+            "mark-toggle",
+            () => {
+              S.manualMarks = S.manualMarks || {};
+              const done = !S.completed[c.id];
+              S.manualMarks[c.id] = done;
+              S.completed[c.id] = done;
+              if (!done) {
+                S.roundArchive = S.roundArchive || {};
+                S.roundArchive[c.id] = S.roundArchive[c.id] || [];
+                if (S.rounds[c.id]) S.roundArchive[c.id].push(S.rounds[c.id]);
+                delete S.rounds[c.id];
+                if (S.studios?.[c.id]) {
+                  S.studioArchive = S.studioArchive || {};
+                  S.studioArchive[c.id] = S.studios[c.id];
+                  delete S.studios[c.id];
+                }
+              }
+              if (S.session?.id === c.id) S.session = null;
+              save();
+              go(home);
+            },
+          );
+          mark.setAttribute(
+            "aria-label",
+            `${S.completed[c.id] ? "Mark not done" : "Mark done"}: ${c.title}`,
+          );
+          entry.appendChild(mark);
+          list.appendChild(entry);
+        });
+        root.appendChild(list);
+        root.appendChild(
+          $(
+            '<p class="sub" style="font-size:13px">Scope: W14S27 revised list. Practice questions are original examples, not the actual exam. Progress stays in this browser.</p>',
+          ),
+        );
         setNav([]);
       }
 
       function header(c) {
         const i = c.isF ? FOUND.indexOf(c) : C.indexOf(c);
         if (c.isQ) {
-          const hq = $(`<div><button class="back">← Home</button><div class="step" style="margin-top:14px">MOCK FINAL · ${esc(c.cite)}</div><h2 class="lesson-title">${esc(c.title)}</h2></div>`);
+          const hq = $(
+            `<div><button class="back">← Home</button><div class="step" style="margin-top:14px">MOCK FINAL · ${esc(c.cite)}</div><h2 class="lesson-title">${esc(c.title)}</h2></div>`,
+          );
           hq.querySelector(".back").onclick = () => go(home);
           return hq;
         }
@@ -862,148 +1428,528 @@
       }
 
       const tagsafe = (t) => esc(t).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
-      function exercisesFor(c){return EXERCISES.filter(task=>task.concept===c.id);}
-      function resumeConcept(c){
-        if(S.session?.id===c.id&&S.session.stage==='practice')return drillsFor(c);
+      function exercisesFor(c) {
+        return EXERCISES.filter((task) => task.concept === c.id);
+      }
+      function resumeConcept(c) {
+        if (S.session?.id === c.id && S.session.stage === "practice")
+          return drillsFor(c);
+        if (S.session?.id === c.id && S.session.stage === "learn")
+          return readLesson(c);
         return learn(c);
       }
-      function recordMiss(task){S.missbank[task.id]=true;miss(task.concept);save();}
-      function learn(c){
-        const bt=BEATS[c.id],tasks=exercisesFor(c),cards=[];
-        const scheduled=new Set();
-        bt.beats.forEach((beat,index)=>{
-          cards.push({kind:'beat',beat,index});
-          tasks.forEach(task=>{if(task.after===index){cards.push({kind:'check',task});scheduled.add(task.id);}});
+      function recordMiss(task) {
+        S.missbank[task.id] = true;
+        miss(task.concept);
+        save();
+      }
+      function learn(c) {
+        if (STUDIOS[c.id]) return studioFor(c);
+        return readLesson(c);
+      }
+      function studioFor(c) {
+        keyFn = null;
+        S.studios = S.studios || {};
+        const memory = S.studios[c.id] || (S.studios[c.id] = { step: 0 });
+        let visibleStep = memory.step;
+        S.session = { id: c.id, stage: "studio" };
+        save();
+        root.innerHTML = "";
+        root.appendChild(header(c));
+        setNav([]);
+        const workshop = STUDIOS[c.id](
+          c,
+          memory,
+          (patch) => {
+            Object.assign(memory, patch);
+            save();
+            if (Number.isInteger(patch.step) && patch.step !== visibleStep) {
+              visibleStep = patch.step;
+              window.scrollTo(0, 0);
+            }
+          },
+          () => {
+            memory.completed = true;
+            S.session = { id: c.id, stage: "practice" };
+            save();
+            go(() => drillsFor(c));
+          },
+        );
+        root.appendChild(workshop);
+        const reference = btn("Open lecture explanations", "ghost", () =>
+          go(() => readLesson(c)),
+        );
+        reference.style.marginTop = "24px";
+        root.appendChild(reference);
+      }
+      function readLesson(c) {
+        const bt = BEATS[c.id],
+          tasks = exercisesFor(c),
+          cards = [];
+        const scheduled = new Set();
+        bt.beats.forEach((beat, index) => {
+          cards.push({ kind: "beat", beat, index });
+          tasks.forEach((task) => {
+            if (task.after === index) {
+              cards.push({ kind: "check", task });
+              scheduled.add(task.id);
+            }
+          });
         });
-        tasks.filter(t=>!scheduled.has(t.id)).slice(0,2).forEach(task=>cards.push({kind:'check',task}));
-        let k=Math.min(S.positions[c.id]||0,cards.length-1),ready=false;
-        S.session={id:c.id,stage:'learn'};save();
-        root.innerHTML='';root.appendChild(header(c));
-        const progress=$('<div class="lprog"><i></i></div>'),holder=$('<div class="walk-holder"></div>');root.append(progress,holder);
-        const sharedLab=makeLab(c.id,()=>{});
-        sharedLab.classList.add('guided-lab');
-        function paint(){
-          ready=false;S.positions[c.id]=k;save();holder.innerHTML='';
-          progress.firstChild.style.transform=`scaleX(${(k+1)/cards.length})`;
-          const cd=cards[k];
-          holder.appendChild($(`<p class="lesson-pace">${cd.kind==='beat'?'LEARN WITH THE PICTURE':'YOUR TURN'}<span>${k+1}/${cards.length} / then practice</span></p>`));
-          if(cd.kind==='beat'){
-            const card=$('<div class="lcard walk-card"></div>');
-            if(typeof guideLab==='function')guideLab(sharedLab,c.id,cd.beat,cd.index);
-            const picture=$('<div class="walk-picture"></div>');picture.appendChild(sharedLab);card.appendChild(picture);
-            const words=$(`<div class="walk-words"><div class="lkick">${esc(cd.beat.h)}</div><p class="ltext">${tagsafe(cd.beat.t)}</p><span class="cite">${esc(cd.beat.cite)}</span></div>`);card.appendChild(words);holder.appendChild(card);ready=true;
-          }else{
-            const block=$('<div class="flow-check"></div>');holder.appendChild(block);
-            let assisted=false;
-            function attempt(){
-              block.innerHTML='';
-              block.appendChild(renderExercise(cd.task,ok=>{
-                if(!ok){assisted=true;recordMiss(cd.task);setNav([btn('See that idea again','ghost',()=>{k=Math.max(0,k-1);paint();}),btn('Try again','cta',attempt)]);}
-                else {if(!assisted){S.flowChecks[cd.task.id]=true;save();}ready=true;setNav([btn('Continue','cta',()=>step(1))]);}
-              },()=>{assisted=true;recordMiss(cd.task);}));
-              setNav([btn('Back to the picture','ghost',()=>{k=Math.max(0,k-1);paint();})]);
-            }attempt();return;
+        tasks
+          .filter((t) => !scheduled.has(t.id))
+          .slice(0, 2)
+          .forEach((task) => cards.push({ kind: "check", task }));
+        let k = Math.min(S.positions[c.id] || 0, cards.length - 1),
+          ready = false;
+        S.session = { id: c.id, stage: "learn" };
+        save();
+        root.innerHTML = "";
+        root.appendChild(header(c));
+        root.appendChild(
+          btn("Use the new hands-on workshop", "cta", () =>
+            go(() => studioFor(c)),
+          ),
+        );
+        const progress = $('<div class="lprog"><i></i></div>'),
+          holder = $('<div class="walk-holder"></div>');
+        root.append(progress, holder);
+        const sharedLab = makeLab(c.id, () => {});
+        sharedLab.classList.add("guided-lab");
+        function paint() {
+          ready = false;
+          S.positions[c.id] = k;
+          save();
+          holder.innerHTML = "";
+          progress.firstChild.style.transform = `scaleX(${(k + 1) / cards.length})`;
+          const cd = cards[k];
+          holder.appendChild(
+            $(
+              `<p class="lesson-pace">${cd.kind === "beat" ? "LEARN WITH THE PICTURE" : "YOUR TURN"}<span>${k + 1}/${cards.length} / then practice</span></p>`,
+            ),
+          );
+          if (cd.kind === "beat") {
+            const card = $('<div class="lcard walk-card"></div>');
+            if (typeof guideLab === "function")
+              guideLab(sharedLab, c.id, cd.beat, cd.index);
+            const picture = $('<div class="walk-picture"></div>');
+            picture.appendChild(sharedLab);
+            card.appendChild(picture);
+            const words = $(
+              `<div class="walk-words"><div class="lkick">${esc(cd.beat.h)}</div><p class="ltext">${tagsafe(cd.beat.t)}</p><span class="cite">${esc(cd.beat.cite)}</span></div>`,
+            );
+            card.appendChild(words);
+            holder.appendChild(card);
+            ready = true;
+          } else {
+            const block = $('<div class="flow-check"></div>');
+            holder.appendChild(block);
+            let assisted = false;
+            function attempt() {
+              block.innerHTML = "";
+              block.appendChild(
+                renderExercise(
+                  cd.task,
+                  (ok) => {
+                    if (!ok) {
+                      assisted = true;
+                      recordMiss(cd.task);
+                      setNav([
+                        btn("See that idea again", "ghost", () => {
+                          k = Math.max(0, k - 1);
+                          paint();
+                        }),
+                        btn("Try again", "cta", attempt),
+                      ]);
+                    } else {
+                      if (!assisted) S.flowChecks[cd.task.id] = true;
+                      S.positions[c.id] = Math.min(k + 1, cards.length - 1);
+                      if (k === cards.length - 1) {
+                        S.readDone = S.readDone || {};
+                        S.readDone[c.id] = true;
+                        S.session = { id: c.id, stage: "practice" };
+                      }
+                      save();
+                      ready = true;
+                      setNav([btn("Continue", "cta", () => step(1))]);
+                    }
+                  },
+                  () => {
+                    assisted = true;
+                    recordMiss(cd.task);
+                  },
+                ),
+              );
+              setNav([
+                btn("Back to the picture", "ghost", () => {
+                  k = Math.max(0, k - 1);
+                  paint();
+                }),
+              ]);
+            }
+            attempt();
+            return;
           }
-          const next=btn(k===cards.length-1?'Practice this concept':'Next','cta',()=>step(1));next.disabled=!ready;
-          setNav([k?btn('Back','ghost',()=>step(-1)):null,next]);
+          const next = btn(
+            k === cards.length - 1 ? "Practice this concept" : "Next",
+            "cta",
+            () => step(1),
+          );
+          next.disabled = !ready;
+          setNav([k ? btn("Back", "ghost", () => step(-1)) : null, next]);
         }
-        function step(direction){
-          if(direction>0&&!ready)return;
-          if(direction>0&&k===cards.length-1){S.readDone=S.readDone||{};S.readDone[c.id]=true;S.session={id:c.id,stage:'practice'};save();return go(()=>drillsFor(c));}
-          k=Math.max(0,Math.min(cards.length-1,k+direction));window.scrollTo(0,0);paint();
+        function step(direction) {
+          if (direction > 0 && !ready) return;
+          if (direction > 0 && k === cards.length - 1) {
+            S.readDone = S.readDone || {};
+            S.readDone[c.id] = true;
+            S.session = { id: c.id, stage: "practice" };
+            save();
+            return go(() => drillsFor(c));
+          }
+          k = Math.max(0, Math.min(cards.length - 1, k + direction));
+          window.scrollTo(0, 0);
+          paint();
         }
-        keyFn=e=>{if(e.target.closest?.('input,select,button,textarea,summary'))return;if(e.key==='ArrowRight'){e.preventDefault();step(1);}if(e.key==='ArrowLeft')step(-1);};paint();
+        keyFn = (e) => {
+          if (e.target.closest?.("input,select,button,textarea,summary"))
+            return;
+          if (e.key === "ArrowRight") {
+            e.preventDefault();
+            step(1);
+          }
+          if (e.key === "ArrowLeft") step(-1);
+        };
+        paint();
       }
 
       let keyFn = null;
       document.addEventListener("keydown", (e) => keyFn && keyFn(e));
 
-      function mcq(d,onDone,ctx){
-        const card=$(`<div class="card"><div class="step">${esc(ctx||"")}</div><p class="question">${esc(d.q)}</p></div>`);
-        const options=d.o.map((text,index)=>({text,index}));
-        for(let i=options.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[options[i],options[j]]=[options[j],options[i]];}
-        let answered=false;
-        options.forEach(option=>{const b=btn(option.text,"opt",()=>{
-          if(answered)return;answered=true;
-          card.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(+x.dataset.answer===d.a)x.classList.add('right');});
-          const ok=option.index===d.a;if(!ok)b.classList.add('wrong');
-          card.appendChild($(`<div class="exp" role="status">${ok?"Yes. ":"Let's connect it. "}${esc(d.e)}</div>`));onDone(ok);
-        });b.dataset.answer=option.index;card.appendChild(b);});return card;
-      }
-
-
-      function shuffled(values){const list=[...values];for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]];}return list;}
-      function practicePool(c){return exercisesFor(c).concat(c.drills.map((q,index)=>({id:`${c.id}-scenario-${index}`,concept:c.id,type:'choice',q:q.q,o:q.o,a:q.a,why:q.e,hint:BEATS[c.id].say?.what||c.what,cite:c.cite})));}
-      function exerciseVariant(task,attempt=0){
-        if(!task.factory)return task;
-        const cases=task.factory==='ctr'?[[80,4000],[45,3000],[72,2400],[84,6000],[132,4000]]:[[50,200],[42,150],[18,120],[8,160],[36,180]];
-        const [numerator,denominator]=cases[attempt%cases.length],value=numerator/denominator*100;
-        const ctr=task.factory==='ctr',name=ctr?'CTR':'CVR';
-        return {...task,q:ctr?`An ad receives ${denominator.toLocaleString()} impressions and ${numerator} clicks. Calculate CTR as a percentage.`:`A landing page receives ${denominator} visitors and collects ${numerator} authentic emails. Calculate CVR as a percentage.`,answer:value,tolerance:.01,givens:ctr?`${numerator} clicks / ${denominator.toLocaleString()} impressions`:`${numerator} emails / ${denominator} visitors`,why:`${name} = ${numerator} / ${denominator} x 100 = ${Number(value.toFixed(2))}%. ${ctr?'Divide clicks by impressions, not the reverse.':'Divide conversions by visitors, not impressions.'}`,hint:`${name} = ${ctr?'clicks / impressions':'conversions / visitors'} x 100.`};
-      }
-      function makeRound(tasks,times){
-        let queue=shuffled(tasks.flatMap(task=>Array.from({length:times},()=>task.id)));
-        for(let i=1;i<queue.length;i++)if(queue[i]===queue[i-1]){const j=queue.findIndex((id,j)=>j>i&&id!==queue[i]);if(j>=0)[queue[i],queue[j]]=[queue[j],queue[i]];}
-        return {queue,total:queue.length,cleared:0,attempts:0,correct:0,assisted:false};
-      }
-      function drillsFor(c){
-        const tasks=practicePool(c);let run=S.rounds[c.id];
-        if(!run)run=S.rounds[c.id]=makeRound(tasks,2);
-        S.session={id:c.id,stage:'practice'};save();
-        function finish(){
-          S.completed[c.id]=true;S.positions[c.id]=0;S.session=null;save();root.innerHTML='';root.appendChild(header(c));
-          const nx=C[C.indexOf(c)+1];
-          root.appendChild($(`<div class="card"><div class="lkick">Practice complete</div><p class="big">${run.cleared}/${run.total}</p><p>Every skill answered correctly twice without help.</p><p class="sub">${run.attempts-run.correct} misses revisited. Now try the next concept.</p></div>`));
-          setNav([btn('All concepts','ghost',()=>go(home)),btn(nx?'Next: '+nx.title:'Mixed test','cta',()=>go(()=>nx?resumeConcept(nx):mixedStart()))]);
+      function mcq(d, onDone, ctx) {
+        const card = $(
+          `<div class="card"><div class="step">${esc(ctx || "")}</div><p class="question">${esc(d.q)}</p></div>`,
+        );
+        const options = d.o.map((text, index) => ({ text, index }));
+        for (let i = options.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [options[i], options[j]] = [options[j], options[i]];
         }
-        function show(){
-          if(!run.queue.length)return finish();
-          const task=tasks.find(t=>t.id===run.queue[0]);
-          if(!task){run.queue.shift();save();return show();}
-          root.innerHTML='';root.appendChild(header(c));
-          root.appendChild($(`<p class="lesson-pace">PRACTICE / ${run.queue.length} left<span>${run.cleared}/${run.total} cleared / two per skill</span></p>`));
-          let peeked=!!run.assisted;
-          const view=renderExercise(exerciseVariant(task,run.attempts),ok=>{
-            const id=run.queue.shift();run.attempts++;
-            if(ok&&!peeked){run.correct++;run.cleared++;if(!run.queue.includes(id))delete S.missbank[id];}
-            else {run.queue.push(id);recordMiss(task);}
-            run.assisted=false;
-            if(!run.queue.length){S.completed[c.id]=true;S.session=null;S.positions[c.id]=0;}
+        let answered = false;
+        options.forEach((option) => {
+          const b = btn(option.text, "opt", () => {
+            if (answered) return;
+            answered = true;
+            card.querySelectorAll(".opt").forEach((x) => {
+              x.disabled = true;
+              if (+x.dataset.answer === d.a) x.classList.add("right");
+            });
+            const ok = option.index === d.a;
+            if (!ok) b.classList.add("wrong");
+            card.appendChild(
+              $(
+                `<div class="exp" role="status">${ok ? "Yes. " : "Let's connect it. "}${esc(d.e)}</div>`,
+              ),
+            );
+            onDone(ok);
+          });
+          b.dataset.answer = option.index;
+          card.appendChild(b);
+        });
+        return card;
+      }
+
+      function shuffled(values) {
+        const list = [...values];
+        for (let i = list.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [list[i], list[j]] = [list[j], list[i]];
+        }
+        return list;
+      }
+      function practicePool(c) {
+        return exercisesFor(c).concat(
+          c.drills.map((q, index) => ({
+            id: `${c.id}-scenario-${index}`,
+            concept: c.id,
+            type: "choice",
+            q: q.q,
+            o: q.o,
+            a: q.a,
+            why: q.e,
+            hint: BEATS[c.id].say?.what || c.what,
+            cite: c.cite,
+          })),
+        );
+      }
+      function exerciseVariant(task, attempt = 0) {
+        if (!task.factory) return task;
+        const cases =
+          task.factory === "ctr"
+            ? [
+                [80, 4000],
+                [45, 3000],
+                [72, 2400],
+                [84, 6000],
+                [132, 4000],
+              ]
+            : [
+                [50, 200],
+                [42, 150],
+                [18, 120],
+                [8, 160],
+                [36, 180],
+              ];
+        const [numerator, denominator] = cases[attempt % cases.length],
+          value = (numerator / denominator) * 100;
+        const ctr = task.factory === "ctr",
+          name = ctr ? "CTR" : "CVR";
+        return {
+          ...task,
+          q: ctr
+            ? `An ad receives ${denominator.toLocaleString()} impressions and ${numerator} clicks. Calculate CTR as a percentage.`
+            : `A landing page receives ${denominator} visitors and collects ${numerator} authentic emails. Calculate CVR as a percentage.`,
+          answer: value,
+          tolerance: 0.01,
+          givens: ctr
+            ? `${numerator} clicks / ${denominator.toLocaleString()} impressions`
+            : `${numerator} emails / ${denominator} visitors`,
+          why: `${name} = ${numerator} / ${denominator} x 100 = ${Number(value.toFixed(2))}%. ${ctr ? "Divide clicks by impressions, not the reverse." : "Divide conversions by visitors, not impressions."}`,
+          hint: `${name} = ${ctr ? "clicks / impressions" : "conversions / visitors"} x 100.`,
+        };
+      }
+      function makeRound(tasks, times) {
+        let queue = shuffled(
+          tasks.flatMap((task) => Array.from({ length: times }, () => task.id)),
+        );
+        for (let i = 1; i < queue.length; i++)
+          if (queue[i] === queue[i - 1]) {
+            const j = queue.findIndex((id, j) => j > i && id !== queue[i]);
+            if (j >= 0) [queue[i], queue[j]] = [queue[j], queue[i]];
+          }
+        return {
+          queue,
+          total: queue.length,
+          cleared: 0,
+          attempts: 0,
+          correct: 0,
+          assisted: false,
+        };
+      }
+      function drillsFor(c) {
+        const tasks = practicePool(c);
+        let run = S.rounds[c.id];
+        if (!run) run = S.rounds[c.id] = makeRound(tasks, 2);
+        S.session = { id: c.id, stage: "practice" };
+        save();
+        function finish() {
+          S.completed[c.id] = true;
+          S.positions[c.id] = 0;
+          S.session = null;
+          save();
+          root.innerHTML = "";
+          root.appendChild(header(c));
+          const nx = C[C.indexOf(c) + 1];
+          root.appendChild(
+            $(
+              `<div class="card"><div class="lkick">Practice complete</div><p class="big">${run.cleared}/${run.total}</p><p>Every skill answered correctly twice without help.</p><p class="sub">${run.attempts - run.correct} misses revisited. Now try the next concept.</p></div>`,
+            ),
+          );
+          setNav([
+            btn("All concepts", "ghost", () => go(home)),
+            btn(nx ? "Next: " + nx.title : "Mixed test", "cta", () =>
+              go(() => (nx ? resumeConcept(nx) : mixedStart())),
+            ),
+          ]);
+        }
+        function show() {
+          if (!run.queue.length) return finish();
+          const task = tasks.find((t) => t.id === run.queue[0]);
+          if (!task) {
+            run.queue.shift();
             save();
-            if(peeked)view.appendChild($('<p class="note">Help was used. This item will return for an answer on your own.</p>'));
-            setNav([btn('Revisit the picture','ghost',()=>go(()=>learn(c))),btn(run.queue.length?'Next exercise':'Finish concept','cta',()=>go(show))]);
-          },()=>{peeked=true;run.assisted=true;recordMiss(task);save();});root.appendChild(view);
-          setNav([btn('Revisit the picture','ghost',()=>go(()=>learn(c)))]);
-        }show();
+            return show();
+          }
+          root.innerHTML = "";
+          root.appendChild(header(c));
+          root.appendChild(
+            $(
+              `<p class="lesson-pace">PRACTICE / ${run.queue.length} left<span>${run.cleared}/${run.total} cleared / two per skill</span></p>`,
+            ),
+          );
+          let peeked = !!run.assisted;
+          const view = renderExercise(
+            exerciseVariant(task, run.attempts),
+            (ok) => {
+              const id = run.queue.shift();
+              run.attempts++;
+              if (ok && !peeked) {
+                run.correct++;
+                run.cleared++;
+                if (!run.queue.includes(id)) delete S.missbank[id];
+              } else {
+                run.queue.push(id);
+                recordMiss(task);
+              }
+              run.assisted = false;
+              if (!run.queue.length) {
+                S.completed[c.id] = true;
+                S.session = null;
+                S.positions[c.id] = 0;
+              }
+              save();
+              if (peeked)
+                view.appendChild(
+                  $(
+                    '<p class="note">Help was used. This item will return for an answer on your own.</p>',
+                  ),
+                );
+              setNav([
+                btn("Revisit the picture", "ghost", () => go(() => learn(c))),
+                btn(
+                  run.queue.length ? "Next exercise" : "Finish concept",
+                  "cta",
+                  () => go(show),
+                ),
+              ]);
+            },
+            () => {
+              peeked = true;
+              run.assisted = true;
+              recordMiss(task);
+              save();
+            },
+          );
+          root.appendChild(view);
+          setNav([
+            btn("Revisit the picture", "ghost", () => go(() => learn(c))),
+          ]);
+        }
+        show();
       }
-      function allTasks(){return C.flatMap(c=>practicePool(c));}
-      function drill(){
-        const bank=allTasks().filter(task=>S.missbank[task.id]);
-        if(!bank.length){root.innerHTML='<h2>No saved misses</h2><p class="sub">Missed skills from every lesson appear here until you answer them on your own.</p>';setNav([btn('Continue learning','cta',()=>go(home))]);return;}
-        let queue=S.missQueue||[];queue=queue.filter(id=>bank.some(task=>task.id===id));
-        bank.forEach(task=>{if(!queue.includes(task.id))queue.push(task.id);});S.missQueue=queue;save();
-        function show(){
-          if(!queue.length){S.missQueue=[];save();root.innerHTML='<h2>Every saved miss cleared</h2>';setNav([btn('Continue learning','cta',()=>go(home))]);return;}
-          const task=allTasks().find(t=>t.id===queue[0]);let peeked=!!S.missAssisted;
-          root.innerHTML='';root.appendChild(header(C.find(c=>c.id===task.concept)));root.appendChild($(`<p class="lesson-pace">SAVED MISSES / ${queue.length} left</p>`));
-          root.appendChild(renderExercise(exerciseVariant(task,S.reviewAttempts||0),ok=>{S.reviewAttempts=(S.reviewAttempts||0)+1;const id=queue.shift();if(ok&&!peeked)delete S.missbank[id];else queue.push(id);S.missQueue=queue;S.missAssisted=false;save();setNav([btn('Continue','cta',()=>go(show))]);},()=>{peeked=true;S.missAssisted=true;save();}));setNav([]);
-        }show();
+      function allTasks() {
+        return C.flatMap((c) => practicePool(c));
       }
-      function mixedStart(){
-        root.innerHTML='<h2>Can you use the concepts?</h2><p class="sub">A mixed check across all 18 concepts: pictures, matching, ordering, calculations and fresh scenarios. No writing or self-grading.</p>';
-        setNav([btn('All concepts','ghost',()=>go(home)),S.mixed?btn(S.mixed.queue.length?'Resume mixed test':'View last results','ghost',()=>go(mixedQ)):null,btn('Start mixed test','cta',()=>{
-          const tasks=C.flatMap(c=>{const bank=practicePool(c);return shuffled(bank).slice(0,2);});
-          S.mixed={queue:tasks.map(t=>t.id),answers:[],total:tasks.length};save();go(mixedQ);
-        })]);
+      function drill() {
+        const bank = allTasks().filter((task) => S.missbank[task.id]);
+        if (!bank.length) {
+          root.innerHTML =
+            '<h2>No saved misses</h2><p class="sub">Missed skills from every lesson appear here until you answer them on your own.</p>';
+          setNav([btn("Continue learning", "cta", () => go(home))]);
+          return;
+        }
+        let queue = S.missQueue || [];
+        queue = queue.filter((id) => bank.some((task) => task.id === id));
+        bank.forEach((task) => {
+          if (!queue.includes(task.id)) queue.push(task.id);
+        });
+        S.missQueue = queue;
+        save();
+        function show() {
+          if (!queue.length) {
+            S.missQueue = [];
+            save();
+            root.innerHTML = "<h2>Every saved miss cleared</h2>";
+            setNav([btn("Continue learning", "cta", () => go(home))]);
+            return;
+          }
+          const task = allTasks().find((t) => t.id === queue[0]);
+          let peeked = !!S.missAssisted;
+          root.innerHTML = "";
+          root.appendChild(header(C.find((c) => c.id === task.concept)));
+          root.appendChild(
+            $(`<p class="lesson-pace">SAVED MISSES / ${queue.length} left</p>`),
+          );
+          root.appendChild(
+            renderExercise(
+              exerciseVariant(task, S.reviewAttempts || 0),
+              (ok) => {
+                S.reviewAttempts = (S.reviewAttempts || 0) + 1;
+                const id = queue.shift();
+                if (ok && !peeked) delete S.missbank[id];
+                else queue.push(id);
+                S.missQueue = queue;
+                S.missAssisted = false;
+                save();
+                setNav([btn("Continue", "cta", () => go(show))]);
+              },
+              () => {
+                peeked = true;
+                S.missAssisted = true;
+                save();
+              },
+            ),
+          );
+          setNav([]);
+        }
+        show();
       }
-      function mixedQ(){
-        const run=S.mixed;
-        if(!run.queue.length){const correct=run.answers.filter(a=>a.ok&&!a.helped).length;
-          root.innerHTML=`<h2>Mixed test complete</h2><p class="big">${correct}/${run.total}</p><p class="sub">${run.total-correct} items added to saved misses. This score checks these exercises; writing practice can happen in chat when you feel ready.</p>`;
-          setNav([btn('All concepts','ghost',()=>go(home)),btn('Work through misses','cta',()=>go(drill))]);return;}
-        const task=allTasks().find(t=>t.id===run.queue[0]);let peeked=!!run.assisted;
-        root.innerHTML='';root.appendChild(header(C.find(c=>c.id===task.concept)));root.appendChild($(`<p class="lesson-pace">MIXED TEST / ${run.queue.length} left</p>`));
-        root.appendChild(renderExercise(exerciseVariant(task,run.answers.length),ok=>{run.queue.shift();run.answers.push({id:task.id,ok,helped:peeked});if(!ok||peeked)recordMiss(task);run.assisted=false;save();setNav([btn('Next','cta',()=>go(mixedQ))]);},()=>{peeked=true;run.assisted=true;save();}));setNav([]);
+      function mixedStart() {
+        root.innerHTML =
+          '<h2>Can you use the concepts?</h2><p class="sub">A mixed check across all 18 concepts: pictures, matching, ordering, calculations and fresh scenarios. No writing or self-grading.</p>';
+        setNav([
+          btn("All concepts", "ghost", () => go(home)),
+          S.mixed
+            ? btn(
+                S.mixed.queue.length
+                  ? "Resume mixed test"
+                  : "View last results",
+                "ghost",
+                () => go(mixedQ),
+              )
+            : null,
+          btn("Start mixed test", "cta", () => {
+            const tasks = C.flatMap((c) => {
+              const bank = practicePool(c);
+              return shuffled(bank).slice(0, 2);
+            });
+            S.mixed = {
+              queue: tasks.map((t) => t.id),
+              answers: [],
+              total: tasks.length,
+            };
+            save();
+            go(mixedQ);
+          }),
+        ]);
+      }
+      function mixedQ() {
+        const run = S.mixed;
+        if (!run.queue.length) {
+          const correct = run.answers.filter((a) => a.ok && !a.helped).length;
+          root.innerHTML = `<h2>Mixed test complete</h2><p class="big">${correct}/${run.total}</p><p class="sub">${run.total - correct} items added to saved misses. This score checks these exercises; writing practice can happen in chat when you feel ready.</p>`;
+          setNav([
+            btn("All concepts", "ghost", () => go(home)),
+            btn("Work through misses", "cta", () => go(drill)),
+          ]);
+          return;
+        }
+        const task = allTasks().find((t) => t.id === run.queue[0]);
+        let peeked = !!run.assisted;
+        root.innerHTML = "";
+        root.appendChild(header(C.find((c) => c.id === task.concept)));
+        root.appendChild(
+          $(`<p class="lesson-pace">MIXED TEST / ${run.queue.length} left</p>`),
+        );
+        root.appendChild(
+          renderExercise(
+            exerciseVariant(task, run.answers.length),
+            (ok) => {
+              run.queue.shift();
+              run.answers.push({ id: task.id, ok, helped: peeked });
+              if (!ok || peeked) recordMiss(task);
+              run.assisted = false;
+              save();
+              setNav([btn("Next", "cta", () => go(mixedQ))]);
+            },
+            () => {
+              peeked = true;
+              run.assisted = true;
+              save();
+            },
+          ),
+        );
+        setNav([]);
       }
 
       function sheet() {
@@ -1022,7 +1968,8 @@
         );
         setNav([]);
       }
-      home();
+      const restoredConcept = C.find((c) => c.id === S.session?.id);
+      restoredConcept ? resumeConcept(restoredConcept) : home();
     </script>
   </body>
 </html>

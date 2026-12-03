@@ -64,6 +64,7 @@ for task in exercises:
 src = re.sub(r"/\*EXERCISES\*/\s*\[\]", lambda m: dump(exercises), src, count=1)
 src = src.replace("/*EXERCISE_RENDERER*/", (root / "src/exercises.js").read_text(), 1)
 src = src.replace("/*GUIDED*/", (root / "src/guided.js").read_text(), 1)
+src = src.replace("/*STUDIOS*/", "\n".join((root / "src" / name).read_text() for name in ["studio-visual.js", "studio-strategy.js", "studio-ads.js", "studio-metrics.js"]), 1)
 html, n = re.subn(r"/\*DATA\*/\s*\[\]", lambda m: blob, src, count=1)
 assert n == 1, "DATA placeholder not found"
 bad = [c for c in ("—", "–") if c in html]
