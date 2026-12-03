@@ -477,6 +477,57 @@ function renderExercise(task, onResult, onPeek = () => {}, options = {}) {
       }
       submit(chosen.every((value, index) => value === index));
     });
+  } else if (task.type === "recall") {
+    // Free recall of a list (e.g. the 7 visual components). Order does not matter.
+    const norm = (v) => String(v).toLowerCase().replace(/[^a-z0-9%+]+/g, " ").trim();
+    const hits = (typed, item) => {
+      const t = norm(typed);
+      if (!t) return false;
+      return item.accept.some((a) => {
+        const n = norm(a);
+        return t === n || (n.length >= 4 && (t.includes(n) || (t.length >= 4 && n.includes(t))));
+      });
+    };
+    stage.appendChild(create("p", "ex-givens", `Type all ${task.items.length} from memory, any order.`));
+    const inputs = task.items.map((_, index) => {
+      const input = create("input");
+      input.type = "text";
+      input.autocomplete = "off";
+      input.setAttribute("aria-label", `Item ${index + 1}`);
+      input.placeholder = `${index + 1}.`;
+      input.style.margin = "4px 0";
+      stage.appendChild(input);
+      return input;
+    });
+    const assess = () => {
+      if (inputs.every((input) => !input.value.trim())) {
+        error.textContent = "Type at least one item first.";
+        return;
+      }
+      const found = new Set();
+      inputs.forEach((input) => {
+        const index = task.items.findIndex((item, i) => !found.has(i) && hits(input.value, item));
+        if (index >= 0) found.add(index);
+      });
+      const missed = task.items.filter((_, i) => !found.has(i)).map((item) => item.label);
+      const report = create("p", "ex-givens");
+      report.textContent = missed.length
+        ? `Got ${found.size} of ${task.items.length}. Missed: ${missed.join(", ")}.`
+        : `All ${task.items.length}: ${task.items.map((item) => item.label).join(", ")}.`;
+      host.appendChild(report);
+      submit(missed.length === 0, { missed });
+    };
+    // Cue ladder: first letters keep it recall, not recognition; counts as assisted so it returns later.
+    host.appendChild(button("Show first letters (counts as assisted)", () => {
+      if (submitted || peeked) return;
+      peeked = true;
+      inputs.forEach((input, i) => (input.placeholder = `${i + 1}. ${task.items[i].label.charAt(0)}...`));
+      onPeek();
+    }, "ex-help"));
+    check(assess);
+    inputs[inputs.length - 1].addEventListener("keydown", (event) => {
+      if (event.key === "Enter") { event.preventDefault(); assess(); }
+    });
   } else if (task.type === "number") {
     const label = create(
       "label",

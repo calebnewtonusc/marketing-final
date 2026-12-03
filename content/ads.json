@@ -113,37 +113,48 @@
     ],
     "drills": [
       {
-        "q": "A local newspaper independently reviews your new cafe. Which media type is that?",
+        "q": "Imagine you are the Brand Manager for a campus laundry app with no ad budget. A student's unpaid TikTok about it goes viral. Which type is it, and what is the best next move?",
         "o": [
-          "Earned",
-          "Owned",
-          "Paid",
-          "A Core Audience"
+          "Paid; budget more ads to keep up",
+          "Earned; repost it and send viewers to your owned page or account",
+          "Owned; the video is about your app",
+          "Earned; delete it and publish your own version"
         ],
-        "a": 0,
-        "e": "Independent unpaid coverage is earned exposure (W11S21 p18)."
+        "a": 1,
+        "e": "A free customer post is earned media. Bring the attention to channels you control (W11S21 p18)."
       },
       {
-        "q": "You pay a student creator to promote your app. Which media type?",
+        "q": "A brand pays an influencer for a post, and 5,000 strangers then reshare it for free. How do you classify the post and the reshares?",
         "o": [
-          "Paid",
-          "Earned because a creator posted it",
-          "Owned because you approved the copy",
-          "None"
+          "Post: earned; reshares: paid",
+          "Post: paid; reshares: earned",
+          "Both paid, since money started it",
+          "Post: owned; reshares: earned"
         ],
-        "a": 0,
-        "e": "A purchased influencer promotion is paid media (W11S21 p18)."
+        "a": 1,
+        "e": "The purchased post is paid. Free sharing by others is earned (W11S21 p18)."
       },
       {
-        "q": "Your brand writes a post on its own account; a customer then freely reposts it. Which pair fits?",
+        "q": "A test campaign spends $400 on ads and brings in $1,000 of ad-attributed revenue. What is the RoAS, and how does it compare with Swain's bar?",
         "o": [
-          "Owned, then earned",
-          "Earned, then owned",
-          "Paid, then earned",
-          "Owned, then paid"
+          "250%, below the 300% bar",
+          "250%, above the 300% bar",
+          "40%, below the bar",
+          "600%, above the bar"
         ],
         "a": 0,
-        "e": "You control your account; the customer's free sharing is earned (W11S21 p18)."
+        "e": "RoAS = revenue / spend = 1,000 / 400 = 250%, under Swain's 300% bar (W11S21 p19)."
+      },
+      {
+        "q": "Which reason best explains why Swain's validation process uses paid media?",
+        "o": [
+          "It is free to start and needs no budget",
+          "It produces measurable KPIs like CTR and signup rate with precise targeting on a small budget",
+          "It guarantees profit once RoAS passes 300%",
+          "It replaces earned and owned media entirely"
+        ],
+        "a": 1,
+        "e": "Paid ads give targeting, low entry cost, and numbers such as CTR and email conversion (W11S21 p19-20)."
       }
     ],
     "cards": [],
@@ -245,37 +256,48 @@
     ],
     "drills": [
       {
-        "q": "Your ad's opening paragraph is above the picture. Which part is it?",
+        "q": "An ad has a strong headline but a blurry, generic image, and it is ignored. You have ten minutes. What do you fix first?",
         "o": [
-          "Primary text",
-          "Headline",
-          "Description",
-          "CTA"
+          "The description",
+          "The image",
+          "The CTA label",
+          "The page name"
         ],
-        "a": 0,
-        "e": "Primary text is above the image; the headline is below it (W11S21 p31)."
+        "a": 1,
+        "e": "Attention flow is Image, Headline, Text, Everything Else. The image is seen first (W11S21 p28, p32)."
       },
       {
-        "q": "A team has ten minutes to improve an ignored ad. Which pair should they prioritize?",
+        "q": "A student labels the line directly under the image 'primary text'. What is it, and where is the real primary text?",
         "o": [
-          "Image and headline",
-          "Page name and description",
-          "Description and legal footer",
-          "All parts equally"
+          "It is the headline; primary text sits above the image",
+          "It is the description; primary text is the CTA",
+          "It is the page name; primary text is the image",
+          "It is the primary text; the headline is above the image"
         ],
         "a": 0,
-        "e": "Swain identifies image and headline as most important (W11S21 p28)."
+        "e": "The headline is below the image; primary text is above it (W11S21 p31-32)."
       },
       {
-        "q": "Which design sequence follows the attention flow?",
+        "q": "Imagine you are the Brand Manager for a reusable water bottle. You can only finish two ad parts today. Which pair follows the attention flow?",
         "o": [
-          "Image, headline, primary text, other details",
-          "Primary text, description, image, headline",
-          "Description, CTA, primary text, image",
-          "Page name, description, CTA, image"
+          "Description and CTA",
+          "Page name and primary text",
+          "A product-in-use image and a short headline",
+          "A logo and a long description"
         ],
-        "a": 0,
-        "e": "The design order matches how attention moves (W11S21 p32)."
+        "a": 2,
+        "e": "Image and headline are seen first, so finish those first (W11S21 p28, p32)."
+      },
+      {
+        "q": "Which statement correctly separates layout from attention order?",
+        "o": [
+          "The page name is above the image, so it is seen first",
+          "The image is seen first, then the headline, even though page name and text sit higher",
+          "The CTA is seen first because it is a button",
+          "Text above the image is always read before the picture"
+        ],
+        "a": 1,
+        "e": "Layout position is not reading order. Image then headline lead attention (W11S21 p31-32)."
       }
     ],
     "cards": [],
@@ -392,37 +414,48 @@
     ],
     "drills": [
       {
-        "q": "Someone has never heard of your product. Which TOFU message fits?",
+        "q": "Ana googled why can't I sleep. Ben has revisited your mattress pricing page three times. Which pairing of next ads fits best?",
         "o": [
-          "An intriguing demonstration of the problem",
-          "Complete your checkout now",
-          "Your renewal expires today",
-          "Here is your account receipt"
+          "Ana: discount code; Ben: explain the problem",
+          "Ana: educational content about the problem; Ben: proof and a clear offer",
+          "Both: a funny awareness video",
+          "Ana: BOFU purchase push; Ben: TOFU entertainment"
         ],
-        "a": 0,
-        "e": "TOFU earns attention from cold people instead of assuming buying intent (W11S21 p34)."
+        "a": 1,
+        "e": "Googling the problem is problem aware. Revisiting pricing is product aware (W11S21 p33, p38)."
       },
       {
-        "q": "A visitor compares your product with another. Your goal is to build trust. Which stage?",
+        "q": "Imagine you are the Brand Manager for a new protein bar and your audience is cold. Which one initiative fits TOFU?",
         "o": [
-          "MOFU",
-          "TOFU only",
-          "BOFU only",
-          "Owned media"
+          "A short entertaining video about afternoon energy crashes, with no offer",
+          "A cart-reminder email with a coupon",
+          "A comparison table against a rival bar",
+          "A limited-time buy-one-get-one offer"
         ],
         "a": 0,
-        "e": "MOFU explains why you are the right choice and builds trust (W11S21 p36)."
+        "e": "TOFU earns attention from cold people with broad, value-driven content (W11S21 p34)."
       },
       {
-        "q": "A visitor repeatedly returns to checkout. Which message best fits BOFU?",
+        "q": "A user keeps returning to your checkout page, and you show them a broad funny video. What is wrong?",
         "o": [
-          "Clear offer, proof, and purchase action",
-          "An unrelated funny video",
-          "A vague problem question",
-          "A long founder biography"
+          "Nothing; entertainment always converts",
+          "They are a hot lead who needs proof and an offer, which is BOFU",
+          "They need a longer video about the problem",
+          "The video should be owned media"
         ],
-        "a": 0,
-        "e": "BOFU drives a specific action from hot leads with proof and offers (W11S21 p38)."
+        "a": 1,
+        "e": "BOFU drives action from hot leads with proof and offers (W11S21 p38)."
+      },
+      {
+        "q": "A shopper knows your product but is unsure you beat a rival. What should the ad aim to do?",
+        "o": [
+          "Entertain a cold audience",
+          "Build trust and authority by showing why you are the right choice",
+          "Only push urgency and a discount",
+          "Introduce the problem from scratch"
+        ],
+        "a": 1,
+        "e": "MOFU builds trust and authority and shows why you are the right choice (W11S21 p36)."
       }
     ],
     "cards": [],
@@ -522,37 +555,48 @@
     ],
     "drills": [
       {
-        "q": "Which line provides the middle part of a Super Ad for a fan?",
+        "q": "A startup has about $300 to validate a portable fan. Which format does Swain suggest for covering attention, trust, and action?",
         "o": [
-          "Quiet enough for your bedside",
-          "Too hot to sleep?",
-          "Join now for 15% off",
-          "Click here"
+          "Three separate full campaigns",
+          "One Super Ad that starts as TOFU and adds MOFU and BOFU parts",
+          "Only a BOFU ad",
+          "Only organic posts"
         ],
-        "a": 0,
-        "e": "The middle explains why the product is the right choice; the hook earns attention and the offer drives action (W11S21 p44)."
+        "a": 1,
+        "e": "Super Ads exist because validation budgets are small (W11S21 p40)."
       },
       {
-        "q": "Why choose a Super Ad during validation?",
+        "q": "Draft ad: Can't see to read at the campsite? Our lamp folds flat and fits in a pocket. Which part is missing?",
         "o": [
-          "Small budget: combine several funnel jobs",
-          "It guarantees sales",
-          "It eliminates the need for a landing page",
-          "It only reaches existing customers"
+          "A hook",
+          "A reason to choose it",
+          "An action with an offer",
+          "Nothing is missing"
         ],
-        "a": 0,
-        "e": "Swain gives small validation budgets as the reason (W11S21 p40)."
+        "a": 2,
+        "e": "The draft has a hook and a reason but no action plus offer (W11S21 p40, p44)."
       },
       {
-        "q": "Which sequence makes a complete Super Ad?",
+        "q": "Which of these is a Super Ad for a desk fan?",
         "o": [
-          "Hook, reason to choose us, action with offer",
-          "Three unrelated hooks",
-          "Company history, logo, founder biography",
-          "Offer, then no next step"
+          "Buy now. 15% off.",
+          "Tired of noisy fans? Ours is quiet enough for bedside. Join the launch list for 15% off.",
+          "Our founders met in a dorm room.",
+          "Tired of noisy fans?"
         ],
-        "a": 0,
-        "e": "The top, middle, bottom structure combines attention, trust, and action (W11S21 p44)."
+        "a": 1,
+        "e": "It holds a hook, a reason, and an action with an offer (W11S21 p44)."
+      },
+      {
+        "q": "Swain's Zero Breeze ad earned 50,000 leads in two weeks under $0.25 each. What should you conclude?",
+        "o": [
+          "Every Super Ad will earn 50,000 leads",
+          "The format can bring cheap leads, but results are not guaranteed",
+          "Under $0.25 per lead is required to validate",
+          "Super Ads remove the need for a landing page"
+        ],
+        "a": 1,
+        "e": "It is one example of the small-budget format (W11S21 p41)."
       }
     ],
     "cards": [],

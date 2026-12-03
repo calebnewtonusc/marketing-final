@@ -3,73 +3,49 @@
     "beats": [
       {
         "h": "Media means channels",
-        "t": "Media = the channels where people run into your brand. Swain sorts them into <b>owned</b>, <b>earned</b>, and <b>paid</b>.",
+        "t": "Media = the channels where people meet your brand: <b>owned</b>, <b>earned</b>, <b>paid</b>.",
         "fig": "oep",
         "cite": "W11S21 p18"
       },
       {
         "h": "Owned: your channel",
-        "t": "<b>Owned</b> media is a channel u control: your website, blog, or social account. u OWN it, so u decide what goes up.",
+        "t": "<b>Owned</b>: a channel you directly control, like your website or your own social account.",
         "fig": "landingPage",
         "cite": "W11S21 p18"
       },
       {
         "h": "Earned: someone shares",
-        "t": "<b>Earned</b> media is attention others give you for free: press, a review, a mention, someone sharing your post. Others SAY it.",
+        "t": "<b>Earned</b>: exposure others give you for free. Press, shares, reviews.",
         "fig": "oep",
         "cite": "W11S21 p18"
       },
       {
         "h": "Paid: you buy exposure",
-        "t": "<b>Paid</b> media is promotion you buy: an ad, a boosted post, a paid influencer deal. u PAY for it. Payment decides the category.",
+        "t": "<b>Paid</b>: promotion you buy. Ads, boosts, influencer deals. Payment decides the category.",
         "fig": "fbAd",
         "cite": "W11S21 p18"
       },
       {
         "h": "Same platform, different category",
-        "t": "Same platform, different bucket. Your Instagram post is owned. Someone freely reposting it is earned. Paying to promote it is paid.",
-        "fig": "oep",
-        "cite": "W11S21 p18"
-      },
-      {
-        "h": "They work together",
-        "t": "They stack. A paid ad sends people to your owned page, and someone sharing that page is earned. That combo is your <b>marketing mix</b>.",
+        "t": "Same platform, three categories. Your post is owned. A free repost is earned. Paying to boost it is paid.",
         "fig": "oep",
         "cite": "W11S21 p18"
       },
       {
         "h": "Why use paid during validation?",
-        "t": "Why paid ads during validation? Swain uses them for precise targeting, small-budget entry, and numbers back. Numbers help separate interest from intent.",
+        "t": "Swain validates with paid media: precise targeting, cheap entry, and numbers back. CTR = interest. Email signup rate = intent.",
         "fig": "oep",
         "cite": "W11S21 p19-20"
       },
       {
-        "h": "KPI means a useful measured number",
-        "t": "A <b>KPI</b> (key performance indicator) is a measured number that matters. CTR = interest in the ad. Email conversion = intent to take the next step.",
-        "fig": "ctrCalc",
-        "cite": "W11S21 p20"
-      },
-      {
         "h": "What RoAS means",
-        "t": "<b>RoAS</b> = return on ad spend: ad-attributed revenue compared to ad spending. A 300% return means $3 revenue for every $1 spent.",
-        "fig": "adMath",
-        "cite": "W11S21 p19"
-      },
-      {
-        "h": "Keep his claim in context",
-        "t": "Swain says RoAS above 300% removes investor risk. That's his validation shorthand, not a guarantee of profit or safety.",
+        "t": "<b>RoAS</b> = ad revenue divided by ad spend. 300% means $3 back per $1. Swain's bar: above 300% removes risk for investors.",
         "fig": "adMath",
         "cite": "W11S21 p19"
       },
       {
         "h": "Read the mix as a journey",
-        "t": "Walk it through: a paid cafe ad earns a click to its owned page. A happy visitor shares that page, and that is earned exposure.",
-        "fig": "oep",
-        "cite": "W11S21 p18"
-      },
-      {
-        "h": "Choose for the situation",
-        "t": "Cafe example: website is owned, customers' free reviews are earned, a paid neighborhood ad is paid. Each channel has its own job.",
+        "t": "A <b>marketing mix</b> uses all three: a paid ad sends people to your owned page, and a visitor sharing it is earned.",
         "fig": "oep",
         "cite": "W11S21 p18"
       }
@@ -86,63 +62,39 @@
     "beats": [
       {
         "h": "An ad has named parts",
-        "t": "A Facebook ad is a small designed message. Its parts work together to grab attention and invite an action.",
+        "t": "An ad has parts: page name, primary text, image, headline, description, and a <b>CTA</b> button.",
         "fig": "fbAd",
         "cite": "W11S21 p31-32"
       },
       {
-        "h": "Who is speaking?",
-        "t": "Who's talking? The <b>page name</b> is the brand. <b>Primary text</b> is the written message above the picture.",
+        "h": "Headline is not primary text",
+        "t": "The <b>headline</b> is the short line under the image. Text above the image is <b>primary text</b>.",
         "fig": "fbAd",
-        "cite": "W11S21 p31"
+        "cite": "W11S21 p31-32"
       },
       {
         "h": "The visual stops the scroll",
-        "t": "The image or video is the main visual, and it stops the scroll. People see it first, so design it before the supporting details.",
+        "t": "The image stops the scroll. People see it first, so design it first.",
         "fig": "fbAd",
         "cite": "W11S21 p28, p32"
       },
       {
-        "h": "Headline is not primary text",
-        "t": "The <b>headline</b> is the short line below the image. People read it second, after the picture. It is not the primary text.",
-        "fig": "fbAd",
-        "cite": "W11S21 p31-32"
-      },
-      {
-        "h": "Description and CTA",
-        "t": "The <b>description</b> adds supporting detail. <b>CTA</b> = call to action: the button that asks people to do something, like Learn More.",
-        "fig": "fbAd",
-        "cite": "W11S21 p31"
-      },
-      {
         "h": "Reading order guides design",
-        "t": "Attention order is I-H-P: Image, Headline, Primary text, then everything else. Image and headline matter most.",
+        "t": "Attention flow: <b>Image</b>, then <b>Headline</b>, then Text, then everything else.",
         "fig": "fbAd",
         "cite": "W11S21 p28, p32"
       },
       {
         "h": "Separate layout from reading order",
-        "t": "Layout is not reading order. Page name and primary text sit above the image, but viewers don't look at them first.",
+        "t": "Layout is not reading order. Page name and primary text sit above the image, but eyes hit the image first.",
         "fig": "fbAd",
         "cite": "W11S21 p31-32"
       },
       {
         "h": "Work through the image choice",
-        "t": "Try it: portable lamp. Show someone reading outdoors after dark. The picture shows the use and benefit before any words.",
+        "t": "Portable lamp: image of someone reading outdoors at night. Headline: Read anywhere after sunset. Picture first, then the headline says it.",
         "fig": "fbAd",
         "cite": "W11S21 p28, p32"
-      },
-      {
-        "h": "Now add the headline",
-        "t": "Lamp headline: Read anywhere after sunset. It spells out the image's promise. Primary text adds context; description and button back up the action.",
-        "fig": "fbAd",
-        "cite": "W11S21 p31-32"
-      },
-      {
-        "h": "Apply it to one promise",
-        "t": "Another one: a quiet desk fan. Show it beside a sleeping person. Headline: Cool air. Quiet nights. Button: Learn More.",
-        "fig": "fbAd",
-        "cite": "W11S21 p31-32"
       }
     ],
     "traps": [],
@@ -157,73 +109,49 @@
     "beats": [
       {
         "h": "People arrive knowing different things",
-        "t": "A <b>funnel</b> moves people toward action. Some strangers barely know the problem; others know your product and want an offer.",
+        "t": "A <b>funnel</b> moves people toward action. Strangers and ready buyers need different messages.",
         "fig": "tofu",
         "cite": "W11S21 p33"
       },
       {
         "h": "Five awareness levels",
-        "t": "Five <b>awareness levels</b>. Unaware: no known problem. Problem aware: knows it. Solution aware: knows options. Product aware: knows yours. Most aware: knows and trusts yours.",
+        "t": "Five <b>awareness</b> levels: Unaware, Problem Aware, Solution Aware, Product Aware, Most Aware.",
         "fig": "tofu",
         "cite": "W11S21 p33"
       },
       {
         "h": "Top: get attention",
-        "t": "<b>TOFU</b> = top of funnel. T = Turn heads. Reach cold people with useful, entertaining, or intriguing content. Cold = little relationship with your brand.",
+        "t": "<b>TOFU</b> goal: attention. Cold people. Broad content that educates, entertains, or intrigues.",
         "fig": "tofu",
         "cite": "W11S21 p34"
       },
       {
         "h": "Middle: build trust",
-        "t": "<b>MOFU</b> = middle of funnel. M = Make them trust you. Warm people already have some interest. Explain why your solution fits and why to trust you.",
+        "t": "<b>MOFU</b> goal: trust and authority. Warm people. Show why you're the right choice.",
         "fig": "tofu",
         "cite": "W11S21 p36"
       },
       {
         "h": "Bottom: ask for action",
-        "t": "<b>BOFU</b> = bottom of funnel. B = Buy. Hot leads are ready to act. Give clear proof, a specific offer, and a direct next step.",
+        "t": "<b>BOFU</b> goal: action. Hot leads. Direct message with proof and an offer.",
         "fig": "tofu",
         "cite": "W11S21 p38"
       },
       {
+        "h": "Stages are not rigid boxes",
+        "t": "Levels overlap stages. TOFU: Unaware to Solution Aware. MOFU: Problem to Product Aware. BOFU: Product and Most Aware.",
+        "fig": "tofu",
+        "cite": "W11S21 p34, p36, p38"
+      },
+      {
         "h": "Use behavior as evidence",
-        "t": "Behavior is evidence. A vague problem search means early awareness. Repeated pricing-page visits mean product awareness. Use signals to pick the message.",
+        "t": "Infer awareness from behavior. Googling why can't I sleep = problem aware. Revisiting a pricing page = product aware.",
         "fig": "tofu",
         "cite": "W11S21 p33"
       },
       {
         "h": "Same product, different message",
-        "t": "Same product, different message. Cold hikers get a heat-safety tip. Interested hikers see how the cooler works. Ready buyers get the offer and purchase button.",
-        "fig": "tofu",
-        "cite": "W11S21 p34, p36, p38"
-      },
-      {
-        "h": "Map awareness to the top",
-        "t": "Swain puts Unaware, Problem Aware, and Solution Aware people at TOFU. Shared goal: earn attention from a cold audience.",
-        "fig": "tofu",
-        "cite": "W11S21 p34"
-      },
-      {
-        "h": "Map awareness to the middle",
-        "t": "MOFU covers Problem Aware, Solution Aware, and Product Aware people. They overlap other stages, so persuade based on the person's situation.",
-        "fig": "tofu",
-        "cite": "W11S21 p36"
-      },
-      {
-        "h": "Map awareness to the bottom",
-        "t": "BOFU covers Product Aware and Most Aware people. They know the product, so proof and the right offer help them act.",
-        "fig": "tofu",
-        "cite": "W11S21 p38"
-      },
-      {
-        "h": "Work from a signal",
-        "t": "Practice: someone asks why hiking feels so hot. Start with the problem. Someone repeatedly opening your cooler's price page needs product-specific reassurance.",
-        "fig": "tofu",
-        "cite": "W11S21 p33, p36, p38"
-      },
-      {
-        "h": "Stages are not rigid boxes",
-        "t": "Stages aren't rigid boxes. Awareness levels overlap across stages. Match the ad's goal to the person: attention, trust, then action.",
+        "t": "Hiking cooler: cold hikers get a heat tip, curious ones see how it works, ready ones get the offer.",
         "fig": "tofu",
         "cite": "W11S21 p34, p36, p38"
       }
@@ -240,69 +168,45 @@
     "beats": [
       {
         "h": "A small budget problem",
-        "t": "Normally separate ads handle attention, trust, and action. A small validation budget may not cover three campaigns.",
+        "t": "Validation budgets are small. Three separate campaigns for attention, trust, and action may not fit.",
         "fig": "superAd",
         "cite": "W11S21 p40"
       },
       {
         "h": "One ad, several jobs",
-        "t": "A <b>Super Ad</b> starts as a top-of-funnel ad, then adds middle- and bottom-of-funnel elements. Remember: Hook, Reason, Action.",
+        "t": "A <b>Super Ad</b> is a TOFU ad that also carries MOFU and BOFU parts. Hook, reason, action.",
         "fig": "superAd",
         "cite": "W11S21 p40"
       },
       {
         "h": "First: stop the scroll",
-        "t": "Top-of-funnel line = the hook. It earns attention. Swain's portable-air-conditioner example starts with Beat the heat.",
+        "t": "Top line = the <b>hook</b>. It earns attention. Swain's air conditioner ad opens with Beat the heat.",
         "fig": "superAd",
         "cite": "W11S21 p44"
       },
       {
         "h": "Next: why this product?",
-        "t": "Middle-of-funnel line = the reason. Why is yours a good choice? Swain's example stresses being truly portable.",
+        "t": "Middle line = the reason to choose this product. Swain's example stresses being truly portable.",
         "fig": "superAd",
         "cite": "W11S21 p44"
       },
       {
         "h": "Then: give the next step",
-        "t": "Bottom-of-funnel line = the action plus an offer. The example asks people to sign up for Kickstarter discounts.",
+        "t": "Bottom line = the action plus an offer. Swain's example: sign up for Kickstarter discounts.",
         "fig": "superAd",
         "cite": "W11S21 p44"
       },
       {
         "h": "Put the three together",
-        "t": "Together: Tired of noisy fans? Meet a quiet desk fan. Join the launch list for a discount. Hook, reason, action.",
-        "fig": "superAd",
-        "cite": "W11S21 p40, p44"
-      },
-      {
-        "h": "Work the hook into the image",
-        "t": "Practice: show a dark campsite and a lit reading area. A short opening question makes a stranger curious about your portable lamp.",
-        "fig": "superAd",
-        "cite": "W11S21 p32, p40, p44"
-      },
-      {
-        "h": "Do not stop after the hook",
-        "t": "Don't stop at the hook. Follow with what makes the lamp different, then offer launch access. Each line moves the same person toward action.",
+        "t": "Together: Tired of noisy fans? Meet a quiet desk fan. Join the launch list for a discount.",
         "fig": "superAd",
         "cite": "W11S21 p40, p44"
       },
       {
         "h": "Swain's example produced real responses",
-        "t": "Swain's Zero Breeze example got 50,000 leads in two weeks at under $0.25 per lead. It shows the small-budget format, not a promised result.",
+        "t": "Swain's Zero Breeze ad: 50,000 leads in two weeks, under $0.25 each. One example, not a promise.",
         "fig": "superAd",
         "cite": "W11S21 p41"
-      },
-      {
-        "h": "How to inspect another ad",
-        "t": "To inspect any ad, find its hook, its reason to choose the product, and its offer. Label top, middle, and bottom separately.",
-        "fig": "superAd",
-        "cite": "W11S21 p44-45"
-      },
-      {
-        "h": "Know why you chose it",
-        "t": "Use a Super Ad to test interest and action on a small budget. It combines stages. It does not guarantee the ad succeeds.",
-        "fig": "superAd",
-        "cite": "W11S21 p40"
       }
     ],
     "traps": [],

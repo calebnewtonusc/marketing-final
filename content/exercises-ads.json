@@ -1,0 +1,397 @@
+[
+  {
+    "id": "media-creator-reposts",
+    "concept": "media",
+    "type": "choice",
+    "q": "You pay a student creator to post about your app. A week later strangers repost her post with no payment. How do you classify the two?",
+    "cite": "W11S21 p18",
+    "why": "Payment decides the category. Her post was bought, so it is paid. The strangers' free reposts are earned.",
+    "hint": "Ask for each one: did the brand purchase this exposure?",
+    "after": 3,
+    "o": [
+      "Her post is paid, the reposts are earned",
+      "Both are earned because the creator is not your employee",
+      "Her post is owned because you approved the caption, the reposts are earned",
+      "Both are paid because your money started the chain"
+    ],
+    "a": 0
+  },
+  {
+    "id": "media-viral-no-budget",
+    "concept": "media",
+    "type": "choice",
+    "q": "Imagine you are the Brand Manager for a new campus smoothie shop with zero ad budget. A customer's TikTok about it is going viral. Which media type is it, and what is the best next move?",
+    "cite": "W11S21 p18",
+    "why": "A free post by a customer is earned media. With no budget, the move is to bring that attention to channels you control, like your own account or site, so you keep it.",
+    "hint": "Who made the post, and did you pay for it? Then ask where you want those viewers to land.",
+    "after": 4,
+    "o": [
+      "Paid; budget for it like an ad since it is driving views",
+      "Earned; reshare it and point viewers to your owned page or account",
+      "Owned; it is about your shop so you control it",
+      "Earned; immediately pay to boost it to every student"
+    ],
+    "a": 1
+  },
+  {
+    "id": "media-why-paid-validation",
+    "concept": "media",
+    "type": "choice",
+    "q": "Swain relies on paid media for validation, not just owned or earned. Which reason fits his slides?",
+    "cite": "W11S21 p19-20",
+    "why": "Paid ads let you target precisely, start on a small budget, and get numbers such as CTR (interest) and signup rate (intent). RoAS above 300% is his shorthand for low investor risk, not a guarantee.",
+    "hint": "Validation is about measurable response you can compare to a target.",
+    "after": 5,
+    "o": [
+      "Paid media is the only type that costs nothing to start",
+      "It produces measurable KPIs such as CTR and signup rate on a small budget",
+      "It guarantees investors will fund you once results come in",
+      "It removes the need for a landing page"
+    ],
+    "a": 1
+  },
+  {
+    "id": "media-roas-calc",
+    "concept": "media",
+    "type": "choice",
+    "q": "A test campaign spends $200 on ads and brings in $500 of ad-attributed revenue. What is the RoAS, and how does it compare with Swain's bar?",
+    "cite": "W11S21 p19",
+    "why": "RoAS = revenue divided by spend = 500 / 200 = 250%. That is under Swain's 300% bar, so by his shorthand it does not yet remove investor risk.",
+    "hint": "Divide revenue by ad spend, then compare to 300%.",
+    "after": 6,
+    "o": [
+      "150%, below the bar",
+      "250%, below the 300% bar",
+      "250%, which already guarantees investor safety",
+      "500%, above the bar"
+    ],
+    "a": 1
+  },
+  {
+    "id": "media-newsletter",
+    "concept": "media",
+    "type": "choice",
+    "q": "A brand emails its newsletter to subscribers through its own email list. Which media type is that, and why?",
+    "cite": "W11S21 p18",
+    "why": "Owned media is any channel you directly control. The brand decides what goes out and to whom, and exposure was not purchased or given by a third party.",
+    "hint": "Ask who controls the channel, not who reads it.",
+    "o": [
+      "Earned, because subscribers chose to sign up",
+      "Paid, because the email tool costs money",
+      "Owned, because the brand controls the channel",
+      "Earned, because people open and share it"
+    ],
+    "a": 2
+  },
+  {
+    "id": "media-click-misconception",
+    "concept": "media",
+    "type": "choice",
+    "q": "A teammate says Facebook ad clicks are earned media because strangers chose to click. What is the best correction?",
+    "cite": "W11S21 p18",
+    "why": "The category is set by how the exposure was obtained. The brand purchased the ad placement, so it is paid even though people choose to click.",
+    "hint": "Earned means exposure gained organically through others, not exposure people respond to.",
+    "o": [
+      "Correct, any voluntary action makes it earned",
+      "It is owned because the ad contains your logo",
+      "It is paid because the brand bought the exposure",
+      "It depends on how many people click"
+    ],
+    "a": 2
+  },
+
+  {
+    "id": "fb-ad-headline-vs-text",
+    "concept": "fb-ad",
+    "type": "choice",
+    "q": "A teammate points to the line directly under the image and calls it the primary text. What is it actually, and where is the real primary text?",
+    "cite": "W11S21 p31-32",
+    "why": "The headline is the short line under the image. Primary text, also called the text, sits above the image.",
+    "hint": "Primary text is above the visual. Headline is below it.",
+    "after": 1,
+    "o": [
+      "It is the description; primary text is the button",
+      "It is the page name; primary text is the image",
+      "It is the headline; primary text is above the image",
+      "It is the primary text; the headline is above the image"
+    ],
+    "a": 2
+  },
+  {
+    "id": "fb-ad-fix-first",
+    "concept": "fb-ad",
+    "type": "choice",
+    "q": "An ad has a strong headline and a weak, generic image, and it gets ignored. You have ten minutes. Following Swain's attention flow, what do you fix first?",
+    "cite": "W11S21 p28, p32",
+    "why": "Attention flow is Image, Headline, Text, Everything Else. The image is seen first, so a weak image can sink the rest.",
+    "hint": "Fix the part people see first.",
+    "after": 3,
+    "o": [
+      "Rewrite the description",
+      "Rebuild the image",
+      "Change the CTA button label",
+      "Lengthen the primary text"
+    ],
+    "a": 1
+  },
+  {
+    "id": "fb-ad-layout-vs-order",
+    "concept": "fb-ad",
+    "type": "choice",
+    "q": "Page name and primary text sit above an ad's image. Which statement about what a scrolling viewer notices is correct?",
+    "cite": "W11S21 p31-32",
+    "why": "Layout and attention are different. Eyes go to the image and headline first, even though the page name and primary text are higher on the screen.",
+    "hint": "Top of the layout does not mean first in attention.",
+    "after": 4,
+    "o": [
+      "They read top to bottom, starting with the page name",
+      "The image comes first, then the headline, then the text",
+      "The CTA button comes first because it is the only action",
+      "The description comes second because it sits under the headline"
+    ],
+    "a": 1
+  },
+  {
+    "id": "fb-ad-apply-pod",
+    "concept": "fb-ad",
+    "type": "choice",
+    "q": "Imagine you are the Brand Manager for a pop-up study pod. You only have time to finish two ad parts today. Which pair follows the attention flow?",
+    "cite": "W11S21 p28, p32",
+    "why": "Image and headline are the top two in the attention flow. Finish those, then primary text, then the rest.",
+    "hint": "Pick the two parts people look at first.",
+    "after": 5,
+    "o": [
+      "A strong image of a student studying in silence and a short headline",
+      "Detailed description and a polished CTA button",
+      "A long primary text and the page name",
+      "A logo as the image and a long description"
+    ],
+    "a": 0
+  },
+  {
+    "id": "fb-ad-predict-image",
+    "concept": "fb-ad",
+    "type": "choice",
+    "q": "Two versions of the same ad share every part except the image. A shows the product in use, B shows a blank stock office. Which prediction fits Swain's lesson?",
+    "cite": "W11S21 p28, p32",
+    "why": "The image is seen first and drives attention. If everything else is equal, the stronger image should earn more attention and stop more scrolls.",
+    "hint": "What part do viewers look at first?",
+    "o": [
+      "A earns more attention because the image is seen first",
+      "B earns more because plain images reduce distraction",
+      "They perform the same because only text matters",
+      "A loses because text should lead"
+    ],
+    "a": 0
+  },
+  {
+    "id": "fb-ad-design-order",
+    "concept": "fb-ad",
+    "type": "order",
+    "q": "Put Swain's attention flow in the order you design an ad.",
+    "cite": "W11S21 p28, p32",
+    "why": "Image first, headline second, text third, everything else last.",
+    "hint": "Start with the part viewers see first.",
+    "items": ["Image", "Headline", "Primary text", "Everything else"]
+  },
+
+  {
+    "id": "funnel-stages-cold-sleepmask",
+    "concept": "funnel-stages",
+    "type": "choice",
+    "q": "Imagine you are the Brand Manager for a new sleep-mask brand and your audience is cold. Which one initiative fits TOFU?",
+    "cite": "W11S21 p34",
+    "why": "TOFU targets cold people with broad content that educates, entertains, or intrigues. The goal is attention, not a sale.",
+    "hint": "Cold people have little relationship with you yet.",
+    "after": 2,
+    "o": [
+      "A cart-abandon reminder with a discount code",
+      "A short funny video about waking up at 3am, with no offer",
+      "A comparison chart against rival masks for people who know your brand",
+      "A limited-time offer for loyal buyers"
+    ],
+    "a": 1
+  },
+  {
+    "id": "funnel-stages-ana-ben",
+    "concept": "funnel-stages",
+    "type": "choice",
+    "q": "Ana googled why can't I sleep. Ben has opened your mattress pricing page three times. Which ads fit?",
+    "cite": "W11S21 p33, p34, p38",
+    "why": "Googling the problem signals problem awareness, so educate. Repeated pricing visits signal product awareness, so give proof and a clear offer.",
+    "hint": "Match each person's behavior to an awareness level.",
+    "after": 4,
+    "o": [
+      "Ana: discount offer; Ben: educational problem content",
+      "Ana: educational problem content; Ben: proof and a clear offer",
+      "Both: the same founder story",
+      "Ana: BOFU purchase push; Ben: broad TOFU video"
+    ],
+    "a": 1
+  },
+  {
+    "id": "funnel-stages-overlap",
+    "concept": "funnel-stages",
+    "type": "choice",
+    "q": "Swain lists Solution Aware people under both TOFU and MOFU. What should a marketer conclude?",
+    "cite": "W11S21 p34, p36",
+    "why": "Awareness levels overlap stages. Choose the message by the person's situation and the ad's goal, not by one fixed box.",
+    "hint": "Overlap means one level can belong to more than one stage.",
+    "after": 5,
+    "o": [
+      "One of the slides is wrong",
+      "Awareness does not map to a single stage, so use the person's situation and the ad's goal",
+      "Solution Aware people should see TOFU and BOFU ads at once",
+      "Stage is set by media type, not awareness"
+    ],
+    "a": 1
+  },
+  {
+    "id": "funnel-stages-hiking-plan",
+    "concept": "funnel-stages",
+    "type": "choice",
+    "q": "A hiking-cooler brand has three groups: cold hikers, hikers reading the spec page, and repeat cart visitors. Which plan fits the funnel?",
+    "cite": "W11S21 p34, p36, p38",
+    "why": "Cold gets attention content, warm gets trust and how it works, hot gets proof and an offer to act.",
+    "hint": "Attention, then trust, then action.",
+    "after": 7,
+    "o": [
+      "Cold: discount code; warm: heat-safety tip; hot: spec sheet",
+      "Cold: heat-safety tip; warm: how the cooler keeps ice; hot: offer with a buy button",
+      "All three groups: the same 20 percent off ad",
+      "Cold: how it works; warm: buy button; hot: heat-safety tip"
+    ],
+    "a": 1
+  },
+  {
+    "id": "funnel-stages-mofu-unsure",
+    "concept": "funnel-stages",
+    "type": "choice",
+    "q": "A shopper knows your product but is unsure you beat a rival. What is the best goal, and which stage?",
+    "cite": "W11S21 p36",
+    "why": "MOFU builds trust and authority and helps people see why you are the right choice. That fits a shopper who knows you but is not sold.",
+    "hint": "They know you, but they are not convinced.",
+    "o": [
+      "Get attention with entertainment; TOFU",
+      "Build trust by showing why you are the right choice; MOFU",
+      "Push urgency with a discount; BOFU only",
+      "Explain the problem from scratch; TOFU"
+    ],
+    "a": 1
+  },
+  {
+    "id": "funnel-stages-bofu-misconception",
+    "concept": "funnel-stages",
+    "type": "choice",
+    "q": "A teammate says to show BOFU offers to everyone because they convert best. What is the flaw?",
+    "cite": "W11S21 p34, p38",
+    "why": "BOFU is for hot leads who are ready to act. Cold people lack a relationship, so they first need attention before an offer makes sense.",
+    "hint": "Who is BOFU written for?",
+    "o": [
+      "Cold people need attention first; an offer fits only people ready to act",
+      "BOFU ads never work on any audience",
+      "Offers should only appear in owned media",
+      "BOFU is for unaware people"
+    ],
+    "a": 0
+  },
+
+  {
+    "id": "super-ads-budget-choice",
+    "concept": "super-ads",
+    "type": "choice",
+    "q": "A startup has about $300 to validate a portable fan and three funnel jobs to cover. Which format does Swain suggest?",
+    "cite": "W11S21 p40",
+    "why": "Super Ads exist because validation budgets are small. One ad starts as TOFU and adds MOFU and BOFU parts.",
+    "hint": "Think about what a small budget can afford.",
+    "after": 1,
+    "o": [
+      "Three separate campaigns, one per stage",
+      "One Super Ad: a hook, a reason, and an offer",
+      "Only a BOFU ad",
+      "Only organic posts"
+    ],
+    "a": 1
+  },
+  {
+    "id": "super-ads-spot",
+    "concept": "super-ads",
+    "type": "choice",
+    "q": "Which is a Super Ad for a desk fan?",
+    "cite": "W11S21 p40, p44",
+    "why": "A Super Ad carries a hook, a reason, and an action with an offer. Only one option has all three.",
+    "hint": "Look for attention, a reason to choose, and an ask.",
+    "after": 4,
+    "o": [
+      "Tired of noisy fans? Ours runs at library volume. Join the launch list for 15% off.",
+      "Buy now. 15% off.",
+      "Our founders met in a dorm room.",
+      "Tired of noisy fans?"
+    ],
+    "a": 0
+  },
+  {
+    "id": "super-ads-missing-part",
+    "concept": "super-ads",
+    "type": "choice",
+    "q": "Draft lamp ad: Can't see to read at the campsite? Our lamp folds flat and fits in a pocket. Which part is missing?",
+    "cite": "W11S21 p40, p44",
+    "why": "The draft has a hook and a reason. A Super Ad also needs an action with an offer, like joining the launch list for a discount.",
+    "hint": "Hook, reason, action.",
+    "after": 5,
+    "o": [
+      "A hook",
+      "A reason to choose",
+      "An action with an offer",
+      "Nothing; two parts are enough"
+    ],
+    "a": 2
+  },
+  {
+    "id": "super-ads-zero-breeze",
+    "concept": "super-ads",
+    "type": "choice",
+    "q": "Swain's Zero Breeze ad earned 50,000 leads in two weeks at under $0.25 each. What does this show?",
+    "cite": "W11S21 p41",
+    "why": "It is one example of the small-budget format working, not a promised result for every Super Ad.",
+    "hint": "One example is not a guarantee.",
+    "after": 6,
+    "o": [
+      "Any Super Ad will earn 50,000 leads",
+      "Under $0.25 per lead is required for validation",
+      "The format can bring cheap leads, but results are not guaranteed",
+      "Super Ads replace the need for a campaign"
+    ],
+    "a": 2
+  },
+  {
+    "id": "super-ads-order-lines",
+    "concept": "super-ads",
+    "type": "order",
+    "q": "Order these lines the way a Super Ad is built.",
+    "cite": "W11S21 p44",
+    "why": "The hook earns attention, the reason justifies the product, and the action asks for the next step.",
+    "hint": "Attention, then reason, then ask.",
+    "items": [
+      "Tired of noisy fans?",
+      "Meet a desk fan quiet enough for your bedside",
+      "Join the launch list for a discount"
+    ]
+  },
+  {
+    "id": "super-ads-misconception",
+    "concept": "super-ads",
+    "type": "choice",
+    "q": "A teammate says a Super Ad is a BOFU ad with a funny opening. What is the correction?",
+    "cite": "W11S21 p40",
+    "why": "A Super Ad is a top-of-funnel ad that incorporates middle and bottom elements, not the other way around.",
+    "hint": "Where does it start?",
+    "o": [
+      "It starts as TOFU and adds MOFU and BOFU elements",
+      "It starts as BOFU and adds TOFU",
+      "It is only MOFU",
+      "It is a different name for owned media"
+    ],
+    "a": 0
+  }
+]

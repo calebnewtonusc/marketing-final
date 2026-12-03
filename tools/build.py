@@ -59,7 +59,7 @@ for f in sorted((root / "content").glob("exercises-*.json")):
 assert len({t['id'] for t in exercises}) == len(exercises), "duplicate exercise ids"
 assert {t['concept'] for t in exercises} == set(ids), "exercise bank must cover all 18"
 for task in exercises:
-    assert task['type'] in {'tap','match','order','number','choice'}, task['id']
+    assert task['type'] in {'tap','match','order','number','choice','recall'}, task['id']
     assert task.get('cite') and task.get('why') and task.get('hint'), task['id']
 src = re.sub(r"/\*EXERCISES\*/\s*\[\]", lambda m: dump(exercises), src, count=1)
 transfer = []

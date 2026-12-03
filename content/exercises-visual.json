@@ -1,661 +1,799 @@
 [
   {
-    "id": "pillars-parts-a",
+    "id": "pillars-not-nine",
+    "concept": "pillars",
+    "type": "choice",
+    "q": "A teammate lists the pillars as: space, line, shape, tone, color, movement, rhythm, contrast, affinity. What is wrong?",
+    "cite": "W8S16 p20",
+    "why": "Contrast and affinity are not pillars. They are the dial you turn on each of the seven components.",
+    "hint": "Ask which items are things you can change in a picture and which describe HOW you change them.",
+    "after": 1,
+    "o": [
+      "Contrast and affinity are settings applied to the seven pillars, not extra pillars",
+      "Nothing: Swain teaches nine pillars",
+      "Affinity is a pillar but contrast is not"
+    ],
+    "a": 0
+  },
+  {
+    "id": "pillars-space-screen",
+    "concept": "pillars",
+    "type": "choice",
+    "q": "A designer rebuilds a banner for a tall phone screen instead of a wide desktop one and rearranges the layout to fit. Which meaning of space is that?",
+    "cite": "W8S16 p22",
+    "why": "The third meaning of space is the size and shape of the screen itself, which affects composition choices.",
+    "hint": "Swain's three meanings: the physical scene, the 2D image of it, and the screen.",
+    "after": 2,
+    "o": [
+      "The physical scene in front of the camera",
+      "The size and shape of the screen itself",
+      "How the scene is flattened into a 2D image"
+    ],
+    "a": 1
+  },
+  {
+    "id": "pillars-tone-lines",
+    "concept": "pillars",
+    "type": "choice",
+    "q": "After a redesign, a card's edges vanish because the card and its background now have the same brightness. Which link between pillars explains this?",
+    "cite": "W8S16 p49",
+    "why": "Light and shadow (tone) are what let us perceive lines. Remove the brightness gap and the line disappears.",
+    "hint": "Which pillar makes another pillar visible?",
+    "after": 4,
+    "o": [
+      "Rhythm creates edges, so the card needed repeating",
+      "Space flattened, so the card left the screen",
+      "Tone is what makes lines visible, so losing the brightness gap erased the edges"
+    ],
+    "a": 2
+  },
+  {
+    "id": "pillars-brand-manager",
+    "concept": "pillars",
+    "type": "choice",
+    "q": "You are the Brand Manager for a meditation app. The homepage hero has three equal-looking elements and almost nobody taps Start. Which initiative best uses the pillars?",
+    "cite": "W8S16 p20, p49",
+    "why": "One element differing in tone from a muted page sends attention to Start. Making everything bright removes the difference, so nothing stands out.",
+    "hint": "Spend contrast on the one thing you want noticed.",
+    "after": 6,
+    "o": [
+      "Add bright accent colors everywhere so the page feels energetic",
+      "Make Start the only bright element on a muted page, so the eye lands on it first",
+      "Add three more photos in varied shapes so the page feels richer"
+    ],
+    "a": 1
+  },
+  {
+    "id": "pillars-match-changes",
     "concept": "pillars",
     "type": "match",
-    "q": "Match each visual change to its pillar.",
-    "cite": "W8S16 p20, p22, p37, p49",
-    "why": "Space describes arrangement/depth; line describes an edge or direction; shape is an outline; tone is light and dark.",
-    "hint": "Think about WHAT changed, not what it makes you feel.",
-    "after": 5,
+    "q": "Match each change to the pillar it adjusts.",
+    "cite": "W8S16 p20; W9S18 p36, p44, p50",
+    "why": "Each edit changes exactly one component: timing, outline, brightness, camera position, or hue.",
+    "hint": "Name WHAT changed, not how it feels.",
     "pairs": [
       [
-        "Arrangement and depth",
-        "Space"
+        "Cutting every product shot to the same length",
+        "Rhythm"
       ],
       [
-        "An edge or direction",
-        "Line"
-      ],
-      [
-        "An outline such as a circle",
+        "Swapping a spiky logo outline for a rounded one",
         "Shape"
       ],
       [
-        "Light versus dark",
+        "Darkening the page behind a white card",
         "Tone"
-      ]
-    ]
-  },
-  {
-    "id": "pillars-parts-b",
-    "concept": "pillars",
-    "type": "match",
-    "q": "Finish naming the visual tools.",
-    "cite": "W9S18 p36, p44, p50-51",
-    "why": "Color, movement, and rhythm are different tools: palette, change in position/focus, and repeated pattern.",
-    "hint": "One is about color choices, one changes position, one establishes a pattern.",
-    "after": 8,
-    "pairs": [
-      [
-        "The colors selected for an image",
-        "Color"
       ],
       [
-        "Change in position or viewer focus",
+        "Camera pushes in on the product",
         "Movement"
       ],
       [
-        "A recurring pattern or timing",
-        "Rhythm"
+        "Shifting a palette from red to blue",
+        "Color"
       ]
     ]
   },
   {
-    "id": "pillars-tone-image",
+    "id": "pillars-kiki-argue",
     "concept": "pillars",
-    "type": "tap",
-    "q": "A product team wants its action square noticed without changing its shape or location. Which edit isolates TONE?",
-    "cite": "W8S16 p49; W9S18 p39",
-    "why": "The square stays in place; only its lightness changes. That isolates tone.",
-    "hint": "Tone means light versus dark. Shape and placement must stay fixed.",
-    "after": 6,
-    "scene": "pillars",
-    "choices": [
-      {
-        "id": "tone",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"20\" y=\"40\" width=\"90\" height=\"80\" rx=\"6\" fill=\"#404040\"/><rect x=\"210\" y=\"40\" width=\"90\" height=\"80\" rx=\"6\" fill=\"#eeeeee\"/></svg>"
-      },
-      {
-        "id": "shape",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"20\" y=\"40\" width=\"90\" height=\"80\" rx=\"6\" fill=\"#f4b24a\"/><circle cx=\"255\" cy=\"80\" r=\"40\" fill=\"#f4b24a\"/></svg>"
-      }
-    ],
-    "answer": "tone"
-  },
-  {
-    "id": "pillars-shape-feeling",
-    "concept": "pillars",
-    "type": "tap",
-    "q": "In Swain's Kiki/Buuba comparison, select the outline associated with Buuba.",
-    "cite": "W8S16 p17-18",
-    "why": "Swain pairs the rounded outline with Buuba and the jagged outline with Kiki. Shape can carry a felt association before a viewer reads a message.",
-    "hint": "Compare the rounded and jagged contours; the softer-sounding name is paired with the rounded outline.",
-    "after": 4,
-    "scene": "pillars",
-    "choices": [
-      {
-        "id": "spiky",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><polygon points=\"80,15 96,56 142,49 112,82 133,127 85,108 44,140 51,91 10,65 58,57\" transform=\"translate(76 0)\" fill=\"#f4b24a\"/></svg>"
-      },
-      {
-        "id": "rounded",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><ellipse cx=\"160\" cy=\"80\" rx=\"85\" ry=\"58\" fill=\"#f4b24a\"/></svg>"
-      }
-    ],
-    "answer": "rounded"
-  },
-  {
-    "id": "contrast-affinity-standout",
-    "concept": "contrast-affinity",
-    "type": "tap",
-    "q": "Which picture uses contrast to make ONE circle stand out?",
-    "cite": "W8S16 p20",
-    "why": "The orange circle differs from the surrounding blue circles. That difference creates a focus.",
-    "hint": "Look for a single element that differs from its neighbors.",
-    "after": 0,
-    "scene": "palette",
-    "choices": [
-      {
-        "id": "difference",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><circle cx=\"58\" cy=\"80\" r=\"24\" fill=\"#4f81ae\"/><circle cx=\"126\" cy=\"80\" r=\"24\" fill=\"#4f81ae\"/><circle cx=\"194\" cy=\"80\" r=\"24\" fill=\"#f4b24a\"/><circle cx=\"262\" cy=\"80\" r=\"24\" fill=\"#4f81ae\"/></svg>"
-      },
-      {
-        "id": "similarity",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><circle cx=\"58\" cy=\"80\" r=\"24\" fill=\"#4f81ae\"/><circle cx=\"126\" cy=\"80\" r=\"24\" fill=\"#4f81ae\"/><circle cx=\"194\" cy=\"80\" r=\"24\" fill=\"#4f81ae\"/><circle cx=\"262\" cy=\"80\" r=\"24\" fill=\"#4f81ae\"/></svg>"
-      }
-    ],
-    "answer": "difference"
-  },
-  {
-    "id": "contrast-affinity-calm",
-    "concept": "contrast-affinity",
-    "type": "tap",
-    "q": "A calm onboarding screen needs affinity. Which design fits?",
-    "cite": "W8S16 p20",
-    "why": "Similar shapes, colors, and spacing create affinity and a more predictable visual field.",
-    "hint": "Affinity means similarity, not a louder or brighter page.",
-    "after": 1,
-    "scene": "palette",
-    "choices": [
-      {
-        "id": "similar",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><circle cx=\"58\" cy=\"80\" r=\"24\" fill=\"#5d8c94\"/><circle cx=\"126\" cy=\"80\" r=\"24\" fill=\"#5d8c94\"/><circle cx=\"194\" cy=\"80\" r=\"24\" fill=\"#5d8c94\"/><circle cx=\"262\" cy=\"80\" r=\"24\" fill=\"#5d8c94\"/></svg>"
-      },
-      {
-        "id": "different",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><circle cx=\"58\" cy=\"80\" r=\"24\" fill=\"#fc3355\"/><circle cx=\"126\" cy=\"80\" r=\"24\" fill=\"#fae86c\"/><circle cx=\"194\" cy=\"80\" r=\"24\" fill=\"#68d7b0\"/><circle cx=\"262\" cy=\"80\" r=\"24\" fill=\"#b17aff\"/></svg>"
-      }
-    ],
-    "answer": "similar"
-  },
-  {
-    "id": "contrast-affinity-meaning",
-    "concept": "contrast-affinity",
-    "type": "match",
-    "q": "Match the term to its effect.",
-    "cite": "W8S16 p20",
-    "why": "Contrast raises visual intensity; affinity lowers it. Attention is where you look, while intensity is how strongly you react.",
-    "hint": "Separate a viewer’s focus from the strength of the reaction.",
-    "after": 3,
-    "pairs": [
-      [
-        "Difference between elements",
-        "Contrast"
-      ],
-      [
-        "Similarity between elements",
-        "Affinity"
-      ],
-      [
-        "Where viewers look first",
-        "Attention"
-      ],
-      [
-        "Strength of visual reaction",
-        "Visual intensity"
-      ]
-    ]
-  },
-  {
-    "id": "contrast-affinity-target-action",
-    "concept": "contrast-affinity",
     "type": "choice",
-    "q": "A green signup page feels calm, but its green button disappears. Which edit creates ONE strong hue-contrast focal point?",
-    "cite": "W9S18 p40",
-    "why": "Only the first edit concentrates complementary hue contrast on the action. Spreading contrast everywhere competes for attention; neighboring hues primarily create continuity.",
-    "hint": "Keep affinity around the page. Spend contrast on the single action.",
-    "after": 6,
+    "q": "A skeptical director says shapes do not matter if the copy is good. Which point from Swain's Kiki/Buuba exercise answers her?",
+    "cite": "W8S16 p17-18",
+    "why": "Swain uses it to show visual cues like shape steer feeling before anyone reads or explains anything.",
+    "hint": "The exercise has no copy at all.",
     "o": [
-      "Make only the button a complementary red",
-      "Alternate red and green across every page section",
-      "Use neighboring green and blue hues throughout"
+      "Shape steers how an audience feels before any explanation",
+      "Spiky shapes outsell rounded ones",
+      "Names matter more than visuals"
     ],
     "a": 0
   },
   {
-    "id": "linear-motif-diagonal",
-    "concept": "linear-motif",
-    "type": "tap",
-    "q": "A sports ad needs more visual intensity without changing its colors. Which line arrangement adds contrast against the screen frame?",
-    "cite": "W8S16 p39-41",
-    "why": "A diagonal contrasts with the screen’s horizontal and vertical frame.",
-    "hint": "Find the tilted lines.",
-    "after": 5,
-    "scene": "lines",
-    "choices": [
-      {
-        "id": "diagonal",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><line x1=\"45\" y1=\"130\" x2=\"125\" y2=\"25\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"130\" y1=\"130\" x2=\"210\" y2=\"25\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"215\" y1=\"130\" x2=\"295\" y2=\"25\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
-      },
-      {
-        "id": "vertical",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><line x1=\"70\" y1=\"25\" x2=\"70\" y2=\"135\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"25\" x2=\"160\" y2=\"135\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"250\" y1=\"25\" x2=\"250\" y2=\"135\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
-      }
+    "id": "pillars-intense-launch",
+    "concept": "pillars",
+    "type": "choice",
+    "q": "A launch ad should feel intense, not calm. Which instruction applies the pillars correctly?",
+    "cite": "W8S16 p20",
+    "why": "Contrast raises intensity. Affinity lowers it. You only need to raise contrast on at least one pillar.",
+    "hint": "Intensity goes up with difference, not similarity.",
+    "o": [
+      "Raise affinity on tone, color, and movement",
+      "Add more pillars to the shot",
+      "Raise contrast on at least one pillar, such as tone or movement"
     ],
-    "answer": "diagonal"
+    "a": 2
   },
   {
-    "id": "linear-motif-guide",
-    "concept": "linear-motif",
-    "type": "tap",
-    "q": "The green product is the target. Which composition would better direct a new viewer toward it?",
-    "cite": "W8S16 p46",
-    "why": "The lines converge toward the product; direction can guide visual attention.",
-    "hint": "Follow the lines toward their destination.",
-    "after": 3,
-    "scene": "lines",
-    "choices": [
-      {
-        "id": "toward",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><line x1=\"20\" y1=\"20\" x2=\"225\" y2=\"80\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"140\" x2=\"225\" y2=\"80\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"80\" r=\"22\" fill=\"#7bd88f\"/></svg>"
-      },
-      {
-        "id": "away",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><line x1=\"20\" y1=\"20\" x2=\"90\" y2=\"80\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"140\" x2=\"90\" y2=\"80\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"80\" r=\"22\" fill=\"#7bd88f\"/></svg>"
-      }
-    ],
-    "answer": "toward"
-  },
-  {
-    "id": "linear-motif-closure",
-    "concept": "linear-motif",
-    "type": "tap",
-    "q": "Which picture demonstrates an IMPLIED line, rather than a physically drawn line?",
-    "cite": "W8S16 p38",
-    "why": "Viewers mentally connect separated points. The implied connection is an imaginary line or closure.",
-    "hint": "One picture has separated points for your eye to connect.",
+    "id": "ca-busy-pages",
+    "concept": "contrast-affinity",
+    "type": "choice",
+    "q": "Page A has calm similar colors and one red button. Page B has every block in a different loud color. Which prediction fits Swain?",
+    "cite": "W8S16 p20",
+    "why": "Contrast needs something similar to differ from. A gives the button a clear focal point. B is intense but has no single place to look.",
+    "hint": "Ask where the eye lands on each page.",
     "after": 2,
-    "scene": "lines",
-    "choices": [
-      {
-        "id": "implied",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><circle cx=\"40\" cy=\"126.0\" r=\"9\" fill=\"#f4b24a\"/><circle cx=\"100\" cy=\"105.0\" r=\"9\" fill=\"#f4b24a\"/><circle cx=\"160\" cy=\"84.0\" r=\"9\" fill=\"#f4b24a\"/><circle cx=\"220\" cy=\"63.0\" r=\"9\" fill=\"#f4b24a\"/><circle cx=\"280\" cy=\"42.0\" r=\"9\" fill=\"#f4b24a\"/></svg>"
-      },
-      {
-        "id": "drawn",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><line x1=\"40\" y1=\"125\" x2=\"280\" y2=\"42\" stroke=\"#f4b24a\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
-      }
+    "o": [
+      "A directs attention to the button. B is intense but has no clear focus",
+      "B directs attention best because it has the most contrast",
+      "Both direct attention equally, only the color count differs"
     ],
-    "answer": "implied"
+    "a": 0
   },
   {
-    "id": "linear-motif-why",
-    "concept": "linear-motif",
-    "type": "match",
-    "q": "Connect the line principle to its job.",
-    "cite": "W8S16 p37, p39, p41, p46",
-    "why": "Linear motif reduces the image to major lines; their direction and repetition control attention and intensity.",
-    "hint": "Imagine squinting away the small details.",
+    "id": "ca-everything-pops",
+    "concept": "contrast-affinity",
+    "type": "choice",
+    "q": "A poster has a neon pink headline, lime photo frame, cyan footer, and yellow button. The designer says the button will pop because the colors are bold. What is the problem?",
+    "cite": "W8S16 p20",
+    "why": "When everything differs from everything else, nothing differs from its surroundings. The button needs similar neighbors to stand out.",
+    "hint": "Think back to the four boxes.",
+    "after": 3,
+    "o": [
+      "Yellow always loses to pink",
+      "Contrast everywhere cancels out, so no element stands apart",
+      "Affinity is too high, so intensity is too low"
+    ],
+    "a": 1
+  },
+  {
+    "id": "ca-green-yoga",
+    "concept": "contrast-affinity",
+    "type": "choice",
+    "q": "A green yoga site wants its Book Now button noticed without making the whole site feel jarring. Which approach applies contrast and affinity best?",
+    "cite": "W9S18 p40",
+    "why": "Keep the page similar for calm, then make only the button high hue contrast. Red is opposite green, so it stands out. A slightly different green is too similar and disappears.",
+    "hint": "Calm everywhere, contrast in one place.",
     "after": 5,
+    "o": [
+      "Keep the page in similar greens and make only the button red",
+      "Make the button a slightly different green so nothing clashes",
+      "Stripe the page in red and green for energy"
+    ],
+    "a": 0
+  },
+  {
+    "id": "ca-luxury-watch",
+    "concept": "contrast-affinity",
+    "type": "choice",
+    "q": "You are the Brand Manager for a luxury watch. Its product page feels flat and nobody clicks Buy. Which change uses tonal contrast without breaking the brand's calm?",
+    "cite": "W8S16 p20, p49",
+    "why": "Close dark tones keep the page calm (affinity). One much brighter Buy button creates a single tonal contrast point.",
+    "hint": "Keep the mood, add one difference.",
+    "after": 6,
+    "o": [
+      "Switch the whole page to neon accent colors",
+      "Keep close dark tones everywhere and make only the Buy button much brighter",
+      "Make every element the same brightness so nothing competes"
+    ],
+    "a": 1
+  },
+  {
+    "id": "ca-match-situations",
+    "concept": "contrast-affinity",
+    "type": "match",
+    "q": "Match each situation to what it produces.",
+    "cite": "W8S16 p20; W9S18 p49, p51",
+    "why": "Sameness lowers intensity and difference raises it, whatever the pillar: tone, movement, or rhythm.",
+    "hint": "Is each case about similarity or difference?",
     "pairs": [
       [
-        "Arrangement of major lines in a frame",
-        "Linear motif"
+        "Four identical product boxes",
+        "Affinity: nothing stands out"
       ],
       [
-        "Tilted line that adds contrast",
-        "Diagonal"
+        "One box much brighter than its neighbors",
+        "Tonal contrast: grabs attention"
       ],
       [
-        "Verticals and horizontals",
+        "Camera dollies forward as subjects back away",
+        "Movement contrast: tension"
+      ],
+      [
+        "Edits at perfectly even intervals",
+        "Rhythm affinity: calm"
+      ]
+    ]
+  },
+  {
+    "id": "ca-only-color",
+    "concept": "contrast-affinity",
+    "type": "choice",
+    "q": "A student writes: to add contrast, change the color. Line, shape, and movement cannot contrast. What is the best correction?",
+    "cite": "W8S16 p20",
+    "why": "Swain applies contrast and affinity to all seven components, so a diagonal, a sudden movement change, or a broken rhythm all create contrast.",
+    "hint": "Count how many components the principle covers.",
+    "o": [
+      "Contrast applies only to color and tone",
+      "Contrast and affinity apply to all seven components, including line, shape, tone, movement, and rhythm",
+      "Contrast applies only in video, not still images"
+    ],
+    "a": 1
+  },
+  {
+    "id": "lm-why-line",
+    "concept": "linear-motif",
+    "type": "choice",
+    "q": "Swain calls line the most important visual component. What reason does he give?",
+    "cite": "W8S16 p37",
+    "why": "Shapes are built from lines, and line also contributes to the control of space, movement, rhythm, and attention.",
+    "hint": "Think about what depends on line.",
+    "o": [
+      "Lines are always the brightest part of a frame",
+      "Line is the only component that works in still images",
+      "Shapes are built from lines, and line also helps control space, movement, rhythm, and attention"
+    ],
+    "a": 2
+  },
+  {
+    "id": "lm-closure-logo",
+    "concept": "linear-motif",
+    "type": "choice",
+    "q": "Three dots in a diagonal row lead the eye toward a logo, though nothing is drawn between them. What is happening?",
+    "cite": "W8S16 p38",
+    "why": "The viewer's mind connects the points. That process is closure, and the imaginary line can steer attention like a drawn one.",
+    "hint": "The line exists only in the viewer.",
+    "after": 2,
+    "o": [
+      "Closure: the viewer connects the points into an imaginary line",
+      "Induced movement: the dots are moving toward the logo",
+      "A physical line: the dots must be drawn together"
+    ],
+    "a": 0
+  },
+  {
+    "id": "lm-add-intensity",
+    "concept": "linear-motif",
+    "type": "choice",
+    "q": "A sports ad feels tame. Every line in it is vertical or horizontal. Which change adds the most contrast against the screen frame, and why?",
+    "cite": "W8S16 p41",
+    "why": "Diagonals contrast with the orderly verticals and horizontals of the world and the screen frame. Verticals add order, which lowers intensity.",
+    "hint": "Contrast means different from the frame.",
+    "after": 3,
+    "o": [
+      "Evenly spaced horizontals, because even spacing slows the rhythm",
+      "More verticals, because verticals create a sense of order and order adds intensity",
+      "A diagonal, because it breaks from the vertical and horizontal order of the frame"
+    ],
+    "a": 2
+  },
+  {
+    "id": "lm-boot-trail",
+    "concept": "linear-motif",
+    "type": "choice",
+    "q": "In a hiking-boot ad the boot sits in the center, but the squint test shows the main line curving off toward the corner. What is the likely effect?",
+    "cite": "W8S16 p39, p46",
+    "why": "Linear motif guides where we look. A dominant line leading away pulls the eye off the product.",
+    "hint": "Follow the main line, not the boot.",
+    "after": 5,
+    "o": [
+      "Viewers' eyes follow the main line away from the boot",
+      "The boot wins because it is the only shape in the frame",
+      "Affinity rises, so the boot feels calmer and more noticeable"
+    ],
+    "a": 0
+  },
+  {
+    "id": "lm-shoe-brand-manager",
+    "concept": "linear-motif",
+    "type": "choice",
+    "q": "You are the Brand Manager for a running-shoe brand. Your hero photo's strongest line leads off-frame. Which initiative fixes it?",
+    "cite": "W8S16 p39, p41, p46",
+    "why": "Recrop so the dominant line angles toward the shoe, then squint-test to confirm the main line ends at the product.",
+    "hint": "Change the line, then check it with the squint test.",
+    "after": 6,
+    "o": [
+      "Make every line vertical so the photo feels orderly",
+      "Recrop so the dominant line angles toward the shoe, then squint-test it",
+      "Add a second headline in a bolder font"
+    ],
+    "a": 1
+  },
+  {
+    "id": "lm-match-lines",
+    "concept": "linear-motif",
+    "type": "match",
+    "q": "Match each line arrangement to its effect.",
+    "cite": "W8S16 p39, p41",
+    "why": "Few even lines are slow and regular, many or irregular lines speed up the pace, verticals feel orderly, diagonals contrast with the frame.",
+    "hint": "Count the lines and check their angle.",
+    "pairs": [
+      [
+        "A few evenly spaced lines",
+        "Slow, regular rhythm"
+      ],
+      [
+        "Many irregularly spaced lines",
+        "Faster pace, more intensity"
+      ],
+      [
+        "Vertical lines",
         "Sense of order"
       ],
       [
-        "Direction toward the subject",
-        "Guides attention"
+        "Diagonal lines",
+        "Contrast with the frame, draws the eye"
       ]
     ]
   },
   {
-    "id": "color-three-controls",
-    "concept": "color",
-    "type": "match",
-    "q": "Which color control does each job?",
-    "cite": "W9S18 p36-39",
-    "why": "Hue sets which color, brightness sets light/dark, and saturation sets vivid/gray.",
-    "hint": "Do not use brightness and saturation as synonyms.",
-    "after": 9,
-    "pairs": [
-      [
-        "Which color on the wheel",
-        "Hue"
-      ],
-      [
-        "Relative lightness or darkness",
-        "Brightness"
-      ],
-      [
-        "Vividness or purity of a color",
-        "Saturation"
-      ]
-    ]
-  },
-  {
-    "id": "color-saturation",
-    "concept": "color",
-    "type": "tap",
-    "q": "Which pair changes saturation while keeping the same red hue and lightness?",
-    "cite": "W9S18 p38",
-    "why": "Both squares remain red at the same HSL lightness; one has more gray mixed into it.",
-    "hint": "Find vivid versus muted, rather than light versus dark.",
-    "after": 8,
-    "scene": "palette",
-    "choices": [
-      {
-        "id": "saturation",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"20\" y=\"35\" width=\"120\" height=\"90\" rx=\"6\" fill=\"hsl(0,85%,50%)\"/><rect x=\"180\" y=\"35\" width=\"120\" height=\"90\" rx=\"6\" fill=\"hsl(0,15%,50%)\"/></svg>"
-      },
-      {
-        "id": "hue",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"20\" y=\"35\" width=\"120\" height=\"90\" rx=\"6\" fill=\"hsl(0,85%,50%)\"/><rect x=\"180\" y=\"35\" width=\"120\" height=\"90\" rx=\"6\" fill=\"hsl(210,85%,50%)\"/></svg>"
-      }
-    ],
-    "answer": "saturation"
-  },
-  {
-    "id": "color-brightness",
-    "concept": "color",
-    "type": "tap",
-    "q": "The booking square is being missed. Which edit raises brightness without changing the brand hue or saturation?",
-    "cite": "W9S18 p39",
-    "why": "The left and right squares stay blue; the second has higher lightness. Brightness can direct attention.",
-    "hint": "Look for the same color becoming lighter.",
-    "after": 7,
-    "scene": "palette",
-    "choices": [
-      {
-        "id": "brightness",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"20\" y=\"35\" width=\"120\" height=\"90\" rx=\"6\" fill=\"hsl(210,70%,25%)\"/><rect x=\"180\" y=\"35\" width=\"120\" height=\"90\" rx=\"6\" fill=\"hsl(210,70%,75%)\"/></svg>"
-      },
-      {
-        "id": "hue",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"20\" y=\"35\" width=\"120\" height=\"90\" rx=\"6\" fill=\"hsl(0,70%,50%)\"/><rect x=\"180\" y=\"35\" width=\"120\" height=\"90\" rx=\"6\" fill=\"hsl(210,70%,50%)\"/></svg>"
-      }
-    ],
-    "answer": "brightness"
-  },
-  {
-    "id": "color-lecture-associations",
-    "concept": "color",
-    "type": "match",
-    "q": "Match Swain’s hue associations. These are the lecture’s examples, not universal rules.",
-    "cite": "W9S18 p13-14, p19-24, p34-35",
-    "why": "Swain connects red with energy/passion, blue with trust/calm, green with nature/health, and purple with luxury/abundance.",
-    "hint": "Think Red Bull, Calm, Whole Foods, and Crown Royal.",
-    "after": 4,
-    "pairs": [
-      [
-        "Energy and passion",
-        "Red"
-      ],
-      [
-        "Trust and calm",
-        "Blue"
-      ],
-      [
-        "Nature and health",
-        "Green"
-      ],
-      [
-        "Luxury and abundance",
-        "Purple"
-      ]
-    ]
-  },
-  {
-    "id": "color-story-opposites",
-    "concept": "color-story",
-    "type": "tap",
-    "q": "Tap the complementary palette: hues opposite each other on the wheel.",
-    "cite": "W9S18 p40",
-    "why": "Red and green are opposite hues, making a higher-contrast pair than neighboring greens/blues.",
-    "hint": "Complementary means opposite, not neighboring.",
-    "after": 1,
-    "scene": "palette",
-    "choices": [
-      {
-        "id": "complementary",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"25\" y=\"25\" width=\"130\" height=\"110\" rx=\"6\" fill=\"#d53d45\"/><rect x=\"165\" y=\"25\" width=\"130\" height=\"110\" rx=\"6\" fill=\"#33945b\"/></svg>"
-      },
-      {
-        "id": "analogous",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"25\" y=\"25\" width=\"130\" height=\"110\" rx=\"6\" fill=\"#237953\"/><rect x=\"165\" y=\"25\" width=\"130\" height=\"110\" rx=\"6\" fill=\"#278e8c\"/></svg>"
-      }
-    ],
-    "answer": "complementary"
-  },
-  {
-    "id": "color-story-neighbors",
-    "concept": "color-story",
-    "type": "tap",
-    "q": "A calm onboarding sequence needs continuity between screens rather than repeated jolts. Which palette better supports that goal?",
-    "cite": "W9S18 p40",
-    "why": "Neighboring hues minimize hue contrast and can make a visual sequence feel continuous.",
-    "hint": "Find colors next to one another on the wheel.",
-    "after": 2,
-    "scene": "palette",
-    "choices": [
-      {
-        "id": "neighbors",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><circle cx=\"58\" cy=\"80\" r=\"24\" fill=\"#2e8c60\"/><circle cx=\"126\" cy=\"80\" r=\"24\" fill=\"#2f9c8b\"/><circle cx=\"194\" cy=\"80\" r=\"24\" fill=\"#338bad\"/><circle cx=\"262\" cy=\"80\" r=\"24\" fill=\"#3779bc\"/></svg>"
-      },
-      {
-        "id": "opposites",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><circle cx=\"58\" cy=\"80\" r=\"24\" fill=\"#c43545\"/><circle cx=\"126\" cy=\"80\" r=\"24\" fill=\"#328c58\"/><circle cx=\"194\" cy=\"80\" r=\"24\" fill=\"#c43545\"/><circle cx=\"262\" cy=\"80\" r=\"24\" fill=\"#328c58\"/></svg>"
-      }
-    ],
-    "answer": "neighbors"
-  },
-  {
-    "id": "color-story-story-use",
-    "concept": "color-story",
-    "type": "match",
-    "q": "Connect the source example with what color does.",
-    "cite": "W9S18 p40-43",
-    "why": "Color can create tension, differentiate worlds, or track change across a story.",
-    "hint": "Color is telling you how to interpret the scene, not just decorating it.",
-    "after": 6,
-    "pairs": [
-      [
-        "Amélie’s saturated red/green clash",
-        "Mirrors emotional tension"
-      ],
-      [
-        "Traffic’s blue versus amber worlds",
-        "Separates storylines"
-      ],
-      [
-        "Palette shifts across a character’s story",
-        "Signals emotional change"
-      ],
-      [
-        "Opposite-color button on a calm page",
-        "Directs attention to the action"
-      ]
-    ]
-  },
-  {
-    "id": "color-story-build-plan",
-    "concept": "color-story",
+    "id": "lm-closure-vs-motif",
+    "concept": "linear-motif",
     "type": "choice",
-    "q": "A wellness page uses calm neighboring hues, but the reservation action is missed. Which plan gives background and action DIFFERENT jobs?",
-    "cite": "W9S18 p36-43",
-    "why": "The background can preserve continuity while one complementary action creates the deliberate contrast needed for attention.",
-    "hint": "Calm and attention are different goals. Assign them to different elements.",
+    "q": "Which statement correctly separates closure from linear motif?",
+    "cite": "W8S16 p38-39",
+    "why": "Closure is a perceptual process that creates imaginary lines. Linear motif is the arrangement of stationary or moving lines in a frame.",
+    "hint": "One is a mental act, one is an arrangement.",
+    "o": [
+      "Closure is the arrangement of lines, linear motif is a mental connection",
+      "Closure is a mental connection between points, linear motif is the arrangement of lines in the frame",
+      "They are the same idea, named for stills versus video"
+    ],
+    "a": 1
+  },
+  {
+    "id": "color-brand-bank",
+    "concept": "color",
+    "type": "choice",
+    "q": "You are the Brand Manager for a new online bank. Which hue fits Swain's associations, and what caveat applies?",
+    "cite": "W9S18 p21-22",
+    "why": "Blue is tied to trustworthy and professional (Chase, PayPal). These are common brand associations to choose strategically, not guarantees.",
+    "hint": "Which hue lists trustworthy and professional?",
+    "after": 3,
+    "o": [
+      "Red: energy and passion, so the bank feels exciting (a guaranteed hook)",
+      "Orange: warm and friendly, which builds trust automatically",
+      "Blue: trustworthy and professional, but it is an association, not a guarantee"
+    ],
+    "a": 2
+  },
+  {
+    "id": "color-attention-vs-mood",
+    "concept": "color",
+    "type": "choice",
+    "q": "A telehealth app's booking button is being missed, and its screen feels harsh. Which edits match the jobs of the controls?",
+    "cite": "W9S18 p36-39",
+    "why": "Brightness directs visual attention. Saturation controls intensity and mood. Hue sets emotional character.",
+    "hint": "Attention is brightness. Mood and intensity are saturation.",
+    "after": 5,
+    "o": [
+      "Change the hue for attention, raise brightness for mood",
+      "Brighten the button for attention, lower saturation for a softer mood",
+      "Raise saturation for attention, change the hue for intensity"
+    ],
+    "a": 1
+  },
+  {
+    "id": "color-hue-only",
+    "concept": "color",
+    "type": "choice",
+    "q": "A designer says: we picked the brand's blue, so the color work is done. What is missing?",
+    "cite": "W9S18 p36",
+    "why": "Hue only sets emotional character. Brightness (attention) and saturation (intensity and mood) are still separate decisions.",
+    "hint": "How many controls does color have?",
     "after": 6,
     "o": [
-      "Keep analogous backgrounds; give the action a complementary hue",
-      "Use complementary pairs throughout so every section competes",
-      "Keep the action inside the same analogous palette to maximize harmony"
+      "Nothing: hue alone sets attention, mood, and intensity",
+      "Only saturation matters once hue is set",
+      "Brightness and saturation are separate decisions for attention and intensity"
+    ],
+    "a": 2
+  },
+  {
+    "id": "color-energy-brand",
+    "concept": "color",
+    "type": "choice",
+    "q": "You are the Brand Manager for an energy-drink landing page. It must feel energetic and the Buy button must be noticed. Which plan uses all three controls?",
+    "cite": "W9S18 p13-16, p36-39",
+    "why": "Red or orange carry energy, vivid saturation adds intensity, and the brightest element should be the action. Equal brightness removes the attention cue.",
+    "hint": "One control per job, and the button gets the brightest spot.",
+    "after": 7,
+    "o": [
+      "Red or orange hue for energy, vivid saturation, Buy button as the brightest element",
+      "Blue hue for trust, muted saturation, Buy button as the brightest element",
+      "Red or orange hue, vivid saturation, every element at the same brightness for balance"
     ],
     "a": 0
   },
   {
-    "id": "movement-matching-direction",
-    "concept": "movement",
-    "type": "tap",
-    "q": "A peaceful travel ad needs movement affinity. Which paths fit?",
-    "cite": "W9S18 p49",
-    "why": "Matched directions and pace create cohesion and predictable flow. The arrows show direction.",
-    "hint": "Find the two paths going the same way.",
-    "after": 5,
-    "scene": "motion",
-    "choices": [
-      {
-        "id": "matched",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><path d=\"M45 45 H255\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><path d=\"M240 33 L255 45 L240 57\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"45\" r=\"17\" fill=\"#f4b24a\"/><path d=\"M45 115 H255\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><path d=\"M240 103 L255 115 L240 127\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"115\" r=\"17\" fill=\"#5fc4b8\"/></svg>"
-      },
-      {
-        "id": "opposed",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><path d=\"M45 45 H255\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><path d=\"M240 33 L255 45 L240 57\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"45\" r=\"17\" fill=\"#f4b24a\"/><path d=\"M270 115 H65\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><path d=\"M80 103 L65 115 L80 127\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><circle cx=\"210\" cy=\"115\" r=\"17\" fill=\"#5fc4b8\"/></svg>"
-      }
-    ],
-    "answer": "matched"
+    "id": "color-match-hues",
+    "concept": "color",
+    "type": "match",
+    "q": "Match each brand goal to the hue Swain associates with it.",
+    "cite": "W9S18 p13-35",
+    "why": "Blue is trustworthy, green is health and nature, orange is warm and friendly, pink is optimism, white is cleanliness and science.",
+    "hint": "Use the slide associations, not personal taste.",
+    "pairs": [
+      [
+        "A bank signaling trust and professionalism",
+        "Blue"
+      ],
+      [
+        "A food brand selling health and nature",
+        "Green"
+      ],
+      [
+        "A home-improvement store wanting warmth",
+        "Orange"
+      ],
+      [
+        "A rideshare app wanting optimism",
+        "Pink"
+      ],
+      [
+        "A skincare brand wanting cleanliness and science",
+        "White"
+      ]
+    ]
   },
   {
-    "id": "movement-conflict",
-    "concept": "movement",
-    "type": "tap",
-    "q": "Which movement design communicates contrast and tension?",
-    "cite": "W9S18 p49",
-    "why": "Opposing directions conflict instead of moving as one coherent group.",
-    "hint": "Look for directions working against one another.",
+    "id": "color-one-hue-many",
+    "concept": "color",
+    "type": "choice",
+    "q": "Red shows up for Ferrari (passion), First Alert (danger), and Cartier (love). What should a brand manager take from that?",
+    "cite": "W9S18 p13-14",
+    "why": "One hue holds several associations. Choose the one that matches the brand story.",
+    "hint": "The hue has a list, not a single meaning.",
+    "o": [
+      "Each hue holds several associations, so pick the one that fits the brand story",
+      "Red is unreliable and should be avoided",
+      "Brightness decides which association red carries"
+    ],
+    "a": 0
+  },
+  {
+    "id": "cs-green-donate",
+    "concept": "color-story",
+    "type": "choice",
+    "q": "On a green nonprofit site you need the highest hue contrast for a Donate button. Which choice follows Swain?",
+    "cite": "W9S18 p40",
+    "why": "Complementary colors sit opposite on the wheel and give the highest hue contrast. Red is opposite green. Light green and dark teal are neighbors and nearly vanish.",
+    "hint": "Opposite on the wheel, not next to it.",
+    "after": 1,
+    "o": [
+      "A lighter green, next to green on the wheel",
+      "Red, opposite green on the wheel",
+      "A dark teal, analogous to green"
+    ],
+    "a": 1
+  },
+  {
+    "id": "cs-amelie",
+    "concept": "color-story",
+    "type": "choice",
+    "q": "In Amélie, saturated reds and greens clash. Why does that choice work for the story?",
+    "cite": "W9S18 p41",
+    "why": "The complementary clash creates visual tension that mirrors the character's push and pull between her vivid inner life and her lonely outer reality.",
+    "hint": "Complementary means tension, not calm.",
+    "after": 3,
+    "o": [
+      "The clash creates tension that mirrors the character's inner conflict",
+      "Analogous colors made the film calm",
+      "The colors were chosen only as decoration"
+    ],
+    "a": 0
+  },
+  {
+    "id": "cs-traffic",
+    "concept": "color-story",
+    "type": "choice",
+    "q": "Traffic uses cool blues for one storyline and warm ambers for another. What is the storytelling job of that choice?",
+    "cite": "W9S18 p42",
+    "why": "Each storyline gets its own analogous palette, so viewers can tell the two worlds and their emotional states apart.",
+    "hint": "Two storylines, two palettes.",
+    "after": 4,
+    "o": [
+      "It copies Amélie's complementary clash",
+      "It separates the two worlds and their emotional states",
+      "It keeps both storylines identical so the viewer feels affinity between them"
+    ],
+    "a": 1
+  },
+  {
+    "id": "cs-sleep-brand-manager",
+    "concept": "color-story",
+    "type": "choice",
+    "q": "You are the Brand Manager for a sleep-tracking app. Which landing page plan assigns mood and focus separate jobs?",
+    "cite": "W9S18 p40",
+    "why": "Analogous background for calm, one complementary Start button for focus. Matching the button to the background hides the action, and complementary everywhere removes the calm.",
+    "hint": "Calm and attention are different jobs.",
     "after": 6,
-    "scene": "motion",
-    "choices": [
-      {
-        "id": "opposed",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><path d=\"M45 45 H255\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><path d=\"M240 33 L255 45 L240 57\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"45\" r=\"17\" fill=\"#f4b24a\"/><path d=\"M270 115 H65\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><path d=\"M80 103 L65 115 L80 127\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><circle cx=\"210\" cy=\"115\" r=\"17\" fill=\"#5fc4b8\"/></svg>"
-      },
-      {
-        "id": "matched",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><path d=\"M45 45 H255\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><path d=\"M240 33 L255 45 L240 57\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"45\" r=\"17\" fill=\"#f4b24a\"/><path d=\"M45 115 H255\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><path d=\"M240 103 L255 115 L240 127\" fill=\"none\" stroke=\"#a59d92\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"115\" r=\"17\" fill=\"#5fc4b8\"/></svg>"
-      }
+    "o": [
+      "Complementary red and green in every section for energy",
+      "Analogous cool background and an analogous cool Start button so everything matches",
+      "Analogous cool background and a complementary orange Start button"
     ],
-    "answer": "opposed"
+    "a": 2
   },
   {
-    "id": "movement-sources",
+    "id": "cs-complementary-calm",
+    "concept": "color-story",
+    "type": "choice",
+    "q": "A designer says complementary colors feel calm because they balance each other. Best correction?",
+    "cite": "W9S18 p40",
+    "why": "Complementary colors are higher contrast and create tension or a focal point. Analogous colors minimize contrast and give continuity and calm.",
+    "hint": "Which pair minimizes contrast?",
+    "o": [
+      "Complementary colors are neighbors on the wheel",
+      "Complementary colors are higher contrast. Analogous colors are the calm ones",
+      "Both give the same effect, only the hue names differ"
+    ],
+    "a": 1
+  },
+  {
+    "id": "cs-story-arc",
+    "concept": "color-story",
+    "type": "choice",
+    "q": "A video opens in cool desaturated blues while the character feels disconnected and ends in warm vivid ambers once she connects. Which strategy is that?",
+    "cite": "W9S18 p36-37, p42",
+    "why": "Color is planned across the story so palette shifts signal emotional change.",
+    "hint": "The palette changes with the character's state.",
+    "o": [
+      "Using complementary colors to build tension throughout",
+      "Holding affinity constant so nothing changes",
+      "Planning color across the story to signal emotional change"
+    ],
+    "a": 2
+  },
+  {
+    "id": "mv-spinner-banner",
+    "concept": "movement",
+    "type": "choice",
+    "q": "A page has an animated spinner next to a bright static banner. Which catches the eye first in Swain's model, and why?",
+    "cite": "W9S18 p44",
+    "why": "Movement is the visual component that first attracts the viewer's attention.",
+    "hint": "Swain ranks movement first.",
+    "after": 0,
+    "o": [
+      "The spinner, because movement is what first attracts attention",
+      "The banner, because tone always beats everything",
+      "Neither: all components split attention equally"
+    ],
+    "a": 0
+  },
+  {
+    "id": "mv-train-sign",
+    "concept": "movement",
+    "type": "choice",
+    "q": "A train blurs past a still platform sign and the sign seems to slide the other way. Which term fits?",
+    "cite": "W9S18 p48",
+    "why": "Induced movement: a moving object transfers its motion to a nearby stationary object because the brain judges objects relative to each other.",
+    "hint": "The still object appears to move.",
+    "after": 2,
+    "o": [
+      "Camera movement",
+      "Point-of-attention movement",
+      "Induced movement"
+    ],
+    "a": 2
+  },
+  {
+    "id": "mv-dolly-back",
+    "concept": "movement",
+    "type": "choice",
+    "q": "A travel ad shows people walking left to right while the camera tracks at their pace. Next shot, the camera dollies forward while the people back away. What changed?",
+    "cite": "W9S18 p49",
+    "why": "Matched direction and pace is affinity. Conflicting movement, like dollying forward while subjects move back, is contrast and adds tension.",
+    "hint": "Compare direction and pace in both shots.",
+    "after": 4,
+    "o": [
+      "Movement went from affinity to contrast, adding tension",
+      "Movement went from contrast to affinity",
+      "Nothing changed: both shots show moving people"
+    ],
+    "a": 0
+  },
+  {
+    "id": "mv-ebike-brand-manager",
+    "concept": "movement",
+    "type": "choice",
+    "q": "You are the Brand Manager for an e-bike. The ad should show commute stress, then calm after buying. Which initiative uses movement?",
+    "cite": "W9S18 p45, p49",
+    "why": "Conflicting directions show stress (contrast). A smooth tracking shot at the rider's pace shows calm (affinity). The reverse order tells the wrong story.",
+    "hint": "Stress first, calm second.",
+    "after": 6,
+    "o": [
+      "Open on rapid cuts, then end on a still frame of the bike",
+      "Open with traffic moving against the rider's path, then a smooth tracking shot at the rider's pace",
+      "Open with a smooth tracking shot, then end with opposing traffic"
+    ],
+    "a": 1
+  },
+  {
+    "id": "mv-affinity-misread",
+    "concept": "movement",
+    "type": "choice",
+    "q": "A student says movement affinity means nothing may move. What is wrong?",
+    "cite": "W9S18 p49",
+    "why": "Affinity needs consistent direction and pace. Things can move fast and still match, which feels controlled and predictable.",
+    "hint": "Affinity is about agreement, not stillness.",
+    "o": [
+      "Affinity needs consistent direction and pace, so moving things can match",
+      "Affinity means the camera must never move",
+      "Affinity means objects move in opposite directions"
+    ],
+    "a": 0
+  },
+  {
+    "id": "mv-match-sources",
     "concept": "movement",
     "type": "match",
-    "q": "Identify what creates the movement.",
-    "cite": "W9S18 p44-47",
-    "why": "An object moves inside the frame; camera movement changes the view; attention movement changes where the viewer looks.",
-    "hint": "Ask whether the subject, camera, or viewer’s focus is changing.",
-    "after": 2,
+    "q": "Match each example to its source of movement.",
+    "cite": "W9S18 p44-48",
+    "why": "Objects move in the frame, the camera changes the view, the eye hops between details, and induced movement is perceived motion on a still object.",
+    "hint": "Ask what is actually moving.",
     "pairs": [
       [
         "A cyclist crosses the frame",
         "Object movement"
       ],
       [
-        "The view pushes closer to the cyclist",
+        "The camera dollies closer to the cyclist",
         "Camera movement"
       ],
       [
-        "Your eye follows a trail toward the bicycle",
+        "On a still page, the eye hops from logo to Buy button",
         "Point-of-attention movement"
+      ],
+      [
+        "A still sign seems to slide as a train passes",
+        "Induced movement"
       ]
     ]
   },
   {
-    "id": "movement-apply",
+    "id": "mv-vulnerable",
     "concept": "movement",
     "type": "choice",
-    "q": "The rider keeps moving throughout an ad. Opposing traffic becomes a smooth tracking shot. Which explanation identifies the change accurately?",
-    "cite": "W9S18 p45-49",
-    "why": "Consistency of direction and pace creates affinity; conflict or sudden change creates contrast. Movement need not stop, and speed alone does not determine contrast.",
-    "hint": "Ask whether the directions and pace agree, not simply whether anything moves.",
-    "after": 9,
+    "q": "Per Swain, which camera choice can make a character appear vulnerable?",
+    "cite": "W9S18 p45",
+    "why": "Swain notes a close-up push-in can convey intimacy or tension, while a high-angle tilt can make a character appear vulnerable.",
+    "hint": "Not the push-in.",
     "o": [
-      "Conflicting directions create contrast; matched motion creates affinity",
-      "Fast motion creates contrast; slow motion creates affinity",
-      "Moving subjects create contrast; stationary subjects create affinity"
+      "A close-up push-in",
+      "A continuous shot moving through a nightclub",
+      "A high-angle tilt"
+    ],
+    "a": 2
+  },
+  {
+    "id": "rh-repetition-first",
+    "concept": "rhythm",
+    "type": "choice",
+    "q": "Why does a rhythm break need repetition first?",
+    "cite": "W9S18 p51",
+    "why": "Repetition builds expectation, so the audience can anticipate and therefore feel when the rhythm changes or breaks.",
+    "hint": "You cannot notice a break without a baseline.",
+    "after": 1,
+    "o": [
+      "Repetition bores viewers, so a break wakes them up",
+      "Repetition builds expectation, so viewers can feel when the pattern breaks",
+      "A break only works on images with no repetition"
+    ],
+    "a": 1
+  },
+  {
+    "id": "rh-alternation-fitness",
+    "concept": "rhythm",
+    "type": "choice",
+    "q": "A fitness ad cuts runner, timer, runner, timer. Which RTA tool is that, and what does it do?",
+    "cite": "W9S18 p53",
+    "why": "Alternation is the back-and-forth pattern that establishes a beat. It sets the baseline so a break is noticeable.",
+    "hint": "Back and forth between two things.",
+    "after": 3,
+    "o": [
+      "Tempo: it sets how fast cuts happen",
+      "Repetition: it varies the elements so no pattern forms",
+      "Alternation: it sets the baseline beat so a break is noticeable"
+    ],
+    "a": 2
+  },
+  {
+    "id": "rh-reveal-hold",
+    "concept": "rhythm",
+    "type": "choice",
+    "q": "A product video has five equal-length shots. At the reveal, one shot is held twice as long. What is the effect?",
+    "cite": "W9S18 p51-53",
+    "why": "Breaking an established pattern creates contrast. It draws attention to the reveal.",
+    "hint": "Compare the reveal with the pattern before it.",
+    "after": 5,
+    "o": [
+      "The long hold breaks the rhythm, creating contrast that pulls attention to the reveal",
+      "The long hold increases affinity because slow means calm",
+      "The long hold changes the hue, not the rhythm"
     ],
     "a": 0
   },
   {
-    "id": "rhythm-broken",
+    "id": "rh-fast-not-contrast",
     "concept": "rhythm",
-    "type": "tap",
-    "q": "Which picture breaks an established rhythm?",
-    "cite": "W9S18 p51",
-    "why": "The taller fourth bar disrupts an otherwise repeated pattern. That change creates rhythmic contrast.",
-    "hint": "Establish what repeats, then find its exception.",
-    "after": 6,
-    "scene": "rhythm",
-    "choices": [
-      {
-        "id": "break",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"35\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"80\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"125\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"170\" y=\"35.0\" width=\"12\" height=\"90\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"215\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"260\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/></svg>"
-      },
-      {
-        "id": "regular",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"35\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"80\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"125\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"170\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"215\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"260\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/></svg>"
-      }
-    ],
-    "answer": "break"
-  },
-  {
-    "id": "rhythm-tempo",
-    "concept": "rhythm",
-    "type": "tap",
-    "q": "Each strip represents the SAME amount of time. Which has the faster tempo?",
+    "type": "choice",
+    "q": "A trailer cuts every half second from start to finish. A colleague says it is high contrast because it is fast. Best response?",
     "cite": "W9S18 p52",
-    "why": "More events within the same duration means faster pace. Bar width alone is not tempo.",
-    "hint": "Count how many events occur in the same span.",
-    "after": 2,
-    "scene": "rhythm",
-    "choices": [
-      {
-        "id": "fast",
-        "label": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"20\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"44\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"68\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"92\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"116\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"140\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"164\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"188\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"212\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"236\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"260\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"284\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/></svg>"
-      },
-      {
-        "id": "slow",
-        "label": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" role=\"img\"><rect x=\"35\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"80\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"125\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"170\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"215\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/><rect x=\"260\" y=\"64.0\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#f4b24a\"/></svg>"
-      }
+    "why": "Steady pace, even fast, is tempo affinity. Contrast is an abrupt change in speed.",
+    "hint": "Contrast is a change, not a speed.",
+    "after": 7,
+    "o": [
+      "Fast always means contrast",
+      "Contrast needs slow cuts",
+      "Fast but steady is tempo affinity. Contrast is a sudden change in pace"
     ],
-    "answer": "fast"
+    "a": 2
   },
   {
-    "id": "rhythm-tools",
+    "id": "rh-thriller-brand-manager",
+    "concept": "rhythm",
+    "type": "choice",
+    "q": "You are the Brand Manager for a streaming service launching a thriller trailer. You want tension at the final reveal. Which initiative uses rhythm?",
+    "cite": "W9S18 p51-53",
+    "why": "Establish evenly timed shots, then break the pattern at the reveal with an abrupt tempo change or hold. Keeping the pace identical removes the break.",
+    "hint": "Set the beat, then break it.",
+    "o": [
+      "Establish evenly timed shots, then abruptly change tempo at the reveal",
+      "Cut every shot at the same pace through the reveal so the trailer feels harmonious",
+      "Replace all cuts with one continuous shot of the same framing"
+    ],
+    "a": 0
+  },
+  {
+    "id": "rh-match-tools",
     "concept": "rhythm",
     "type": "match",
-    "q": "Name each rhythm tool.",
-    "cite": "W9S18 p51-53",
-    "why": "Repetition establishes a recurring element; tempo is pace; alternation is a back-and-forth pattern.",
-    "hint": "One repeats, one sets speed, one moves between two things.",
-    "after": 4,
+    "q": "Match each example to the rhythm idea.",
+    "cite": "W9S18 p50-53",
+    "why": "Alternation is back and forth, repetition is the same element returning, tempo is pace, and a stall in an even edit is contrast.",
+    "hint": "Pattern, pace, or break?",
     "pairs": [
       [
-        "The same element returns",
+        "Runner, timer, runner, timer cuts",
+        "Alternation"
+      ],
+      [
+        "The same logo shot returns at even spacing",
         "Repetition"
       ],
       [
-        "How quickly events occur",
+        "Number of cuts per second",
         "Tempo"
       ],
       [
-        "Close shot, wide shot, close shot",
-        "Alternation"
+        "An evenly paced edit suddenly stalls",
+        "Contrast in rhythm"
       ]
     ]
   },
   {
-    "id": "rhythm-pattern-first",
+    "id": "rh-not-movement",
     "concept": "rhythm",
     "type": "choice",
-    "q": "A trailer has evenly spaced FAST cuts. At the product reveal, one shot holds much longer. What changed?",
-    "cite": "W9S18 p51-53",
-    "why": "Fast can still be consistent. The long hold differs from the established timing, so the CHANGE in tempo creates contrast.",
-    "hint": "Compare the reveal with the pattern that came before it, not with an absolute fast/slow rule.",
-    "after": 7,
+    "q": "Which example is rhythm rather than movement?",
+    "cite": "W9S18 p44, p50",
+    "why": "Rhythm is a pattern in timing or spacing, like cuts landing at set intervals. Movement is a change in position or attention.",
+    "hint": "Look for the pattern in time.",
     "o": [
-      "A steady tempo was interrupted, creating rhythmic contrast",
-      "Fast editing was contrast all along; the slow shot removes rhythm",
-      "The shot became affinity because all slow events are harmonious"
+      "Cuts landing every two seconds",
+      "A car crossing the frame",
+      "The camera pushing in on a face"
     ],
     "a": 0
   }

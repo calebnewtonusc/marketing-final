@@ -99,37 +99,48 @@
     ],
     "drills": [
       {
-        "q": "A refillable-bottle page opens with its hero image. What comes next in Swain's format?",
+        "q": "You are the Brand Manager for a reusable-bag startup. Your landing page opens with a hero image and title. Which section is next in Swain's format, and why?",
         "o": [
-          "CTA 1",
-          "Mission",
-          "Reservation guarantees",
-          "Customer testimonials"
+          "Benefit 1, so visitors learn what they get before being asked",
+          "CTA 1, so interest becomes action while the hero's promise is fresh",
+          "Mission, so visitors know why the company exists",
+          "CTA 2 and reservation, to close quickly"
         ],
-        "a": 0,
-        "e": "CTA 1 follows the hero; the first benefits come after that (W9S18 p58)."
+        "a": 1,
+        "e": "CTA 1 sits right after the hero; benefits 1 and 2 follow (W9S18 p58)."
       },
       {
-        "q": "A product page promises easy cooking. Which section should reveal an unexpected extra capability?",
+        "q": "Your page has a hero, benefits 1 and 2, and a use case, but visitors say it feels ordinary. Which missing piece breaks expectations?",
         "o": [
-          "Benefit 3",
-          "Mission",
-          "Hero title only",
-          "CTA 2"
+          "A second CTA before the benefits",
+          "A longer hero title",
+          "A benefit 3 with an unexpected capability shown by image or diagram",
+          "A mission statement placed at the top"
         ],
-        "a": 0,
-        "e": "Benefits 1 and 2 fulfill expectations. Benefit 3 breaks expectations with a surprise (W9S18 p58)."
+        "a": 2,
+        "e": "Benefits 1 and 2 fulfill expectations; benefit 3 breaks them with a surprise (W9S18 p58)."
       },
       {
-        "q": "Why show a real use case before the closing ask?",
+        "q": "A funnel gets 3,000 clicks and 20 reservations. Which diagnosis fits best?",
         "o": [
-          "Help visitors imagine life using it",
-          "Replace all benefits",
-          "Hide the reservation button",
-          "Make the page longer"
+          "The ad failed, since it needs more clicks",
+          "The funnel works, since 20 people reserved",
+          "The audience is wrong, since signups prove it",
+          "The page or offer is the weak link, because the ad already earned clicks"
+        ],
+        "a": 3,
+        "e": "Many clicks, few signups points to the page and offer (W13S25 p16)."
+      },
+      {
+        "q": "A teammate says a landing page alone is a funnel. What does Swain's practice funnel add, and what is its job?",
+        "o": [
+          "A Facebook ad that generates curiosity and a Learn More click",
+          "A second landing page that repeats the first",
+          "A confirmation email that thanks buyers",
+          "A press release that builds the brand"
         ],
         "a": 0,
-        "e": "The use-case/testimonial section lets visitors imagine life using the product (W9S18 p58)."
+        "e": "The practice funnel is a Facebook ad plus a landing page; the ad creates curiosity (W9S18 p58)."
       }
     ],
     "cards": [],
@@ -235,37 +246,48 @@
     ],
     "drills": [
       {
-        "q": "Which description is the stronger persona for a group travel app?",
+        "q": "You are the Brand Manager for a campus laundry app. Which persona is strongest for deciding features?",
         "o": [
-          "Maya, trip organizer who repeatedly chases shared payments",
-          "Everyone age 18 to 65",
-          "Anyone who owns a phone",
-          "All people who like travel"
+          "Students aged 18 to 24 who dislike chores",
+          "Dani, 19, runs laundry between classes, forgets loads, hates carrying quarters",
+          "Dani, 19, outgoing and likes basketball",
+          "All residents of campus housing"
         ],
-        "a": 0,
-        "e": "Maya has behavior and a pain point the team can design for (W8S15 p17, p31)."
+        "a": 1,
+        "e": "A useful persona has behavior, goals, and pain points (W8S15 p17-19, p31)."
       },
       {
-        "q": "Two personas differ only in their names. What should the team revisit?",
+        "q": "A team's two personas turn out to share nearly every behavior and goal. What should they do?",
         "o": [
-          "Whether the user patterns are meaningfully distinct",
-          "Whether the names sound professional",
-          "Whether both need the same photo",
-          "Whether to add more ages"
+          "Keep both so the team has more personas",
+          "Make both primary",
+          "Check whether they are distinct, and merge them if they overlap heavily",
+          "Change the names and photos"
         ],
-        "a": 0,
-        "e": "Check that personas are distinct rather than heavily overlapping (W8S15 p26)."
+        "a": 2,
+        "e": "Check that each persona is distinct with few overlapping variables (W8S15 p26)."
       },
       {
-        "q": "A secondary persona wants an option that ruins the primary user's flow. What fits Swain's framework?",
+        "q": "Your app's primary persona is a time-poor student. A secondary persona wants an advanced analytics screen. What should you do?",
         "o": [
-          "Protect the primary experience",
-          "Add it because more features are better",
-          "Make all personas primary",
-          "Remove all specific features"
+          "Rebuild the home screen around analytics",
+          "Make the secondary persona primary",
+          "Drop the secondary persona entirely",
+          "Offer analytics as an optional view that does not slow the primary user's flow"
+        ],
+        "a": 3,
+        "e": "Secondary needs are accommodated without upsetting the primary persona's product (W8S15 p29)."
+      },
+      {
+        "q": "A product manager proposes features that the most users might want. Using the persona framework, what is the problem?",
+        "o": [
+          "It serves the lowest common denominator instead of specific needs",
+          "It will cost more to build",
+          "It leaves too few features",
+          "It ignores the competitors"
         ],
         "a": 0,
-        "e": "Secondary needs should be accommodated without upsetting the primary persona's product (W8S15 p29)."
+        "e": "Broad features for the most users are wrong because they serve the lowest common denominator (W8S15 p21)."
       }
     ],
     "cards": [],
@@ -376,37 +398,48 @@
     ],
     "drills": [
       {
-        "q": "An ad says, \"Our company is the hero that saves everyone.\" What role should the company play instead?",
+        "q": "A brand's launch ad casts the company as the hero who saves everyone. Using StoryBrand, how should it be rewritten?",
         "o": [
-          "Guide",
-          "Customer",
-          "Villain",
-          "Audience"
+          "Make the villain the competitor",
+          "Add a second hero for balance",
+          "Make the brand the guide and the customer, your target persona, the hero",
+          "Make the founder the hero and the product the villain"
         ],
-        "a": 0,
-        "e": "The customer is the hero; the brand is the guide (W10S20 p38)."
+        "a": 2,
+        "e": "The customer is the hero (your target persona); the brand is the guide (W10S20 p38)."
       },
       {
-        "q": "Which storyboard moment deserves substantial screen time?",
+        "q": "A storyboard shows a problem, a guide, and a happy ending, but skips the middle. What is missing?",
         "o": [
-          "Customer using the product to overcome a real obstacle",
-          "Founder posing beside the logo",
-          "A long list of awards",
-          "A brand slogan repeated five times"
+          "A second villain",
+          "The plan, action, and overcoming the problem, shown step by step",
+          "A longer founder introduction",
+          "More logo shots"
         ],
-        "a": 0,
-        "e": "Swain puts most frames in the action and overcoming-challenges steps (W10S20 p39)."
+        "a": 1,
+        "e": "Parts 4 to 6 give a plan, call to action, and overcoming the problem, shown step by step (W10S20 p38-39)."
       },
       {
-        "q": "An ad only shows happy faces, never how the product works. What is missing?",
+        "q": "A student leaves her usual routine, struggles to learn a tool, and comes back changed. Which Campbell stages match the struggle and the change?",
         "o": [
-          "Functional proof supporting the feeling",
-          "More slogans",
-          "More founder history",
-          "A different hero"
+          "Departure, then Initiation",
+          "Initiation, then Return",
+          "Return, then Departure",
+          "Departure, then Return"
+        ],
+        "a": 1,
+        "e": "Initiation is facing the challenge; Return is coming back transformed (W10S20 p31-32)."
+      },
+      {
+        "q": "A teammate says a great feeling with no proof is enough. Which reply fits Swain?",
+        "o": [
+          "Feeling without proof is fluffy; show functionality and emotion together",
+          "Proof matters more than feeling in every case",
+          "Feelings and proof are the same thing",
+          "Skip both and show the logo"
         ],
         "a": 0,
-        "e": "Feeling without proof is fluffy; function alone is flat. Combine them (W10S20 p157)."
+        "e": "Feeling without proof is fluffy, function alone is flat; combine them (W10S20 p157)."
       }
     ],
     "cards": [],

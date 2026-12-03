@@ -97,24 +97,24 @@
     ],
     "drills": [
       {
-        "q": "Which list contains all seven pillars?",
+        "q": "Your fitness app shows a gray Start button on a gray page and few people tap it. Which single change most directly fixes it?",
         "o": [
-          "Space, line, shape, tone, color, movement, rhythm",
-          "Hue, brightness, saturation, sound, price, speed, texture",
-          "Hero, problem, guide, plan, action, challenge, success"
+          "Make the button much brighter or darker than the page (tone)",
+          "Repeat the button at an even beat down the page (rhythm)",
+          "Switch the layout to a wider screen format (space)"
         ],
         "a": 0,
-        "e": "Swain lists these seven visual components in W8S16 p20."
+        "e": "The problem is a missing brightness gap. Tone contrast sends attention to the action (W8S16 p20, p49)."
       },
       {
-        "q": "A signup button is brighter than the dark background. Which pillar is being changed?",
+        "q": "A teammate says Swain's nine pillars include contrast and affinity. Best correction?",
         "o": [
-          "Tone",
-          "Rhythm",
-          "Shape"
+          "Affinity is an eighth pillar, contrast is a ninth",
+          "Contrast and affinity are settings you apply to the seven pillars, not extra pillars",
+          "Contrast is a pillar only for movement"
         ],
-        "a": 0,
-        "e": "Tone is lightness and darkness. The brightness difference guides attention (W8S16 p49; W9S18 p39)."
+        "a": 1,
+        "e": "The seven are space, line, shape, tone, color, movement, rhythm. Contrast and affinity are the dial on each (W8S16 p20)."
       },
       {
         "q": "A designer repeats evenly spaced circles across a still poster. Which two pillars are most directly involved?",
@@ -127,14 +127,14 @@
         "e": "Circles are shapes; their repeating spacing creates visual rhythm even in a still image (W8S16 p20; W9S18 p50-51)."
       },
       {
-        "q": "Which list gives Swain's three meanings of space?",
+        "q": "A card's edges vanish because card and background now share the same brightness. Which link between pillars explains it?",
         "o": [
-          "Physical scene, screen image, screen size and shape",
-          "Color hue, brightness, saturation",
-          "Repetition, tempo, alternation"
+          "Color temperature always creates depth",
+          "Rhythm needs edges in order to repeat",
+          "Light and shadow (tone) are what let us see lines"
         ],
-        "a": 0,
-        "e": "Space includes the real scene, its 2D representation, and the screen format itself (W8S16 p22)."
+        "a": 2,
+        "e": "Tone lets us perceive lines and patterns, so removing the brightness gap erases the line (W8S16 p49)."
       }
     ],
     "cards": [],
@@ -223,34 +223,44 @@
     ],
     "drills": [
       {
-        "q": "A finance app wants a calm, predictable background. Which choice fits?",
+        "q": "Page A: calm similar colors and one red button. Page B: every block a different loud color. Which prediction fits Swain?",
         "o": [
-          "Similar colors and aligned elements",
-          "Conflicting colors everywhere",
-          "Random sizes and directions"
+          "A directs attention to the button. B is intense but has no clear focus",
+          "B directs attention best because it has the most contrast",
+          "Both direct attention equally"
         ],
         "a": 0,
-        "e": "Similarity is affinity, which lowers visual intensity and creates predictability (W8S16 p20)."
+        "e": "Contrast needs similar surroundings to differ from. Contrast everywhere leaves no focal point (W8S16 p20)."
       },
       {
-        "q": "A red signup button stands out on a green page. Why?",
+        "q": "A green yoga site wants its Book Now button noticed without a jarring site. Which approach applies contrast and affinity best?",
         "o": [
-          "High affinity hides the button",
-          "Hue contrast directs attention",
-          "Its color guarantees a sale"
+          "Make the button a slightly different green",
+          "Keep similar greens and make only the button red",
+          "Stripe the page in red and green"
         ],
         "a": 1,
-        "e": "Swain uses red on green as high hue contrast. It helps the button stand out; it does not guarantee conversion (W9S18 p40)."
+        "e": "Affinity across the page for calm, hue contrast on one button for focus. A near-match green disappears (W9S18 p40)."
       },
       {
-        "q": "What two effects does Swain connect to contrast and affinity?",
+        "q": "You are the Brand Manager for a luxury watch whose page feels flat. Which change uses tonal contrast without breaking the brand's calm?",
         "o": [
-          "Attention and visual intensity",
-          "Page speed and price",
-          "Customer count and profit"
+          "Switch the whole page to neon accent colors",
+          "Make every element equally bright",
+          "Keep close dark tones and make only the Buy button much brighter"
+        ],
+        "a": 2,
+        "e": "Close tones keep affinity and calm. One brighter button is a single contrast point (W8S16 p20, p49)."
+      },
+      {
+        "q": "A student says contrast can only be created with color. Best correction?",
+        "o": [
+          "Contrast applies to all seven components, including line, movement, and rhythm",
+          "Contrast applies only to color and tone",
+          "Contrast works only in video"
         ],
         "a": 0,
-        "e": "They affect where viewers look and how strongly they react (W8S16 p20)."
+        "e": "Swain applies contrast and affinity to space, line, shape, tone, color, movement, and rhythm (W8S16 p20)."
       }
     ],
     "cards": [],
@@ -344,44 +354,44 @@
     ],
     "drills": [
       {
-        "q": "What are you looking for in the squint test?",
+        "q": "A hiking-boot ad has the boot centered, but the squint test shows the main line curving to the corner. What is the likely effect?",
         "o": [
-          "The dominant arrangement of lines",
-          "Every small texture",
-          "The written headline only"
+          "The boot wins because it is the only shape",
+          "Affinity rises, making the boot calmer and more noticeable",
+          "Viewers' eyes follow the main line away from the boot"
         ],
-        "a": 0,
-        "e": "Reducing the image to its main lines reveals its linear motif (W8S16 p39)."
+        "a": 2,
+        "e": "Linear motif guides where we look; a dominant line leading away pulls attention off the product (W8S16 p39, p46)."
       },
       {
-        "q": "A tilted trail leads toward the boot in an ad. What is its purpose?",
+        "q": "All lines in a sports ad are vertical or horizontal and it feels tame. Which change adds the most contrast against the frame?",
         "o": [
-          "Guide the eye toward the boot",
-          "Make the composition more orderly than verticals",
-          "Hide the product"
+          "Add diagonal lines",
+          "Add more vertical lines",
+          "Space the horizontals evenly"
         ],
         "a": 0,
-        "e": "Diagonals draw attention and can direct it toward the subject (W8S16 p41, p46)."
+        "e": "Diagonals contrast with the orderly verticals and horizontals of the frame; verticals add order (W8S16 p41)."
       },
       {
-        "q": "Which line arrangement creates a slower, more regular visual rhythm?",
+        "q": "Three dots in a diagonal row lead the eye to a logo with nothing drawn between them. What explains it?",
         "o": [
-          "Many irregularly spaced lines",
+          "Closure: the viewer's mind connects the points",
+          "A camera push-in",
+          "Saturation"
+        ],
+        "a": 0,
+        "e": "Imaginary lines come from the mind connecting points of interest, a process called closure (W8S16 p38)."
+      },
+      {
+        "q": "Which line arrangement creates a faster visual pace?",
+        "o": [
           "A few evenly spaced lines",
-          "Several lines at random angles"
+          "Many or irregularly spaced lines",
+          "One long vertical line"
         ],
         "a": 1,
-        "e": "Swain contrasts a few evenly spaced lines with more numerous or irregular ones (W8S16 p39)."
-      },
-      {
-        "q": "Separate objects seem connected by a line that is not actually drawn. What explains this?",
-        "o": [
-          "Imaginary lines created through closure",
-          "Saturation",
-          "A camera push-in"
-        ],
-        "a": 0,
-        "e": "The mind connects points of interest, creating imaginary lines through closure (W8S16 p38)."
+        "e": "A few evenly spaced lines give a slow, regular rhythm; more or irregular lines speed it up (W8S16 p39)."
       }
     ],
     "cards": [],
@@ -485,44 +495,44 @@
     ],
     "drills": [
       {
-        "q": "You keep a blue button blue but make it lighter. Which control changed?",
+        "q": "A telehealth booking button is missed and the screen feels harsh. Which edits match the jobs of the controls?",
         "o": [
-          "Hue",
-          "Brightness",
-          "Saturation"
+          "Change the hue for attention and raise brightness for mood",
+          "Brighten the button for attention and lower saturation for a softer mood",
+          "Raise saturation for attention and change hue for intensity"
         ],
         "a": 1,
-        "e": "Brightness is relative lightness or darkness (W9S18 p39)."
+        "e": "Brightness directs attention; saturation controls intensity and mood; hue defines emotional character (W9S18 p36)."
       },
       {
-        "q": "A red background becomes muted and closer to gray. Which control decreased?",
+        "q": "A designer says the brand blue is chosen so color is done. What is missing?",
         "o": [
-          "Saturation",
-          "Brightness only",
-          "Tempo"
+          "Nothing: hue sets attention, mood, and intensity",
+          "Only saturation matters now",
+          "Brightness and saturation are separate decisions"
         ],
-        "a": 0,
-        "e": "Lower saturation moves color toward gray and a softer mood (W9S18 p38)."
+        "a": 2,
+        "e": "Hue only sets emotional character, so brightness and saturation are still open (W9S18 p36-39)."
       },
       {
-        "q": "Which mapping matches Swain's strategic uses?",
+        "q": "You are the Brand Manager for a new online bank. Which hue and caveat fit Swain's slides?",
         "o": [
-          "Hue: emotional character; brightness: attention; saturation: intensity",
-          "Hue: pace; brightness: audience; saturation: price",
-          "Hue: attention only; brightness: vividness; saturation: position on wheel"
+          "Blue: trustworthy and professional, but an association, not a guarantee",
+          "Red: energetic, so the bank feels exciting and guaranteed to hook users",
+          "Orange: friendly, so it builds trust automatically"
         ],
         "a": 0,
-        "e": "Swain assigns these jobs to the three components in W9S18 p36."
+        "e": "Blue is listed with trustworthy, professional, calm (Chase, PayPal). Associations are strategic choices (W9S18 p21-22)."
       },
       {
-        "q": "A new bank wants a trustworthy, professional tone. Which hue has those associations in Swain's slides?",
+        "q": "An energy-drink page must feel energetic and the Buy button must be noticed. Which plan uses all three controls?",
         "o": [
-          "Blue",
-          "Orange",
-          "Pink"
+          "Blue hue, muted saturation, button brightest",
+          "Red or orange hue, vivid saturation, button the brightest element",
+          "Red or orange hue, vivid saturation, all elements equally bright"
         ],
-        "a": 0,
-        "e": "Blue is associated with trustworthy, professional, calm, and refreshing in W9S18 p21-22. This is a design association, not a guarantee."
+        "a": 1,
+        "e": "Hue for energy, saturation for intensity, brightness for attention. Equal brightness removes the focal point (W9S18 p13-16, p36-39)."
       }
     ],
     "cards": [],
@@ -616,34 +626,44 @@
     ],
     "drills": [
       {
-        "q": "A sleep app uses neighboring blues and blue-greens. What relationship is that?",
+        "q": "On a green nonprofit site you need the highest hue contrast for a Donate button. What does Swain suggest?",
         "o": [
-          "Complementary",
-          "Analogous",
-          "Unrelated to a color wheel"
+          "A lighter green",
+          "A dark teal",
+          "Red, opposite green on the wheel"
         ],
-        "a": 1,
-        "e": "Analogous colors are neighbors and support continuity, calm, and flow (W9S18 p40)."
+        "a": 2,
+        "e": "Complementary colors are higher contrast. Neighbors like teal or light green barely differ (W9S18 p40)."
       },
       {
-        "q": "Why does Swain discuss red and green in Amélie?",
+        "q": "Traffic uses cool blues for one storyline and warm ambers for another. What does that do?",
         "o": [
-          "Their clash mirrors emotional tension",
-          "They eliminate visual contrast",
-          "They prove red is always positive"
+          "It separates the two worlds and their emotional states",
+          "It copies Amélie's complementary clash",
+          "It makes both storylines feel identical"
         ],
         "a": 0,
-        "e": "The complementary palette creates tension that reflects the character's inner world (W9S18 p41)."
+        "e": "Distinct analogous palettes help viewers tell the worlds and emotional states apart (W9S18 p42)."
       },
       {
-        "q": "A video moves from muted cool scenes to warm vivid scenes as a character's situation changes. What is the strategic idea?",
+        "q": "You are the Brand Manager for a sleep-tracking app. Which landing page plan gives mood and focus separate jobs?",
         "o": [
-          "Color can communicate emotional change",
+          "Analogous cool background and an analogous cool Start button",
+          "Complementary red and green in every section",
+          "Analogous cool background with one complementary orange Start button"
+        ],
+        "a": 2,
+        "e": "Analogous for calm, one complementary button for focus. Matching the button hides it; complementary everywhere removes the calm (W9S18 p40)."
+      },
+      {
+        "q": "A video moves from muted cool scenes to warm vivid scenes as a character's situation improves. What is the strategic idea?",
+        "o": [
+          "Color can communicate emotional change across a story",
           "Every scene must use identical colors",
-          "Only the written dialogue can tell a story"
+          "Complementary colors are always calming"
         ],
         "a": 0,
-        "e": "Color can author an emotional journey and communicate character states (W9S18 p36-37)."
+        "e": "Color is planned across the whole story to signal a character's emotional state (W9S18 p36-37)."
       }
     ],
     "cards": [],
@@ -737,44 +757,44 @@
     ],
     "drills": [
       {
-        "q": "Two cyclists travel together at a matched pace. Which movement relationship is this?",
+        "q": "An animated spinner sits next to a bright static banner. Which catches the eye first in Swain's model?",
         "o": [
-          "Affinity",
-          "Contrast",
-          "No movement"
+          "The banner, because tone always wins",
+          "Neither, attention splits equally",
+          "The spinner, because movement attracts attention first"
         ],
-        "a": 0,
-        "e": "Consistent direction and pace produce harmony and stability (W9S18 p49)."
+        "a": 2,
+        "e": "Movement is the visual component that first attracts the viewer's attention (W9S18 p44)."
       },
       {
-        "q": "A subject suddenly reverses direction while the camera continues forward. What effect fits Swain's model?",
+        "q": "A subject suddenly reverses direction while the camera keeps moving forward. What effect fits Swain's model?",
         "o": [
           "Contrast and tension",
           "Affinity and predictability",
           "Guaranteed trust"
         ],
         "a": 0,
-        "e": "Conflicting motion or sudden changes disrupt stability (W9S18 p49)."
+        "e": "Sudden or conflicting movement disrupts stability and raises intensity (W9S18 p49)."
       },
       {
-        "q": "A still page guides your eye from a product photo to a signup button. Which movement source is involved?",
+        "q": "A still page leads your eye from the product photo to the signup button. Which movement source is that?",
         "o": [
           "Object movement",
-          "Point of attention movement",
-          "Camera movement"
+          "Camera movement",
+          "Point-of-attention movement"
         ],
-        "a": 1,
-        "e": "The viewer's attention can move between important details even when objects stay still (W9S18 p47)."
+        "a": 2,
+        "e": "The viewer's attention can move between important details even when nothing on screen moves (W9S18 p47)."
       },
       {
-        "q": "A moving background makes a nearby stationary object appear to move. Which term describes this?",
+        "q": "You are the Brand Manager for an e-bike. The ad should show commute stress, then calm after buying. Which sequence uses movement?",
         "o": [
-          "Induced movement",
-          "Affinity in tempo",
-          "Analogous color"
+          "Traffic moving against the rider, then a smooth tracking shot at the rider's pace",
+          "A smooth tracking shot, then opposing traffic",
+          "Rapid cuts, then a still frame of the bike"
         ],
         "a": 0,
-        "e": "Induced movement transfers perceived motion between nearby objects because movement is perceived relatively (W9S18 p48)."
+        "e": "Conflicting directions show stress (contrast). Matched pace shows calm (affinity). The reverse tells the wrong story (W9S18 p49)."
       }
     ],
     "cards": [],
@@ -868,34 +888,44 @@
     ],
     "drills": [
       {
-        "q": "A video cuts every second without changing pace. What is true?",
+        "q": "Why show three evenly timed shots before a surprising pause?",
         "o": [
-          "Its tempo is steady, creating affinity",
-          "It has contrast because every cut is fast",
-          "Rhythm cannot exist in editing"
-        ],
-        "a": 0,
-        "e": "Affinity in tempo means a consistent pace. Contrast comes from abrupt pace changes (W9S18 p52)."
-      },
-      {
-        "q": "Close shot, wide shot, close shot, wide shot is an example of what?",
-        "o": [
-          "Alternation",
-          "Hue",
-          "Camera speed only"
-        ],
-        "a": 0,
-        "e": "Alternation is a recurring back-and-forth visual pattern (W9S18 p53)."
-      },
-      {
-        "q": "Why establish three evenly timed shots before a surprising pause?",
-        "o": [
-          "The repeated pattern makes its break noticeable",
-          "All repetition makes an audience bored",
+          "Repetition builds expectation, so the break is noticed",
+          "Repeated shots are always boring",
           "The pause removes all rhythm"
         ],
         "a": 0,
-        "e": "Repetition builds expectation; breaking the established pattern creates contrast and draws attention (W9S18 p51-52)."
+        "e": "Repetition lets the audience anticipate, so they feel it when the pattern breaks (W9S18 p51)."
+      },
+      {
+        "q": "A trailer cuts every half second throughout. A colleague calls it high contrast because it is fast. Best response?",
+        "o": [
+          "Fast always means contrast",
+          "Fast but steady is tempo affinity. Contrast is a sudden change in pace",
+          "Contrast needs slow cuts"
+        ],
+        "a": 1,
+        "e": "Affinity in tempo is a steady pace. Contrast comes from abrupt changes (W9S18 p52)."
+      },
+      {
+        "q": "You are the Brand Manager for a thriller trailer and want tension at the final reveal. Which initiative uses rhythm?",
+        "o": [
+          "Keep every cut at an identical pace through the reveal",
+          "Replace all cuts with one unchanging shot",
+          "Establish evenly timed shots, then abruptly change tempo at the reveal"
+        ],
+        "a": 2,
+        "e": "Set a baseline beat, then break it. Identical pacing gives affinity, not tension (W9S18 p51-53)."
+      },
+      {
+        "q": "Close shot, wide shot, close shot, wide shot is which rhythm tool, and what does it do?",
+        "o": [
+          "Alternation: sets a baseline beat so a break can be felt",
+          "Tempo: sets how fast events happen",
+          "Repetition: removes all variation"
+        ],
+        "a": 0,
+        "e": "Alternation is the back-and-forth pattern that establishes a beat (W9S18 p53)."
       }
     ],
     "cards": [],

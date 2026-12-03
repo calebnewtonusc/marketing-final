@@ -1584,8 +1584,11 @@
           });
         });
         tasks
-          .filter((t) => !scheduled.has(t.id))
+          .filter((t) => !scheduled.has(t.id) && t.type !== "recall")
           .slice(0, 2)
+          .forEach((task) => cards.push({ kind: "check", task }));
+        tasks
+          .filter((t) => t.type === "recall")
           .forEach((task) => cards.push({ kind: "check", task }));
         let k = Math.min(S.positions[c.id] || 0, cards.length - 1),
           ready = false;

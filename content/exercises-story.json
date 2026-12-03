@@ -1,0 +1,371 @@
+[
+  {
+    "id": "funnel-buried-cta",
+    "concept": "funnel",
+    "type": "choice",
+    "q": "You are the Brand Manager for a refillable-bottle brand. Visitors read your hero, then leave. The first signup button sits below the mission. Using Swain's page format, what is the fix?",
+    "cite": "W9S18 p58",
+    "why": "In Swain's layout, CTA 1 comes right after the hero, so interest turns into action while the promise is fresh.",
+    "hint": "Where does the first ask live in the template?",
+    "after": 2,
+    "o": [
+      "Add more benefits above the button so visitors are convinced first",
+      "Move CTA 1 directly under the hero title and image",
+      "Delete the mission so the button moves up",
+      "Replace the hero with the use case section"
+    ],
+    "a": 1
+  },
+  {
+    "id": "funnel-benefit3",
+    "concept": "funnel",
+    "type": "choice",
+    "q": "A composter's benefits 1 and 2 say \"cuts food waste\" and \"no smell.\" The page feels predictable. What belongs in benefit 3?",
+    "cite": "W9S18 p58, p64-65",
+    "why": "Benefits 1 and 2 fulfill expectations. Benefit 3 breaks them with a surprise, ideally shown with a picture or diagram.",
+    "hint": "Which benefit breaks expectations instead of meeting them?",
+    "after": 4,
+    "o": [
+      "A third version of the waste-reduction claim in new words",
+      "A second signup button",
+      "An unexpected capability, shown in an image or tech diagram",
+      "The company founder's biography"
+    ],
+    "a": 2
+  },
+  {
+    "id": "funnel-section-jobs",
+    "concept": "funnel",
+    "type": "match",
+    "q": "A visitor says each of these. Match it to the section that fixes it.",
+    "cite": "W9S18 p58",
+    "why": "The use case or testimonial lets people imagine life using it. The mission gives a shared reason to care. The hero sets expectations.",
+    "hint": "Imagine life using it vs a reason that brings people together.",
+    "pairs": [
+      [
+        "Looks nice, but I can't picture myself using it",
+        "Use case or testimonial"
+      ],
+      [
+        "Fine product, but why should I care about this company?",
+        "Mission or brand story"
+      ],
+      [
+        "I'm not sure what this page is even promising",
+        "Hero title and image"
+      ]
+    ]
+  },
+  {
+    "id": "funnel-page-order",
+    "concept": "funnel",
+    "type": "order",
+    "q": "Build Swain's landing page from top to bottom.",
+    "cite": "W9S18 p58",
+    "why": "The sequence sets expectations, fulfills them, adds surprise, shows life using the product, gives a shared reason, and asks again.",
+    "hint": "The first ask comes near the top. The final ask comes after the mission.",
+    "after": 6,
+    "items": [
+      "Hero title and image",
+      "CTA 1",
+      "Benefits 1 and 2",
+      "Surprising benefit 3",
+      "Use case or testimonials",
+      "Mission or brand story",
+      "CTA 2 and reservation"
+    ]
+  },
+  {
+    "id": "funnel-diagnose",
+    "concept": "funnel",
+    "type": "choice",
+    "q": "Your funnel gets 2,000 ad clicks but only 12 reservations. Where do you look first, and why?",
+    "cite": "W13S25 p16",
+    "why": "Many clicks means the ad did its curiosity job. Few signups means the page or offer is not converting.",
+    "hint": "Clicks measure the ad. Signups measure the page.",
+    "after": 7,
+    "o": [
+      "The ad and audience, because clicks prove the ad failed",
+      "The landing page and offer, because the ad already earned the clicks",
+      "Nothing, because 12 reservations proves demand",
+      "The ad's image, because images cause signups"
+    ],
+    "a": 1
+  },
+  {
+    "id": "funnel-why",
+    "concept": "funnel",
+    "type": "choice",
+    "q": "A founder says: \"Skip the funnel, we'll build the product first and see if anyone wants it.\" What is the strongest reply using the funnel's purpose?",
+    "cite": "W9S18 p57",
+    "why": "The funnel tests whether the market wants the product through real visitor actions, before you commit to building it.",
+    "hint": "What does a reservation tell you that opinions don't?",
+    "o": [
+      "A funnel makes the brand look more professional",
+      "A funnel is mainly a way to collect email addresses",
+      "Real actions from real visitors show if the market wants it, before you build",
+      "A funnel guarantees sales, so building first wastes time"
+    ],
+    "a": 2
+  },
+  {
+    "id": "funnel-two-jobs",
+    "concept": "funnel",
+    "type": "choice",
+    "q": "A laundry-app funnel's ad headline promises \"free washes\" and the page opens with \"premium monthly plans.\" Which funnel job broke?",
+    "cite": "W9S18 p58",
+    "why": "The ad generates curiosity and a click. The hero must then set expectations consistent with what the ad promised.",
+    "hint": "The hero's job is to set expectations.",
+    "o": [
+      "The ad's job of generating curiosity",
+      "The mission's job of giving a shared reason",
+      "The hero's job of setting expectations that match the ad",
+      "Benefit 3's job of surprising people"
+    ],
+    "a": 2
+  },
+  {
+    "id": "persona-strong",
+    "concept": "persona",
+    "type": "choice",
+    "q": "You are the Brand Manager for a campus meal-prep app. Which is the strongest persona to guide decisions?",
+    "cite": "W8S15 p17-19, p31",
+    "why": "A useful persona has a name, context, behavior, goals, and pain points, so the team can decide what to build.",
+    "hint": "Which one gives behavior and pain, not just demographics or personality?",
+    "after": 1,
+    "o": [
+      "College students aged 18 to 24 who like food and value convenience",
+      "Priya, 20, skips lunch between back-to-back classes, wants to eat healthy without weekly meal planning",
+      "Priya, 20, friendly, outgoing, loves music and traveling"
+    ],
+    "a": 1
+  },
+  {
+    "id": "persona-lenses",
+    "concept": "persona",
+    "type": "match",
+    "q": "A budgeting-app team collects these clues. Match each to the pattern lens.",
+    "cite": "W8S15 p24",
+    "why": "Activities are what users do, motivations are why, aptitudes are education and capability to learn, skills are current abilities with the domain and technology.",
+    "hint": "Aptitude can learn. Skill can do now.",
+    "after": 3,
+    "pairs": [
+      [
+        "Checks bank balance five times a day",
+        "Activities"
+      ],
+      [
+        "Wants to feel in control before graduating",
+        "Motivations"
+      ],
+      [
+        "Took stats courses and picks up dashboards quickly",
+        "Aptitudes"
+      ],
+      [
+        "Already uses Venmo and spreadsheets fluently",
+        "Skills"
+      ]
+    ]
+  },
+  {
+    "id": "persona-primary-secondary",
+    "concept": "persona",
+    "type": "choice",
+    "q": "A group-trip app's primary persona is Maya, who organizes and fronts payments. A cautious friend wants itemized receipts. What fits the framework?",
+    "cite": "W8S15 p29",
+    "why": "Secondary personas have extra needs that can be accommodated without upsetting the product's ability to serve the primary persona.",
+    "hint": "Add for the secondary without hurting the primary.",
+    "after": 5,
+    "o": [
+      "Make the friend primary and rebuild the app around receipts",
+      "Skip it, because only the primary persona matters",
+      "Add an optional receipt view that does not slow Maya's flow",
+      "Show itemized receipts to everyone before requesting any payment"
+    ],
+    "a": 2
+  },
+  {
+    "id": "persona-initiative",
+    "concept": "persona",
+    "type": "choice",
+    "q": "Brand Manager for a tutoring app. Primary persona: a student who panics the night before exams and can't find help at 11pm. Which initiative is best?",
+    "cite": "W8S15 p19, p31",
+    "why": "A specific persona should change a specific decision. The best initiative addresses this person's pain at the moment it happens.",
+    "hint": "Which option changes because of this person's goal and timing?",
+    "after": 6,
+    "o": [
+      "A campus-wide 10 percent discount for all students",
+      "A semester-long study planner for every kind of learner",
+      "Late-night quick-answer sessions with a tutor, promoted in the days before exams",
+      "Detailed biographies of every tutor on the homepage"
+    ],
+    "a": 2
+  },
+  {
+    "id": "persona-distinct",
+    "concept": "persona",
+    "type": "choice",
+    "q": "Your team has \"Busy Ben\" and \"Hurried Hannah.\" Both are 20-year-old students who skip meals and want fast lunch. What should you do?",
+    "cite": "W8S15 p26",
+    "why": "With several personas, check each is distinct with few overlapping variables. Copies with new names add nothing.",
+    "o": [
+      "Keep both and call them both primary",
+      "Rename them so they sound more different",
+      "Check their patterns; if they overlap heavily, merge them into one persona",
+      "Add a third persona with the same behavior"
+    ],
+    "a": 2,
+    "hint": "Different goals and pains, not just different names."
+  },
+  {
+    "id": "persona-everyone",
+    "concept": "persona",
+    "type": "choice",
+    "q": "A founder says: \"Our persona is anyone who wants to save money, so we reach the most users.\" What is the strongest criticism?",
+    "cite": "W8S15 p19, p21",
+    "why": "A broad feature set for the most users serves the lowest common denominator. Specific features for specific people win.",
+    "hint": "Broad features for the most users serves who?",
+    "o": [
+      "It serves the lowest common denominator instead of specific needs",
+      "It makes the persona too expensive to research",
+      "It leaves no room for a secondary persona",
+      "It makes the persona's name hard to remember"
+    ],
+    "a": 0
+  },
+  {
+    "id": "persona-how-many",
+    "concept": "persona",
+    "type": "choice",
+    "q": "A team insists on exactly five personas because \"that's the rule.\" What does the slide framework say about the number?",
+    "cite": "W8S15 p24-26",
+    "why": "The number of personas may be as low as one. Make sure you have enough to cover your key users.",
+    "o": [
+      "Always five, one per age group",
+      "At least three, so one can be primary",
+      "Pick whatever number you like with no check",
+      "As few as one, enough to cover your key users, each distinct"
+    ],
+    "a": 3,
+    "hint": "One primary persona is the main design target."
+  },
+  {
+    "id": "hero-stage",
+    "concept": "hero",
+    "type": "choice",
+    "q": "A student leaves her comfortable habit of paying cash, tries a new payment app, and struggles to set it up. Which Campbell stage is the struggle?",
+    "cite": "W10S20 p31-32",
+    "why": "Departure is leaving the familiar. Initiation is navigating the unfamiliar and facing challenges. Return is coming back transformed.",
+    "hint": "Struggling with the unfamiliar thing.",
+    "after": 1,
+    "o": [
+      "Departure",
+      "Initiation",
+      "Return",
+      "Success"
+    ],
+    "a": 1
+  },
+  {
+    "id": "hero-persona-link",
+    "concept": "hero",
+    "type": "choice",
+    "q": "In StoryBrand, which earlier concept supplies the hero of your product story?",
+    "cite": "W10S20 p38",
+    "why": "Slide 38 lists the hero as your target persona. The customer is always the hero of the story.",
+    "hint": "Do not confuse it with the landing page's hero title.",
+    "after": 3,
+    "o": [
+      "The landing page's hero title",
+      "The brand's founder",
+      "The brand's mission",
+      "Your target persona"
+    ],
+    "a": 3
+  },
+  {
+    "id": "hero-missing-part",
+    "concept": "hero",
+    "type": "choice",
+    "q": "A storyboard: (1) student wants a calm dinner, (2) messy bill, (3) meets the app, (4) app shows a 3-step plan, (5) student taps split, (6) smiling at dinner. Which StoryBrand part is missing?",
+    "cite": "W10S20 p38-39",
+    "why": "The ordeal step is where the hero and brand overcome hard challenges step by step. It earns the success ending.",
+    "hint": "What happens between the call to action and success?",
+    "after": 5,
+    "o": [
+      "Has a problem",
+      "Meets a guide",
+      "Character overcomes the problem",
+      "Calls them to action"
+    ],
+    "a": 2
+  },
+  {
+    "id": "hero-initiative",
+    "concept": "hero",
+    "type": "choice",
+    "q": "You are the Brand Manager for a group-bill app. Using StoryBrand, which launch video would you propose?",
+    "cite": "W10S20 p38-39, p157",
+    "why": "The customer is the hero, the product is shown working through a hard step, and success follows. Function plus feeling beats either alone.",
+    "hint": "Customer is hero, show the product working.",
+    "after": 7,
+    "o": [
+      "The founders explain their algorithm on camera",
+      "A student loses track of who owes what, meets the app, and we show each step solving it before a happy dinner",
+      "A montage of smiling users with no product shown",
+      "A list of features read over screenshots"
+    ],
+    "a": 1
+  },
+  {
+    "id": "hero-villain",
+    "concept": "hero",
+    "type": "choice",
+    "q": "For a meal-kit brand, which is the StoryBrand villain?",
+    "cite": "W10S20 p38",
+    "why": "The problem is the villain. It must be clearly identified so the customer knows the brand understands their pain.",
+    "o": [
+      "A rival meal-kit company",
+      "The customer's laziness",
+      "The problem, such as no time to cook after class",
+      "The brand's high price"
+    ],
+    "a": 2,
+    "hint": "In StoryBrand the customer is the hero. Who plays the villain?"
+  },
+  {
+    "id": "hero-story-vs-features",
+    "concept": "hero",
+    "type": "choice",
+    "q": "A teammate says: \"Skip the story, just list features.\" What does Swain's slide give you as the best reply?",
+    "cite": "W10S20 p11, p157",
+    "why": "People recall up to 70% more of a story than isolated facts, and stories drive empathy, understanding, and action.",
+    "o": [
+      "Stories are required by the syllabus",
+      "Features never matter in marketing",
+      "Stories make features look expensive",
+      "People recall up to 70% more of a story, and stories build empathy that drives action"
+    ],
+    "a": 3,
+    "hint": "Swain wants function plus emotional proof."
+  },
+  {
+    "id": "hero-storybrand-order",
+    "concept": "hero",
+    "type": "order",
+    "q": "Build the seven-part StoryBrand sequence.",
+    "cite": "W10S20 p37-39",
+    "why": "The story starts with the customer and ends with a changed life. The product is shown helping through a plan and action.",
+    "hint": "Start with the person, introduce their obstacle, then help them through it.",
+    "items": [
+      "Hero",
+      "Problem",
+      "Guide",
+      "Plan",
+      "Call to action",
+      "Overcomes the problem",
+      "Success"
+    ]
+  }
+]

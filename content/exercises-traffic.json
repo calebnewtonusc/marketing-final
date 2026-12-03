@@ -1,0 +1,378 @@
+[
+  {
+    "id": "audiences-job-match",
+    "concept": "audiences",
+    "type": "match",
+    "q": "Match each situation to the audience type that fits it.",
+    "cite": "W11S22 p22-24",
+    "why": "Choosing traits by hand is Core. Using people who already interacted (for example a newsletter list) is Custom. Finding new people who resemble a seed is Lookalike.",
+    "hint": "Ask: do I pick the traits, do I already have these people, or do I want NEW people like them?",
+    "after": 2,
+    "pairs": [
+      [
+        "A cafe shows an ad only to its own 3,000 newsletter subscribers",
+        "Custom"
+      ],
+      [
+        "A brand with zero customers targets ages 18 to 24 in Los Angeles who like cycling",
+        "Core"
+      ],
+      ["Meta finds strangers who resemble the cafe's past buyers", "Lookalike"]
+    ]
+  },
+  {
+    "id": "audiences-seed-1-2",
+    "concept": "audiences",
+    "type": "choice",
+    "q": "A startup collected 1,200 landing-page signups. It wants NEW people who look most like them, with the highest accuracy. Which setup fits?",
+    "cite": "W11S22 p24",
+    "why": "A Lookalike needs a Custom seed (the signups). Size runs 1 to 10%, and 1 to 2% is most accurate. 10% gives more reach but less accuracy. Targeting only the signups again is Custom, not new people.",
+    "hint": "New people means Lookalike. Accurate means small percent.",
+    "after": 4,
+    "o": [
+      "Lookalike at 1 to 2%, seeded from the signup list",
+      "Lookalike at 10%, seeded from the signup list",
+      "Custom audience of the 1,200 signups",
+      "Core audience with 12 stacked interests"
+    ],
+    "a": 0
+  },
+  {
+    "id": "audiences-size-diagnose",
+    "concept": "audiences",
+    "type": "choice",
+    "q": "A student adds 11 interests and a narrow age band. Ads Manager shows an estimated audience of 40,000. What is wrong and what is the fix?",
+    "cite": "W11S22 p42, p44",
+    "why": "Stacking 10+ interests uses AND logic, which shrinks reach too far, and a tiny audience may not exit the learning phase. Fix: 2 to 3 naturally overlapping interests and essential demographics only, aiming for about 500,000 to 3,000,000.",
+    "hint": "Eleven interests combined with AND means fewer people, not more.",
+    "after": 6,
+    "o": [
+      "Over-narrowed by AND logic. Cut to 2 to 3 overlapping interests and keep demographics essential",
+      "Too broad. Add more interests so the ad is more relevant",
+      "Nothing is wrong. A smaller audience always lowers CPM",
+      "Switch to a 10% Lookalike so Meta ignores the interests"
+    ],
+    "a": 0
+  },
+  {
+    "id": "audiences-two-campaigns",
+    "concept": "audiences",
+    "type": "choice",
+    "q": "A team has a 500-person email list. Campaign 1: win back list members who never bought. Campaign 2: reach strangers similar to the buyers, excluding people already on the list. Which pairing is right?",
+    "cite": "W11S22 p23-24, p44",
+    "why": "Re-reaching people you already have is Custom (retarget). Strangers who resemble buyers is Lookalike, seeded from a Custom list. Custom can also exclude existing customers so prospecting spend stays on new people.",
+    "hint": "One campaign uses people you have. The other finds people you do not have.",
+    "after": 7,
+    "o": [
+      "Campaign 1: Custom. Campaign 2: Lookalike seeded from buyers, excluding the list",
+      "Campaign 1: Lookalike. Campaign 2: Custom",
+      "Both campaigns: Core with the same interests",
+      "Both campaigns: Custom, since the list is the only data"
+    ],
+    "a": 0
+  },
+  {
+    "id": "audiences-core-vs-lookalike-funnel",
+    "concept": "audiences",
+    "type": "number",
+    "q": "Same $1,000 budget, two audiences. Core: $20 CPM, 1% CTR, 10% CVR. Lookalike: $25 CPM, 2% CTR, 15% CVR. How many MORE leads does the Lookalike produce?",
+    "cite": "W11S22 p24; W13S25 p11-13",
+    "why": "Core: 1,000 / 20 x 1,000 = 50,000 impressions, x 1% = 500 clicks, x 10% = 50 leads. Lookalike: 1,000 / 25 x 1,000 = 40,000 impressions, x 2% = 800 clicks, x 15% = 120 leads. Difference = 70 leads, even with fewer impressions.",
+    "hint": "Run each funnel separately: CPM to impressions, CTR to clicks, CVR to leads. Then subtract.",
+    "answer": 70,
+    "tolerance": 0.01,
+    "unit": "leads",
+    "givens": "$1,000 each. Core: $20 CPM, 1% CTR, 10% CVR. Lookalike: $25 CPM, 2% CTR, 15% CVR"
+  },
+  {
+    "id": "audiences-custom-vs-lookalike-false",
+    "concept": "audiences",
+    "type": "choice",
+    "q": "Which statement about the three audience types is FALSE?",
+    "cite": "W11S22 p22-24",
+    "why": "Custom is built from people who already interacted with you. A Lookalike finds NEW people, so it does not simply re-target your existing list. Core works with no customer data. Custom can exclude existing customers.",
+    "hint": "Look for the statement that mixes up who the people are.",
+    "o": [
+      "Lookalike re-targets the exact people already on your email list",
+      "Core can be used before you have any customer data",
+      "Custom can be used to exclude existing customers",
+      "Lookalike uses a Custom audience as its seed"
+    ],
+    "a": 0
+  },
+  {
+    "id": "zero-budget-plan-fit",
+    "concept": "zero-budget",
+    "type": "choice",
+    "q": "A team has $0 and two weeks for a shoe cleaner aimed at marathon runners. Which plan best matches Swain's zero-budget approach?",
+    "cite": "W12S24 p19-20",
+    "why": "Zero budget works when relevant people find useful content: a helpful guide shared where runners already gather, plus an unpaid creator relationship. Random mass posting is irrelevant, paid ads break the zero-budget rule, and a celebrity is unrealistic.",
+    "hint": "Unpaid does not mean untargeted.",
+    "after": 1,
+    "o": [
+      "Write a shoe-care guide, share it with a link in running communities, and invite a niche creator to an interview",
+      "Post the link in 40 unrelated groups to maximize impressions",
+      "Boost the post with $5 a day of ads",
+      "DM a celebrity with 5 million followers asking for a shoutout"
+    ],
+    "a": 0
+  },
+  {
+    "id": "zero-budget-dream100-order",
+    "concept": "zero-budget",
+    "type": "order",
+    "q": "Put the Dream 100 process, including the Trojan Horse, in order.",
+    "cite": "W12S24 p20",
+    "why": "Identify who holds your customers' attention, dig the well first by engaging and adding value, invite them into your content (Trojan Horse) instead of cold pitching, then they share it with their audience.",
+    "hint": "Dig your well before you're thirsty.",
+    "after": 4,
+    "items": [
+      "List the people, brands, and communities that already hold your customers' attention",
+      "Engage, comment, and add value with no ask",
+      "Invite them into your own content, like an interview (Trojan Horse)",
+      "They share it with their audience, sending traffic back to you"
+    ]
+  },
+  {
+    "id": "zero-budget-same-link",
+    "concept": "zero-budget",
+    "type": "choice",
+    "q": "A team pasted ONE identical link in its Instagram bio, TikTok bio, and a newsletter. Analytics show 240 clicks. Which channel worked best?",
+    "cite": "W13S25 p15",
+    "why": "With one shared link you cannot separate sources. Create a different Bitly link per source (Bitly counts clicks) or a unique UTM link per source (UTM tags label where visitors came from), then compare.",
+    "hint": "What would let you tell the sources apart?",
+    "after": 6,
+    "o": [
+      "Cannot tell. Use a separate Bitly or UTM link for each source",
+      "Instagram, because it is the biggest platform",
+      "Divide 240 by 3: each channel got 80 clicks",
+      "Whichever channel got the most likes"
+    ],
+    "a": 0
+  },
+  {
+    "id": "zero-budget-emails-needed",
+    "concept": "zero-budget",
+    "type": "number",
+    "q": "A team's tracked links brought 130 authentic clicks. They want to reach Swain's 20% validation line. What is the minimum number of email signups they need?",
+    "cite": "W13S25 p13-15",
+    "why": "CVR = signups / clicks x 100. For 20%: signups = 130 x 0.20 = 26. The class asks for more than 100 authentic clicks, and 20% is the validation threshold.",
+    "hint": "Flip the CVR formula: signups = clicks x CVR.",
+    "after": 7,
+    "answer": 26,
+    "tolerance": 0.01,
+    "unit": "emails",
+    "givens": "130 clicks, target CVR 20%"
+  },
+  {
+    "id": "zero-budget-creator-pick",
+    "concept": "zero-budget",
+    "type": "choice",
+    "q": "A running-gear startup with no budget picks one creator to approach. You have engaged with each creator's posts for weeks. Which is the best target?",
+    "cite": "W12S24 p20",
+    "why": "Swain recommends micro-influencers with 10,000 to 50,000 engaged followers who are accessible and relevant to the niche. Celebrities are unrealistic, and an irrelevant audience will not convert.",
+    "hint": "Relevant and reachable beats famous.",
+    "o": [
+      "A running creator with 30,000 engaged followers who match the persona",
+      "A lifestyle celebrity with 2 million followers",
+      "A gaming creator with 40,000 followers in an unrelated niche",
+      "A runner with 150 followers"
+    ],
+    "a": 0
+  },
+  {
+    "id": "zero-budget-trojan",
+    "concept": "zero-budget",
+    "type": "choice",
+    "q": "A founder DMs a 30,000-follower creator on day one: 'Share my link please.' Which Dream 100 steps did the founder skip?",
+    "cite": "W12S24 p20",
+    "why": "Dig your well before you're thirsty: engage and add value first. Then use the Trojan Horse method: invite the creator into your content, such as an interview, so they share it as a guest instead of being cold pitched.",
+    "hint": "No relationship yet, and the ask came first.",
+    "o": [
+      "Building the relationship first, and inviting them into your content (Trojan Horse)",
+      "Buying their followers' attention with ads",
+      "Choosing a bigger celebrity",
+      "Adding UTM tags before sending the DM"
+    ],
+    "a": 0
+  },
+  {
+    "id": "ctr-clicks-needed",
+    "concept": "ctr",
+    "type": "number",
+    "q": "An ad has 12,500 impressions. What is the minimum number of clicks for Swain's Excellent CTR tier?",
+    "cite": "W13S25 p11-12",
+    "why": "Excellent is 3% or higher. Clicks = impressions x CTR = 12,500 x 0.03 = 375.",
+    "hint": "Flip the formula: clicks = impressions x CTR.",
+    "after": 2,
+    "answer": 375,
+    "tolerance": 0.01,
+    "unit": "clicks",
+    "givens": "12,500 impressions, target tier Excellent (3%+)"
+  },
+  {
+    "id": "ctr-two-ads-tiers",
+    "concept": "ctr",
+    "type": "choice",
+    "q": "Ad A: 45 clicks from 2,500 impressions. Ad B: 30 clicks from 1,000 impressions. Which statement is correct?",
+    "cite": "W13S25 p11-12",
+    "why": "A = 45 / 2,500 = 1.8%, Average (1 to 1.9%). B = 30 / 1,000 = 3%, Excellent (3%+). Raw click counts mislead because the impression counts differ.",
+    "hint": "Compute each CTR before comparing.",
+    "after": 3,
+    "o": [
+      "B is 3%, Excellent. A is 1.8%, Average",
+      "A is 1.8%, High. B is 3%, High",
+      "A is better because it has more clicks",
+      "A is 18%, Excellent. B is 30%, Excellent"
+    ],
+    "a": 0
+  },
+  {
+    "id": "ctr-low-ctr-good-page",
+    "concept": "ctr",
+    "type": "choice",
+    "q": "A campaign shows 0.7% CTR and 32% CVR. A teammate says to redesign the landing page. What fits Swain's diagnosis?",
+    "cite": "W13S25 p12, p16",
+    "why": "CVR above 20% means the page works for the people who arrive. CTR under 1% is Needs revision, so the ad's creative or targeting is the broken stage. Test a new image, headline, or audience instead.",
+    "hint": "Which stage is weak, the ad or the page?",
+    "after": 5,
+    "o": [
+      "Leave the page. Test new creative or a new audience",
+      "Redesign the page first, since it is the final step",
+      "Both are fine because CVR is high",
+      "Raise the budget so impressions fix CTR"
+    ],
+    "a": 0
+  },
+  {
+    "id": "ctr-funnel-leads",
+    "concept": "ctr",
+    "type": "number",
+    "q": "You spend $3,000 at a $20 CPM. CTR is 2.5% and the lead conversion rate is 20%. How many leads do you get?",
+    "cite": "W13S25 p11-13",
+    "why": "Impressions = 3,000 / 20 x 1,000 = 150,000. Clicks = 150,000 x 2.5% = 3,750. Leads = 3,750 x 20% = 750.",
+    "hint": "CPM to impressions, then CTR to clicks, then CVR to leads.",
+    "after": 7,
+    "answer": 750,
+    "tolerance": 0.01,
+    "unit": "leads",
+    "givens": "$3,000 spend, $20 CPM, 2.5% CTR, 20% CVR"
+  },
+  {
+    "id": "ctr-cost-per-lead",
+    "concept": "ctr",
+    "type": "number",
+    "q": "Spend $1,500 at a $30 CPM with 4% CTR and 25% CVR. What is the cost per lead in dollars?",
+    "cite": "W13S25 p11-13",
+    "why": "Impressions = 1,500 / 30 x 1,000 = 50,000. Clicks = 50,000 x 4% = 2,000. Leads = 2,000 x 25% = 500. Cost per lead = 1,500 / 500 = $3.",
+    "hint": "Finish the funnel, then divide spend by leads.",
+    "answer": 3,
+    "tolerance": 0.01,
+    "unit": "$",
+    "givens": "$1,500 spend, $30 CPM, 4% CTR, 25% CVR"
+  },
+  {
+    "id": "ctr-cpm-doubles",
+    "concept": "ctr",
+    "type": "number",
+    "q": "You spend $1,000 at a $20 CPM with 2% CTR and 20% CVR. CPM then doubles to $40, spend and both rates unchanged. How many leads now?",
+    "cite": "W13S25 p11-13",
+    "why": "At $40 CPM: 1,000 / 40 x 1,000 = 25,000 impressions, x 2% = 500 clicks, x 20% = 100 leads. At $20 CPM it was 200 leads, so doubling CPM halves impressions and leads.",
+    "hint": "A higher CPM buys fewer impressions.",
+    "answer": 100,
+    "tolerance": 0.01,
+    "unit": "leads",
+    "givens": "$1,000 spend, $40 CPM, 2% CTR, 20% CVR"
+  },
+  {
+    "id": "cvr-from-impressions",
+    "concept": "cvr",
+    "type": "number",
+    "q": "An ad gets 90,000 impressions at a 2% CTR and produces 540 leads. What is the page CVR?",
+    "cite": "W13S25 p11, p13",
+    "why": "Clicks = 90,000 x 2% = 1,800. CVR = leads / clicks = 540 / 1,800 = 30%. Dividing by impressions (0.6%) is the classic trap.",
+    "hint": "You need clicks first. CVR divides by clicks, not impressions.",
+    "after": 1,
+    "answer": 30,
+    "tolerance": 0.01,
+    "unit": "%",
+    "givens": "90,000 impressions, 2% CTR, 540 leads"
+  },
+  {
+    "id": "cvr-two-pages",
+    "concept": "cvr",
+    "type": "choice",
+    "q": "Page 1: 520 clicks, 78 emails. Page 2: 300 clicks, 66 emails. Using Swain's 20% threshold, which statement is correct?",
+    "cite": "W13S25 p13-14",
+    "why": "Page 1 = 78 / 520 = 15%, Medium (promising, not validated). Page 2 = 66 / 300 = 22%, High and validated. More total emails does not mean a higher rate.",
+    "hint": "Compute both CVRs, then compare to 20%.",
+    "after": 2,
+    "o": [
+      "Page 2 is 22% and validated. Page 1 is 15%, Medium",
+      "Page 1 is validated because it got more emails",
+      "Both are validated since both are above 10%",
+      "Neither is validated"
+    ],
+    "a": 0
+  },
+  {
+    "id": "cvr-find-broken-stage",
+    "concept": "cvr",
+    "type": "choice",
+    "q": "A funnel shows 100,000 impressions, 3,000 clicks, and 150 leads. Which stage is broken?",
+    "cite": "W13S25 p12, p14, p16",
+    "why": "CTR = 3,000 / 100,000 = 3%, Excellent, so the ad works. CVR = 150 / 3,000 = 5%, in the 0 to 10% Needs revision tier. High CTR with low CVR points to the landing page or offer.",
+    "hint": "Compute CTR and CVR, then place each in its tier.",
+    "after": 4,
+    "o": [
+      "The landing page or offer (CVR is 5%)",
+      "The ad creative (CTR is 3%, Needs revision)",
+      "The audience targeting, since leads are low",
+      "Nothing, both rates are above the thresholds"
+    ],
+    "a": 0
+  },
+  {
+    "id": "cvr-funnel-cost-per-lead",
+    "concept": "cvr",
+    "type": "number",
+    "q": "You spend $4,000 at a $20 CPM. CTR is 2% and CVR is 10%. What is the cost per lead in dollars?",
+    "cite": "W13S25 p11-13",
+    "why": "Impressions = 4,000 / 20 x 1,000 = 200,000. Clicks = 200,000 x 2% = 4,000. Leads = 4,000 x 10% = 400. Cost per lead = 4,000 / 400 = $10.",
+    "hint": "Four steps: impressions, clicks, leads, then spend / leads.",
+    "after": 7,
+    "answer": 10,
+    "tolerance": 0.01,
+    "unit": "$",
+    "givens": "$4,000 spend, $20 CPM, 2% CTR, 10% CVR"
+  },
+  {
+    "id": "cvr-two-teams-leads",
+    "concept": "cvr",
+    "type": "choice",
+    "q": "Both teams get 100,000 impressions. Team A: 4% CTR, 8% CVR. Team B: 1.5% CTR, 30% CVR. Who gets more leads, and what should each fix?",
+    "cite": "W13S25 p12, p14, p16",
+    "why": "A: 4,000 clicks x 8% = 320 leads. B: 1,500 clicks x 30% = 450 leads. B wins. A has a strong ad but a weak page (CVR under 10%), so fix the page. B has a strong page but weak ad (CTR 1.5%, Average), so fix creative or targeting.",
+    "hint": "Compute leads for each team, then match each weak stage to its fix.",
+    "o": [
+      "B gets 450 vs 320. A should fix the page, B should fix the ad or targeting",
+      "A gets more because its CTR is higher. B should fix the page",
+      "B gets 450 vs 320. B should fix the page, A should fix the ad",
+      "Both get 320 leads. Both should fix the page"
+    ],
+    "a": 0
+  },
+  {
+    "id": "cvr-impressions-needed",
+    "concept": "cvr",
+    "type": "number",
+    "q": "You want 500 leads. Your page converts 25% of clicks and your ad has a 4% CTR. How many impressions do you need?",
+    "cite": "W13S25 p11, p13",
+    "why": "Work backward: clicks = 500 / 0.25 = 2,000. Impressions = 2,000 / 0.04 = 50,000.",
+    "hint": "Reverse the funnel: leads to clicks (divide by CVR), clicks to impressions (divide by CTR).",
+    "answer": 50000,
+    "tolerance": 0.01,
+    "unit": "impressions",
+    "givens": "Goal 500 leads, 25% CVR, 4% CTR"
+  }
+]

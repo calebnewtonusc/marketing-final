@@ -3,73 +3,49 @@
     "beats": [
       {
         "h": "Audience means who sees the ad",
-        "t": "<b>Audience</b> = who sees your ad. Meta (Facebook's parent company) shows it to the group you pick.",
+        "t": "<b>Audience</b> = the group Meta shows your ad to. YOU pick it.",
         "fig": "audiences",
         "cite": "W11S22 p21-22"
       },
       {
         "h": "Core: choose traits",
-        "t": "A <b>Core Audience</b> uses filters u choose: location, age, interests, behavior. Core = Choose. Good for early testing with no customer data.",
+        "t": "<b>Core</b> = you CHOOSE the traits: location, age, interests, behavior. Best when you have no customer data.",
         "fig": "audiences",
         "cite": "W11S22 p22"
       },
       {
         "h": "Custom: use your own people",
-        "t": "A <b>Custom Audience</b> is built from YOUR data: email subscribers, website visitors, people who engaged with your posts. Custom = people u already have.",
-        "fig": "audiences",
-        "cite": "W11S22 p23"
-      },
-      {
-        "h": "What Custom lets you do",
-        "t": "<b>Retarget</b> = show another ad to someone who already interacted. Custom can also exclude existing customers or give Lookalikes a starting list.",
+        "t": "<b>Custom</b> = YOUR data: email list, site visitors, post engagers. Retarget them, or exclude existing customers.",
         "fig": "audiences",
         "cite": "W11S22 p23"
       },
       {
         "h": "Lookalike: reach new similar people",
-        "t": "<b>Lookalike</b> = Meta finds new people who look like your customers. Your Custom list is the <b>seed</b>, the starting list. Start with 1 to 2%.",
+        "t": "<b>Lookalike</b> = Meta finds NEW people like your customers. Seed = your Custom list. Start at 1 to 2%.",
         "fig": "audiences",
         "cite": "W11S22 p24"
       },
       {
-        "h": "Translate a persona into filters",
-        "t": "Practice: urban cyclist, compact storage. Pick their location, cycling interests, and behavior. Don't show it to everyone.",
-        "fig": "persona",
-        "cite": "W11S22 p22, p44"
+        "h": "Lookalike size trades precision for reach",
+        "t": "Lookalike size runs 1 to 10%. 1% = closest twins, most accurate. 10% = more reach, less accurate.",
+        "fig": "audienceSize",
+        "cite": "W11S22 p24"
       },
       {
         "h": "Not huge, not tiny",
-        "t": "Goldilocks size: about 500,000 to 3,000,000 people (Swain). Too broad wastes spend. Too specific may not leave Meta's learning phase.",
+        "t": "Aim for 500,000 to 3,000,000 people. Too broad wastes spend. Too tiny may not exit learning, and niche raises CPM.",
         "fig": "audienceSize",
         "cite": "W11S22 p42, p44"
       },
       {
         "h": "Layer interests with purpose",
-        "t": "Swain: layer two or three interests that naturally overlap. Ten or more? <b>AND</b> logic shrinks your reach too far.",
+        "t": "Layer 2 to 3 overlapping interests. Stack 10+ and AND logic shrinks reach too far. Keep age and location essential only.",
         "fig": "audienceSize",
         "cite": "W11S22 p44"
-      },
-      {
-        "h": "Use location for a real reason",
-        "t": "Anchor with essential age, location, or language. Pick places the product serves. On a small budget, Swain says go focused, not global.",
-        "fig": "persona",
-        "cite": "W11S22 p44"
-      },
-      {
-        "h": "Lookalike size trades precision for reach",
-        "t": "Lookalike range is 1 to 10%. Think twins: 1% is the closest twin (most accurate), 10% is distant cousins (more reach). Broaden later.",
-        "fig": "audienceSize",
-        "cite": "W11S22 p24"
-      },
-      {
-        "h": "Compare two targeting plans",
-        "t": "Practice: cycling app = relevant cities plus cycling interests. Worldwide everyone wastes spend. Too many unrelated restrictions make delivery too narrow.",
-        "fig": "audienceSize",
-        "cite": "W11S22 p22, p42, p44"
       },
       {
         "h": "Choose based on your goal",
-        "t": "Quick map: no data = Core. Reach your subscribers again = Custom. New people like a good customer list = Lookalike. Exclude converted users when seeking new ones.",
+        "t": "No data = Core. Re-reach your list = Custom. New people like buyers = Lookalike. Exclude converted users from prospecting.",
         "fig": "audiences",
         "cite": "W11S22 p22-24, p44"
       }
@@ -86,69 +62,51 @@
     "beats": [
       {
         "h": "Traffic means visitors",
-        "t": "<b>Traffic</b> = people arriving at your landing page. Zero budget means relevant visitors without buying ads.",
+        "t": "<b>Traffic</b> = visitors to your landing page. Zero budget = relevant visitors without paying for ads.",
         "fig": "zeroBudget",
         "cite": "W12S24 p18-19"
       },
       {
         "h": "Create something useful",
-        "t": "<b>Content marketing</b> = useful articles or videos. <b>Organic social</b> = unpaid posts. Add a relevant link so interested people can visit.",
-        "fig": "zeroBudget",
-        "cite": "W12S24 p19"
-      },
-      {
-        "h": "Go where your people are",
-        "t": "Join relevant communities and add useful insights. Work with relevant creators, but to stay zero budget, no paid promotion.",
+        "t": "<b>Content marketing</b> = useful articles or videos. <b>Organic social</b> = unpaid posts. In communities, add value first, link when relevant.",
         "fig": "zeroBudget",
         "cite": "W12S24 p19"
       },
       {
         "h": "Dream 100: locate attention",
-        "t": "List who already has your target customers' attention: people, brands, communities. That list is your <b>Dream 100</b>, your dream partners.",
+        "t": "<b>Dream 100</b> = list of 100 people, brands, or communities that already hold your customers' attention.",
         "fig": "zeroBudget",
         "cite": "W12S24 p20"
       },
       {
         "h": "Build the relationship first",
-        "t": "Dig your well before you're thirsty. Engage, comment, and add value first, then ask someone to share your product.",
+        "t": "Dig your well before you're thirsty. Engage, comment, add value FIRST. Ask later.",
         "fig": "zeroBudget",
         "cite": "W12S24 p20"
       },
       {
         "h": "Invite instead of pitching",
-        "t": "The <b>Trojan Horse</b> method: invite a creator into YOUR content, like an interview. They walk in as your guest and may share it with their audience.",
+        "t": "<b>Trojan Horse</b> = invite them into YOUR content, like an interview. They're a guest, so they share it.",
+        "fig": "zeroBudget",
+        "cite": "W12S24 p20"
+      },
+      {
+        "h": "Choose relevant, accessible creators",
+        "t": "Target <b>micro-influencers</b>: 10,000 to 50,000 engaged followers. Accessible and relevant beats famous.",
         "fig": "zeroBudget",
         "cite": "W12S24 p20"
       },
       {
         "h": "Know which source worked",
-        "t": "Give each source its own tracked link. <b>Bitly</b> counts link clicks. <b>UTM</b> tags label where a visitor came from. Bitly counts, UTM labels.",
+        "t": "One tracked link per source. <b>Bitly</b> counts clicks. <b>UTM</b> tags label where visitors came from.",
         "fig": "zeroBudget",
         "cite": "W13S25 p15"
       },
       {
-        "h": "Choose relevant, accessible creators",
-        "t": "Aim for <b>micro-influencers</b>: 10,000 to 50,000 engaged followers (Swain). Skip unrealistic celebrities. Relevance and an existing relationship matter.",
-        "fig": "zeroBudget",
-        "cite": "W12S24 p20"
-      },
-      {
         "h": "Follow a real source example",
-        "t": "Real case: ClarityBridge, zero ad spend, 149 link clicks, 42 leads. Relevant free visitors can complete the page's action.",
+        "t": "ClarityBridge: zero ad spend, 149 link clicks, 42 leads. Free traffic still converts if it's relevant.",
         "fig": "zeroBudget",
         "cite": "W12S24 p24"
-      },
-      {
-        "h": "Make the ask fit the relationship",
-        "t": "Practice: give cycling tips first, then invite a bike creator to a repair interview. Share that feature and label its link with its source.",
-        "fig": "zeroBudget",
-        "cite": "W12S24 p19-20; W13S25 p15"
-      },
-      {
-        "h": "A useful experiment",
-        "t": "Practice: share a repair guide in a cycling community and interview a bike creator. Track each link. Count genuine email signups.",
-        "fig": "zeroBudget",
-        "cite": "W12S24 p19-20; W13S25 p13, p15"
       }
     ],
     "traps": [],
@@ -163,69 +121,51 @@
     "beats": [
       {
         "h": "First count ad appearances",
-        "t": "An <b>impression</b> = one time your ad appears. One person can make several, so impressions are not necessarily unique people.",
+        "t": "An <b>impression</b> = one time your ad appears. One person can cause several.",
         "fig": "ctrCalc",
         "cite": "W13S25 p11"
       },
       {
         "h": "Now count clicks",
-        "t": "A click = someone opens your link. <b>CTR</b> (click-through rate) = clicks as a percentage of impressions. It measures interest.",
+        "t": "A click = someone opens your link. <b>CTR</b> = clicks as a % of impressions. It measures INTEREST.",
         "fig": "ctrCalc",
         "cite": "W13S25 p11; W11S22 p27"
       },
       {
         "h": "Divide, then percent",
-        "t": "CTR = clicks divided by impressions, times 100. Clicks on top, impressions on the bottom. Practice: 20 clicks / 1,000 impressions = 0.02, times 100 = 2%.",
-        "fig": "ctrCalc",
-        "cite": "W13S25 p11"
-      },
-      {
-        "h": "Keep the denominator straight",
-        "t": "The bottom of CTR is everyone who SAW the ad. Use impressions, not emails and not only the people who clicked.",
+        "t": "CTR = clicks / impressions x 100. Bottom = everyone who SAW it. 20 / 1,000 = 0.02 = 2%.",
         "fig": "ctrCalc",
         "cite": "W13S25 p11"
       },
       {
         "h": "Swain's CTR tiers",
-        "t": "Count down 3-2-1. Excellent: 3% or higher. High: 2 to 2.9%. Average: 1 to 1.9%. Needs revision: below 1%.",
+        "t": "CTR tiers: 3%+ Excellent. 2 to 2.9% High. 1 to 1.9% Average. Under 1% Needs revision.",
         "fig": "ctrCalc",
         "cite": "W13S25 p12"
       },
       {
         "h": "What to change",
-        "t": "Low CTR means the message or targeting is off. Test a new image, headline, or audience. A click is curiosity, not a signup.",
+        "t": "Low CTR = message or targeting is off. Test a new image, headline, or audience. A click is curiosity, not a signup.",
         "fig": "fbAd",
         "cite": "W11S22 p27; W13S25 p12"
-      },
-      {
-        "h": "Work the fraction before the percentage",
-        "t": "Practice: 45 clicks from 3,000 impressions. 45 divided by 3,000 = 0.015. That decimal is not the percentage yet.",
-        "fig": "ctrCalc",
-        "cite": "W13S25 p11"
-      },
-      {
-        "h": "Now convert and benchmark",
-        "t": "Multiply 0.015 by 100 = 1.5%. Swain calls that Average. At 2% it becomes High, at 3% Excellent.",
-        "fig": "ctrCalc",
-        "cite": "W13S25 p11-12"
-      },
-      {
-        "h": "Check the message before spending more",
-        "t": "Practice: irrelevant image, few clicks. Test a clearer image or more relevant audience, then compare the new CTR to the baseline.",
-        "fig": "fbAd",
-        "cite": "W11S22 p27; W13S25 p12"
-      },
-      {
-        "h": "Set targets before the experiment",
-        "t": "Set CTR and CVR targets before launching. Then u have a standard for reading results, instead of calling every one a win.",
-        "fig": "ctrCalc",
-        "cite": "W11S22 p25"
       },
       {
         "h": "Read the next step too",
-        "t": "High CTR but low page conversion = people click, then don't act. Clicks but no signups points to the page or offer (Swain), not the ad.",
+        "t": "High CTR but few signups = the ad works and the page or offer doesn't.",
         "fig": "ctrCalc",
         "cite": "W13S25 p16"
+      },
+      {
+        "h": "Spend to impressions",
+        "t": "<b>CPM</b> = cost per 1,000 impressions. Impressions = spend / CPM x 1,000. $2,000 at $25 CPM = 80,000.",
+        "fig": "adMath",
+        "cite": "W13S25 p11"
+      },
+      {
+        "h": "Impressions to clicks",
+        "t": "Clicks = impressions x CTR. 80,000 x 4% = 3,200 clicks. Flip it: CTR = clicks / impressions.",
+        "fig": "adMath",
+        "cite": "W13S25 p11"
       }
     ],
     "traps": [],
@@ -240,69 +180,51 @@
     "beats": [
       {
         "h": "A visit is not yet an action",
-        "t": "A <b>conversion</b> = the action your page asks for. In Swain's class test, it's an authentic email signup, also called a lead.",
+        "t": "A <b>conversion</b> = the action your page asks for. Here: an authentic email signup, also called a lead.",
         "fig": "cvrCalc",
         "cite": "W13S25 p13"
       },
       {
         "h": "Now measure intent",
-        "t": "<b>CVR</b> (conversion rate) = email signups divided by clicks, times 100. It's the share of page visitors who act. CTR grades the ad, CVR grades the page.",
+        "t": "<b>CVR</b> = signups / clicks x 100. Bottom = clicks (visits), NOT impressions. CTR grades the ad, CVR grades the page. 30 / 120 = 25%.",
         "fig": "cvrCalc",
         "cite": "W13S25 p13; W11S22 p27"
       },
       {
-        "h": "Calculate step by step",
-        "t": "Practice: 30 emails from 120 visits. 30 divided by 120 = 0.25. Times 100 = 25% CVR.",
-        "fig": "cvrCalc",
-        "cite": "W13S25 p13"
-      },
-      {
-        "h": "Why these counts?",
-        "t": "Bottom = visits from clicked links. Top = genuine completed actions. Don't divide by ad impressions or count likes as emails.",
-        "fig": "cvrCalc",
-        "cite": "W13S25 p13"
-      },
-      {
         "h": "Swain's CVR tiers",
-        "t": "CVR tiers: 20 to 40%+ is High, validated. 11 to 19% is Medium, promising. 0 to 10% needs revision. 20% is the validation line.",
+        "t": "CVR tiers: 20 to 40%+ High, validated. 11 to 19% Medium, promising. 0 to 10% needs revision. 20% = the validation line.",
         "fig": "cvrCalc",
         "cite": "W13S25 p14"
       },
       {
         "h": "What a weak result means",
-        "t": "High CTR but CVR below 10%: the ad draws interest, but the page or offer is weak. Fix that step.",
+        "t": "High CTR + CVR under 10%: ad is fine, page or offer is weak. Fix the page.",
         "fig": "cvrCalc",
         "cite": "W13S25 p16"
       },
       {
         "h": "What a strong page means",
-        "t": "CVR above 20% but low CTR: the page works for visitors. Fix the ad's creative or targeting.",
+        "t": "CVR over 20% + low CTR: page is good, creative or targeting is off. Fix the ad.",
         "fig": "cvrCalc",
         "cite": "W13S25 p16"
       },
       {
         "h": "Calculate Swain's real case",
-        "t": "ClarityBridge: 42 leads from 149 link clicks. 42 divided by 149 is about 0.2819. Times 100 = 28.19% CVR.",
+        "t": "ClarityBridge: 42 leads / 149 clicks = 28.19%. Above 20% = High, validated.",
         "fig": "cvrCalc",
         "cite": "W12S24 p24; W13S25 p13"
       },
       {
-        "h": "Benchmark that case",
-        "t": "28.19% beats Swain's 20% threshold, so his class framework calls it High and validated. That doesn't guarantee the whole business succeeds.",
-        "fig": "cvrCalc",
-        "cite": "W12S24 p24; W13S25 p14"
+        "h": "Chain the funnel",
+        "t": "Spend / CPM x 1,000 = impressions. x CTR = clicks. x CVR = leads. Spend / leads = cost per lead.",
+        "fig": "adMath",
+        "cite": "W13S25 p11-13"
       },
       {
-        "h": "Follow the measurement chain",
-        "t": "Track visits by source, then count authentic emails from that traffic. If either count is shaky, the percentage can't support a conclusion.",
-        "fig": "cvrCalc",
-        "cite": "W13S25 p13, p15"
-      },
-      {
-        "h": "Keep the claim precise",
-        "t": "These are Swain's class benchmarks, not a promise of business success. Use authentic traffic and count carefully.",
-        "fig": "cvrCalc",
-        "cite": "W13S25 p13-15"
+        "h": "Worked funnel example",
+        "t": "$2,000 at $25 CPM, 4% CTR, 25% CVR: 80,000 impressions, 3,200 clicks, 800 leads, $2.50 per lead.",
+        "fig": "adMath",
+        "cite": "W13S25 p11-13"
       }
     ],
     "traps": [],

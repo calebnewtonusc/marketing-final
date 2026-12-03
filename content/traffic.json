@@ -114,48 +114,48 @@
     ],
     "drills": [
       {
-        "q": "A brand has no visitors or customer list. It wants to test a persona using selected traits. Which audience?",
+        "q": "A brand has 2,000 email subscribers. It wants an ad shown ONLY to strangers who resemble its best buyers. Which setup?",
         "o": [
-          "Core",
-          "Custom",
-          "Lookalike",
-          "A list of repeat buyers"
+          "Lookalike at 1 to 2% seeded from buyers, with the existing list excluded",
+          "Custom audience of the 2,000 subscribers",
+          "Core audience with 12 stacked interests",
+          "Lookalike at 10% with no seed list"
         ],
         "a": 0,
-        "e": "Core can be defined without a customer seed (W11S22 p22)."
+        "e": "Lookalike finds NEW people from a Custom seed. Start 1 to 2% for accuracy, and Custom can exclude existing customers (W11S22 p23-24, p44)."
       },
       {
-        "q": "You want another ad shown specifically to existing email subscribers. Which audience?",
+        "q": "Ads Manager shows an estimated audience of 25,000 after the team added 11 interests. What is the best fix?",
         "o": [
-          "Custom",
-          "Core",
-          "Lookalike",
-          "Global targeting"
+          "Cut to 2 to 3 overlapping interests and aim for roughly 500,000 to 3,000,000",
+          "Add more interests to be more relevant",
+          "Do nothing, since small audiences lower CPM",
+          "Go global to fix the size"
         ],
         "a": 0,
-        "e": "Custom matches your own existing interaction data (W11S22 p23)."
+        "e": "Stacking 10+ interests is AND logic and shrinks reach too far. A tiny audience may not exit learning (W11S22 p42, p44)."
       },
       {
-        "q": "You want NEW people resembling your best customer list. Which audience?",
+        "q": "Which statement correctly separates Custom from Lookalike?",
         "o": [
-          "Lookalike",
-          "Custom alone",
-          "Core defined only by country",
-          "Only existing subscribers"
+          "Custom uses people who already interacted with you; Lookalike finds new people resembling a seed",
+          "Custom finds strangers; Lookalike reuses your email list",
+          "Both only reuse people already in your data",
+          "Custom needs no data; Lookalike needs a pixel"
         ],
         "a": 0,
-        "e": "Lookalike uses a Custom seed to find similar new people (W11S22 p24)."
+        "e": "Custom = your own data. Lookalike = new similar people built from a Custom seed (W11S22 p23-24)."
       },
       {
-        "q": "An audience is so tiny that delivery struggles. What warning matches Swain's slide?",
+        "q": "A Core test: $900 at $30 CPM, 3% CTR, 20% CVR. How many leads?",
         "o": [
-          "Too specific may not exit the learning phase",
-          "Too specific always guarantees conversion",
-          "Broader is always better",
-          "Custom data cannot be used"
+          "180",
+          "540",
+          "27",
+          "900"
         ],
         "a": 0,
-        "e": "Aim for the Defined zone; too specific may not exit learning (W11S22 p44)."
+        "e": "900 / 30 x 1,000 = 30,000 impressions; x 3% = 900 clicks; x 20% = 180 leads (W13S25 p11-13)."
       }
     ],
     "cards": [],
@@ -266,37 +266,48 @@
     ],
     "drills": [
       {
-        "q": "Which plan qualifies as zero-budget traffic?",
+        "q": "Link A: 100 clicks, 18 emails. Link B: 140 clicks, 30 emails. Which statement is right?",
         "o": [
-          "Share a useful guide in a relevant community",
-          "Buy a boosted Instagram post",
-          "Pay a creator to share the link",
-          "Purchase display ads"
+          "B is about 21.4%, above the 20% line. A is 18%, Medium",
+          "A is higher because it has fewer clicks",
+          "Both are High and validated",
+          "B has more emails, so its CVR must be lower"
         ],
         "a": 0,
-        "e": "Unpaid useful content and community engagement can bring traffic; purchased promotion costs money (W12S24 p19)."
+        "e": "A = 18/100 = 18% (Medium). B = 30/140 = 21.4%, above the 20% validation line (W13S25 p13-14)."
       },
       {
-        "q": "What comes before the ask in Dream 100?",
+        "q": "A founder DMs a creator on day one: 'share my link.' What does the Dream 100 say they skipped?",
         "o": [
-          "Engage and add value to the relationship",
-          "Send the same sales pitch to everyone",
-          "Buy an email list",
-          "Choose the largest celebrity"
+          "Engaging and adding value first, then inviting the creator into your content (Trojan Horse)",
+          "Buying ads to warm them up",
+          "Picking a celebrity instead",
+          "Putting UTM tags in the DM"
         ],
         "a": 0,
-        "e": "Build relationships first: dig the well before you are thirsty (W12S24 p20)."
+        "e": "Dig your well before you're thirsty, then use the Trojan Horse invitation instead of a cold pitch (W12S24 p20)."
       },
       {
-        "q": "Your link appears in three communities. What helps identify which source brought visitors?",
+        "q": "Why target a 25,000-follower niche creator over a 2M celebrity on zero budget?",
         "o": [
-          "A distinct tracked link per source",
-          "One shared untracked link",
-          "Counting only likes",
-          "Asking only the team"
+          "Micro-influencers (10k to 50k engaged) are accessible and relevant to your niche",
+          "Celebrities cannot post links",
+          "Micro-influencers are always free",
+          "Follower count does not matter at all"
         ],
         "a": 0,
-        "e": "Separate Bitly links or source-tagged UTM links allow comparison (W13S25 p15)."
+        "e": "Swain: celebrities are unrealistic for startups; target accessible, relevant micro-influencers (W12S24 p20)."
+      },
+      {
+        "q": "One identical link is posted on 4 channels and gets 200 clicks. How do you learn which channel worked?",
+        "o": [
+          "Use a separate Bitly or UTM-tagged link per source and compare",
+          "Divide 200 by 4",
+          "Check which post has the most likes",
+          "Use only one channel next time"
+        ],
+        "a": 0,
+        "e": "Bitly counts clicks per link; UTM tags label the source. One shared link hides which source worked (W13S25 p15)."
       }
     ],
     "cards": [],
@@ -403,37 +414,48 @@
     ],
     "drills": [
       {
-        "q": "An ad records 4,000 impressions and 60 clicks. CTR and tier?",
+        "q": "$2,000 at $25 CPM with 4% CTR. How many clicks?",
         "o": [
-          "1.5%, Average",
-          "15%, Excellent",
-          "0.15%, Needs Revision",
-          "6%, Excellent"
+          "3,200",
+          "320",
+          "80,000",
+          "2,000"
         ],
         "a": 0,
-        "e": "60 / 4,000 x 100 = 1.5%, in the Average tier (W13S25 p11-12)."
+        "e": "2,000 / 25 x 1,000 = 80,000 impressions; x 4% = 3,200 clicks (W13S25 p11)."
       },
       {
-        "q": "Your CTR is 0.6%. Which is the most direct next test?",
+        "q": "An ad has 5,000 impressions and 95 clicks. CTR and tier?",
         "o": [
-          "New image, headline, or audience",
-          "Only the thank-you page",
-          "More email fields after signup",
-          "Assume the product is validated"
+          "1.9%, Average",
+          "1.9%, High",
+          "19%, Excellent",
+          "0.19%, Needs revision"
         ],
         "a": 0,
-        "e": "Under 1% suggests weak message or targeting; test those variables (W11S22 p27)."
+        "e": "95 / 5,000 = 1.9%, still in the 1 to 1.9% Average tier, just under High (W13S25 p11-12)."
       },
       {
-        "q": "A report shows 2,000 impressions, 40 clicks, and 10 emails. Which counts belong in CTR?",
+        "q": "CTR is 0.8% and CVR is 28%. What is the next move?",
         "o": [
-          "40 / 2,000 x 100",
-          "10 / 40 x 100",
-          "10 / 2,000 x 100",
-          "2,000 / 40 x 100"
+          "Test new creative or audience; the page is working",
+          "Redesign the landing page",
+          "Raise CVR benchmarks",
+          "Celebrate: the funnel is validated"
         ],
         "a": 0,
-        "e": "CTR uses clicks over impressions. Emails belong in the later conversion calculation (W13S25 p11, p13)."
+        "e": "CTR under 1% needs revision; CVR over 20% means the page converts. Fix the ad (W13S25 p12, p16)."
+      },
+      {
+        "q": "With 40,000 impressions, minimum clicks to hit Excellent CTR?",
+        "o": [
+          "1,200",
+          "400",
+          "800",
+          "1,600"
+        ],
+        "a": 0,
+        "e": "Excellent is 3% or more: 40,000 x 0.03 = 1,200 (W13S25 p12)."
       }
     ],
     "cards": [],
@@ -539,48 +561,48 @@
     ],
     "drills": [
       {
-        "q": "A page receives 200 visits and 50 genuine email signups. CVR and tier?",
+        "q": "80,000 impressions, 3,200 clicks, 800 leads. CTR and CVR with tiers?",
         "o": [
-          "25%, High",
-          "4%, Needs Revision",
-          "50%, Medium",
-          "0.25%, Needs Revision"
+          "CTR 4% Excellent; CVR 25% High",
+          "CTR 1% Average; CVR 4% Needs revision",
+          "CTR 25% Excellent; CVR 4% High",
+          "CTR 4% Excellent; CVR 1% Needs revision"
         ],
         "a": 0,
-        "e": "50 / 200 x 100 = 25%, above Swain's 20% threshold (W13S25 p13-14)."
+        "e": "CTR = 3,200/80,000 = 4%. CVR = 800/3,200 = 25%, above the 20% line (W13S25 p11-14)."
       },
       {
-        "q": "CTR is 4%, but CVR is 5%. What should you investigate first?",
+        "q": "CTR is 3.4% and CVR is 7%. Which stage do you fix?",
         "o": [
-          "Landing page or offer",
-          "Only the ad headline",
-          "Only ad impressions",
-          "Whether 4% CTR is below average"
+          "The landing page or offer",
+          "The ad creative",
+          "The CPM",
+          "Nothing, both are above target"
         ],
         "a": 0,
-        "e": "The ad attracts interest; the low CVR points to the page or value proposition (W13S25 p16)."
+        "e": "Excellent CTR with CVR in the 0 to 10% tier points to the page or value prop (W13S25 p16)."
       },
       {
-        "q": "CTR is 0.5%, but CVR is 30%. What fits Swain's diagnosis?",
+        "q": "500 clicks, 95 emails. What do you conclude?",
         "o": [
-          "Improve creative or targeting; the page converts",
-          "Rebuild the page first",
-          "Count likes as conversions",
-          "The two rates mean the same thing"
+          "19%, Medium: promising but under the 20% validation line",
+          "19%, High and validated",
+          "9.5%, Needs revision",
+          "95%, High"
         ],
         "a": 0,
-        "e": "High CVR with low CTR means the page works but creative targeting is off (W13S25 p16)."
+        "e": "95 / 500 = 19%, in the 11 to 19% Medium tier. 20% is the validation threshold (W13S25 p13-14)."
       },
       {
-        "q": "A page gets 400 visits and 60 emails. What does its CVR indicate?",
+        "q": "$1,500 at $25 CPM, 2.5% CTR, 20% CVR. Cost per lead?",
         "o": [
-          "15%, promising but not validated",
-          "15%, High and validated",
-          "6%, needs revision",
-          "60%, High"
+          "$5.00",
+          "$25.00",
+          "$0.50",
+          "$1.00"
         ],
         "a": 0,
-        "e": "60 / 400 x 100 = 15%, in the Medium 11 to 19% tier (W13S25 p13-14)."
+        "e": "60,000 impressions; 1,500 clicks; 300 leads; $1,500 / 300 = $5 (W13S25 p11-13)."
       }
     ],
     "cards": [],
