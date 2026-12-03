@@ -2,7 +2,7 @@
 
 The revised18 concepts in W14S27 define scope. The required path must teach every assessed prerequisite before using it. Optional explanations provide reference, not missing instruction.
 
-The accepted implementation plan is openspec/changes/stronger-final-learning/design.md, including its independent-challenge owning contract. It supersedes earlier slideshow, writing, new-storage-key and repeated-identical-question plans.
+The accepted implementation plan is openspec/changes/archive/2026-12-02-stronger-final-learning/design.md, including its independent-challenge owning contract. It supersedes earlier slideshow, writing, new-storage-key and repeated-identical-question plans.
 
 No prose writing or self-grading. Use objective construction, scene-dependent discrimination, picture targets, ordering, component sets and numeric pipelines. Necessary definitions and worked reasoning precede faded applications. Topic length follows its prerequisites and confusions, not a shared stage quota. Every required stage must add a prerequisite, resolve a named confusion or require a new application.
 

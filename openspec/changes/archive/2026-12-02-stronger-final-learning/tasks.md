@@ -22,4 +22,4 @@
 - [x] 4.1 Build/static assertions and objective source/key review pass.
 - [x] 4.2 Chromium/WebKit actual studios, transfer, review, legacy migration and saving checks pass.
 - [x] 4.3 Independent reviewers inspected repaired result with no remaining critical findings; native preflight was run and remains incomplete (receipt tracking), not represented as approval.
-- [ ] 4.4 Push named files, verify Railway exact bytes and live phone/laptop flows; archive spec.
+- [x] 4.4 Push named files, verify Railway exact bytes and live phone/laptop flows; archive spec.
