@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ACAD 185: Funnel math</title>
+    <style>
+      body {
+        margin: 0;
+        background: #0e0d0c;
+        color: #f1ece4;
+        font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 26px 18px 80px;
+      }
+      h1 {
+        font-size: 22px;
+        margin: 0 0 4px;
+      }
+      .meta {
+        color: #a59d92;
+        font-size: 15px;
+        margin-bottom: 18px;
+      }
+      .funnel {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        margin: 14px 0 18px;
+      }
+      .box {
+        border: 1px solid #ffffff2a;
+        border-radius: 10px;
+        padding: 10px;
+        text-align: center;
+        min-height: 64px;
+      }
+      .box b {
+        display: block;
+        font-size: 13px;
+        color: #a59d92;
+        font-weight: 600;
+        margin-bottom: 6px;
+      }
+      .box span {
+        font-size: 19px;
+        font-weight: 700;
+      }
+      .box.on {
+        border-color: #f4b24a;
+        background: #f4b24a14;
+      }
+      .given {
+        font-size: 17px;
+        line-height: 1.5;
+        background: #ffffff08;
+        border-radius: 10px;
+        padding: 12px 14px;
+      }
+      .step {
+        font-size: 19px;
+        font-weight: 700;
+        margin: 20px 0 6px;
+      }
+      .formula {
+        color: #e4d5b9;
+        font-size: 16px;
+        margin: 4px 0 10px;
+      }
+      input {
+        font: inherit;
+        font-size: 18px;
+        background: #253139;
+        color: #fff;
+        border: 1px solid #ffffff45;
+        padding: 9px;
+        border-radius: 8px;
+        width: 220px;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+      }
+      .go {
+        padding: 10px 18px;
+        background: #f4b24a;
+        color: #211805;
+        border: 0;
+        border-radius: 9px;
+        font-weight: 700;
+        margin-left: 8px;
+      }
+      .opt {
+        display: inline-block;
+        margin: 6px 8px 0 0;
+        padding: 10px 14px;
+        border: 1px solid #ffffff35;
+        border-radius: 9px;
+        background: #ffffff08;
+        color: inherit;
+      }
+      .fb {
+        margin: 12px 0;
+        padding: 12px;
+        border-radius: 9px;
+        line-height: 1.5;
+      }
+      .ok {
+        border: 1px solid #7bd88f;
+      }
+      .no {
+        border: 1px solid #ff7a66;
+      }
+      .help {
+        background: none;
+        border: 0;
+        color: #c9c2b9;
+        text-decoration: underline;
+        margin-top: 10px;
+        padding: 0;
+      }
+      a {
+        color: #a59d92;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="app"></main>
+    <script>
+      // Funnel math drill. First two problems show every formula (teach), then formulas fade (recall).
+      const KEY = "acad185-math-v1";
+      let S = JSON.parse(localStorage.getItem(KEY) || '{"done":0,"clean":0}');
+      const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+      const pick = (a) => a[Math.floor(Math.random() * a.length)];
+      const fmt = (n) =>
+        Number(n).toLocaleString("en-US", { maximumFractionDigits: 2 });
+      const ctrTier = (r) =>
+        r >= 3
+          ? "Excellent"
+          : r >= 2
+            ? "High"
+            : r >= 1
+              ? "Average"
+              : "Needs revision";
+      const cvrTier = (r) =>
+        r >= 20
+          ? "High: validated"
+          : r >= 11
+            ? "Medium: promising"
+            : "Needs revision";
+
+      function forward() {
+        for (;;) {
+          const spend = pick([1000, 1500, 2000, 3000, 4000, 5000, 6000]),
+            cpm = pick([10, 20, 25]);
+          const ctr = pick([0.5, 1, 1.5, 2, 2.5, 3, 4]),
+            cvr = pick([5, 8, 10, 15, 20, 25, 30]);
+          const imps = (spend / cpm) * 1000,
+            clicks = (imps * ctr) / 100,
+            leads = (clicks * cvr) / 100;
+          if (
+            !Number.isInteger(clicks) ||
+            !Number.isInteger(leads) ||
+            leads < 1
+          )
+            continue;
+          return {
+            given: `You spend <b>$${fmt(spend)}</b> on Facebook ads at a <b>$${cpm} CPM</b>. The ad gets a <b>${ctr}% CTR</b> and the landing page converts <b>${cvr}%</b> of clicks into email leads.`,
+            steps: [
+              {
+                box: 0,
+                q: "How many impressions?",
+                f: "Impressions = spend ÷ CPM × 1,000 (CPM = cost per 1,000 views)",
+                a: imps,
+                show: `$${fmt(spend)} ÷ ${cpm} × 1,000 = ${fmt(imps)}`,
+              },
+              {
+                box: 1,
+                q: "How many clicks?",
+                f: "Clicks = impressions × CTR",
+                a: clicks,
+                show: `${fmt(imps)} × ${ctr}% = ${fmt(clicks)}`,
+              },
+              {
+                q: `Which CTR tier is ${ctr}%?`,
+                f: "3%+ Excellent, 2 to 2.9% High, 1 to 1.9% Average, under 1% Needs revision (W13S25)",
+                opts: ["Excellent", "High", "Average", "Needs revision"],
+                a: ctrTier(ctr),
+                show: `${ctr}% is ${ctrTier(ctr)}`,
+              },
+              {
+                box: 2,
+                q: "How many leads?",
+                f: "Leads = clicks × CVR",
+                a: leads,
+                show: `${fmt(clicks)} × ${cvr}% = ${fmt(leads)}`,
+              },
+              {
+                q: `Which CVR tier is ${cvr}%?`,
+                f: "20%+ High: validated, 11 to 19% Medium: promising, 0 to 10% Needs revision (W13S25)",
+                opts: [
+                  "High: validated",
+                  "Medium: promising",
+                  "Needs revision",
+                ],
+                a: cvrTier(cvr),
+                show: `${cvr}% is ${cvrTier(cvr)}`,
+              },
+              {
+                box: 3,
+                q: "Cost per lead, in dollars?",
+                f: "Cost per lead = spend ÷ leads",
+                a: Math.round((spend / leads) * 100) / 100,
+                show: `$${fmt(spend)} ÷ ${fmt(leads)} = $${fmt(spend / leads)}`,
+              },
+            ],
+          };
+        }
+      }
+      function reverse() {
+        for (;;) {
+          const imps = pick([2000, 4000, 5000, 8000, 10000, 20000]),
+            ctr = pick([0.5, 1, 1.5, 2, 2.5, 3, 4]),
+            cvr = pick([5, 8, 10, 15, 20, 25, 30]);
+          const clicks = (imps * ctr) / 100,
+            leads = (clicks * cvr) / 100;
+          if (
+            !Number.isInteger(clicks) ||
+            !Number.isInteger(leads) ||
+            leads < 1
+          )
+            continue;
+          return {
+            given: `An ad was shown <b>${fmt(imps)}</b> times and got <b>${fmt(clicks)}</b> clicks. The landing page collected <b>${fmt(leads)}</b> authentic emails.`,
+            steps: [
+              {
+                box: 1,
+                q: "What is the CTR, in %?",
+                f: "CTR = clicks ÷ impressions × 100",
+                a: ctr,
+                show: `${fmt(clicks)} ÷ ${fmt(imps)} × 100 = ${ctr}%`,
+              },
+              {
+                q: `Which CTR tier is ${ctr}%?`,
+                f: "3%+ Excellent, 2 to 2.9% High, 1 to 1.9% Average, under 1% Needs revision",
+                opts: ["Excellent", "High", "Average", "Needs revision"],
+                a: ctrTier(ctr),
+                show: `${ctr}% is ${ctrTier(ctr)}`,
+              },
+              {
+                box: 2,
+                q: "What is the CVR, in %?",
+                f: "CVR = conversions (emails) ÷ clicks × 100",
+                a: cvr,
+                show: `${fmt(leads)} ÷ ${fmt(clicks)} × 100 = ${cvr}%`,
+              },
+              {
+                q: `Which CVR tier is ${cvr}%?`,
+                f: "20%+ High: validated, 11 to 19% Medium, 0 to 10% Needs revision",
+                opts: [
+                  "High: validated",
+                  "Medium: promising",
+                  "Needs revision",
+                ],
+                a: cvrTier(cvr),
+                show: `${cvr}% is ${cvrTier(cvr)}`,
+              },
+              {
+                q: "What should the team fix first?",
+                f: "Low CTR = fix the ad message or targeting. CTR fine but low CVR = fix the landing page or offer.",
+                opts: [
+                  "The ad (message or targeting)",
+                  "The landing page or offer",
+                  "Nothing: both pass",
+                ],
+                a:
+                  ctr < 2
+                    ? "The ad (message or targeting)"
+                    : cvr < 20
+                      ? "The landing page or offer"
+                      : "Nothing: both pass",
+                show: "",
+              },
+            ],
+            boxes: [`${fmt(imps)}`, null, null, "n/a"],
+          };
+        }
+      }
+
+      let P, k, clean, values;
+      const app = document.getElementById("app");
+      function newProblem() {
+        P = S.done % 3 === 2 ? reverse() : forward();
+        k = 0;
+        clean = true;
+        values = P.boxes ? [...P.boxes] : [null, null, null, null];
+        render();
+      }
+      function render() {
+        const teach = S.done < 2;
+        const st = P.steps[k];
+        const labels = [
+          "Impressions",
+          P.boxes ? "CTR" : "Clicks",
+          P.boxes ? "CVR" : "Leads",
+          "Cost per lead",
+        ];
+        app.innerHTML = `<h1>Funnel math</h1><div class="meta">Problem ${S.done + 1}. ${S.clean} solved with no help. ${teach ? "Learning mode: formulas shown." : "Formulas hidden. Use Show formula if stuck."}</div>
+  <div class="given">${P.given}</div>
+  <div class="funnel">${labels.map((l, i) => `<div class="box ${values[i] !== null ? "on" : ""}"><b>${l}</b><span>${values[i] ?? "?"}</span></div>`).join("")}</div>
+  <div class="step">${st.q}</div><div class="formula" id="f">${teach ? st.f : ""}</div><div id="in"></div><div id="fb"></div>
+  ${teach ? "" : '<button class="help" id="h">Show formula (counts as help)</button>'}
+  <p><a href="./">Back to the site</a></p>`;
+        const h = document.getElementById("h");
+        if (h)
+          h.onclick = () => {
+            document.getElementById("f").textContent = st.f;
+            clean = false;
+            h.remove();
+          };
+        const area = document.getElementById("in");
+        if (st.opts) {
+          st.opts.forEach((o) => {
+            const b = document.createElement("button");
+            b.className = "opt";
+            b.textContent = o;
+            b.onclick = () => answer(o === st.a);
+            area.appendChild(b);
+          });
+        } else {
+          area.innerHTML =
+            '<input id="v" inputmode="decimal" autocomplete="off"><button class="go" id="c">Check</button>';
+          const v = document.getElementById("v");
+          v.focus();
+          const go = () => {
+            const n = Number(v.value.replace(/[$,%\s]/g, ""));
+            if (!v.value.trim() || !Number.isFinite(n)) return;
+            answer(
+              Math.abs(n - st.a) <= Math.max(0.011, Math.abs(st.a) * 0.001),
+            );
+          };
+          document.getElementById("c").onclick = go;
+          v.onkeydown = (e) => {
+            if (e.key === "Enter") go();
+          };
+        }
+      }
+      function answer(ok) {
+        const st = P.steps[k];
+        if (!ok) clean = false;
+        if (st.box !== undefined)
+          values[st.box] =
+            st.box === 3
+              ? "$" + fmt(st.a)
+              : P.boxes && st.box
+                ? st.a + "%"
+                : fmt(st.a);
+        const fb = document.getElementById("fb");
+        document
+          .querySelectorAll("#in button,#in input")
+          .forEach((e) => (e.disabled = true));
+        fb.className = "fb " + (ok ? "ok" : "no");
+        fb.innerHTML = `<b>${ok ? "Correct." : "Not quite."}</b> ${st.show || st.a}<br><span style="color:#e4d5b9">${st.f}</span>`;
+        const next = document.createElement("button");
+        next.className = "go";
+        next.style.marginLeft = "0";
+        next.style.marginTop = "10px";
+        const last = k === P.steps.length - 1;
+        next.textContent = last ? "Next problem" : "Next step";
+        next.onclick = () => {
+          if (last) {
+            S.done++;
+            if (clean) S.clean++;
+            save();
+            newProblem();
+          } else {
+            k++;
+            render();
+          }
+        };
+        fb.after(next);
+        next.focus();
+      }
+      newProblem();
+    </script>
+  </body>
+</html>

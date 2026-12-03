@@ -1386,6 +1386,7 @@
           links.appendChild(btn(label, "link", () => go(fn))),
         );
         root.appendChild(links);
+        root.appendChild($('<div class="links"><a class="link" href="cram.html">Lock the lists</a> <a class="link" href="skeleton.html">Answer skeletons (What / Why / How key words)</a> <a class="link" href="math.html">Funnel math</a></div>'));
         root.appendChild(
           $('<h2 class="label">Your path / Swain\'s 18 final concepts</h2>'),
         );
@@ -1596,11 +1597,6 @@
         save();
         root.innerHTML = "";
         root.appendChild(header(c));
-        root.appendChild(
-          btn("Use the new hands-on workshop", "cta", () =>
-            go(() => studioFor(c)),
-          ),
-        );
         const progress = $('<div class="lprog"><i></i></div>'),
           holder = $('<div class="walk-holder"></div>');
         root.append(progress, holder);
@@ -1818,7 +1814,9 @@
         return {queue,total:queue.length,cleared:0,attempts:0,correct:0,assisted:false,revision:2};
       }
       function drillsFor(c){
-        const tasks=practicePool(c);let run=S.rounds[c.id];
+        // Caleb 12/2: 11 practice items per concept wasted time. Cap at 3; inline checks and recall happen in the lesson.
+        const pool=practicePool(c);
+        const tasks=pool.filter(t=>!('after' in t)&&t.type!=='recall'&&!String(t.id).includes('-scenario-')).slice(0,2).concat(pool.filter(t=>String(t.id).includes('-scenario-')).slice(0,1));let run=S.rounds[c.id];
         if(!run)run=S.rounds[c.id]=makeRound(tasks);
         S.session={id:c.id,stage:'practice'};save();
         function finish(){
