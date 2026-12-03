@@ -3,37 +3,37 @@
     "beats": [
       {
         "h": "Start with a stranger",
-        "t": "A funnel is the path from seeing an ad to visiting your product page and taking an action.",
+        "t": "A <b>funnel</b> is the path: see an ad, visit your product page, take an action.",
         "fig": "funnelShape",
         "cite": "W9S18 p57-58"
       },
       {
         "h": "Two pieces",
-        "t": "Swain builds this funnel from a Facebook ad and a landing page: the page someone reaches after clicking.",
+        "t": "Swain's funnel has two pieces: a Facebook ad and a <b>landing page</b>, the page someone reaches after clicking. Ad + page.",
         "fig": "funnelShape",
         "cite": "W9S18 p58"
       },
       {
         "h": "Give the ad one job",
-        "t": "The ad creates curiosity. Its Learn More button takes the interested person to the landing page.",
+        "t": "The ad has one job: <b>curiosity</b>. Its Learn More button sends interested people to the landing page.",
         "fig": "fbAd",
         "cite": "W9S18 p58"
       },
       {
         "h": "Top of the page",
-        "t": "The hero is the big opening title and image. It sets expectations. CTA means call to action: ask the visitor to act.",
+        "t": "The <b>hero</b> is the big opening title and image. It sets expectations. CTA = Call To Action: ask the visitor to act.",
         "fig": "landingPage",
         "cite": "W9S18 p58, p60-61"
       },
       {
         "h": "First ask, then benefits",
-        "t": "Put CTA 1 after the hero. Then show benefits 1 and 2: what improves for the customer. These fulfill the opening promise.",
+        "t": "Next comes CTA 1, then benefits 1 and 2: what gets better for the customer. Hero makes the promise, benefits keep it.",
         "fig": "landingPage",
         "cite": "W9S18 p58"
       },
       {
         "h": "Give them a surprise",
-        "t": "Benefit 3 breaks expectations. Lomi, a kitchen composter, shows its three modes. A picture makes the extra capability believable.",
+        "t": "<b>Benefit 3</b> is the surprise: it breaks expectations. Lomi, a kitchen composter, shows its three modes. A picture makes the extra capability believable.",
         "fig": "landingPage",
         "cite": "W9S18 p58, p64-65"
       },
@@ -51,13 +51,13 @@
       },
       {
         "h": "Make each section answer a question",
-        "t": "Practice: benefits explain quiet and availability; a surprising feature adds more. A student using it shows daily life; the mission explains the shared purpose.",
+        "t": "Practice: benefits explain quiet and availability, then a surprising feature adds more. A student using it shows daily life. The mission explains the shared purpose.",
         "fig": "landingPage",
         "cite": "W9S18 p58"
       },
       {
         "h": "Read the path, not just the page",
-        "t": "If many people click but few sign up, investigate the page and offer. If few click, examine the ad and audience first.",
+        "t": "Many clicks but few signups? Check the page and offer. Few clicks? Check the ad and audience first. Few clicks = ad problem, few signups = page problem.",
         "fig": "funnelShape",
         "cite": "W13S25 p16"
       },
@@ -85,67 +85,67 @@
     "beats": [
       {
         "h": "Who is this for?",
-        "t": "A target persona is a memorable model of a type of real user. It represents people with similar needs and behavior.",
+        "t": "A <b>target persona</b> is a memorable model of one type of real user. It stands for people with similar needs and behavior.",
         "fig": "persona",
         "cite": "W8S15 p17"
       },
       {
         "h": "More than an age range",
-        "t": "Give the model a name and face. Add context, behavior, goals, needs, and pain points: the problems they want solved.",
+        "t": "Give it a name and face. Add context, behavior, goals, needs, and <b>pain points</b>: the problems they want solved.",
         "fig": "persona",
         "cite": "W8S15 p18, p31"
       },
       {
         "h": "Find real patterns first",
-        "t": "Group what you learn about users: what they do, why they do it, what they know, and what they can do.",
+        "t": "First find real patterns. Group what users do, why they do it, what they know, and what they can do.",
         "fig": "persona",
         "cite": "W8S15 p24-25"
       },
       {
         "h": "Why a specific person?",
-        "t": "Trying to satisfy everyone leads to broad, weak features. A specific persona helps the team choose features for specific needs.",
+        "t": "Trying to satisfy everyone gives broad, weak features. A specific persona helps the team pick features for specific needs. Design for everyone, design for no one.",
         "fig": "persona",
         "cite": "W8S15 p19, p21"
       },
       {
         "h": "Keep models distinct",
-        "t": "If you have several personas, check that they represent meaningfully different user types rather than copies with different names.",
+        "t": "With several personas, check they're truly different user types, not copies with different names.",
         "fig": "persona",
         "cite": "W8S15 p26"
       },
       {
         "h": "Primary and secondary",
-        "t": "The primary persona is the main design target. Secondary personas have extra needs you can meet without hurting the primary user.",
+        "t": "The <b>primary persona</b> is the main design target (the bullseye). Secondary personas have extra needs you can meet without hurting the primary user.",
         "fig": "persona",
         "cite": "W8S15 p29"
       },
       {
         "h": "Apply it to a decision",
-        "t": "Practice example: Maya organizes shared trips and hates chasing payments. Lead with organizing the group, rather than features for every possible traveler.",
+        "t": "Practice: Maya organizes shared trips and hates chasing payments. So lead with organizing the group, not features for every possible traveler.",
         "fig": "persona",
         "cite": "W8S15 p19, p31"
       },
       {
         "h": "Name the four research lenses",
-        "t": "Activities: what people do. Motivations: why. Aptitudes: education and learning capacity. Skills: current abilities, including relevant technology skills.",
+        "t": "Four research lenses. <b>Activities</b>: what people do. Motivations: why. Aptitudes: education and learning capacity. Skills: current abilities, including tech skills. Aptitude = can learn, skill = can do now.",
         "fig": "persona",
         "cite": "W8S15 p24"
       },
       {
         "h": "Connect context to the design",
-        "t": "Practice: a student with little time between classes needs a nearby booth and fast booking. A remote professional may need a different experience.",
+        "t": "Practice: a student with little time between classes needs a nearby booth and fast booking. A remote professional may need something different.",
         "fig": "persona",
         "cite": "W8S15 p19, p31"
       },
       {
         "h": "Check whether the persona is useful",
-        "t": "Ask which feature, message, or priority changes because of this person's goals. A name alone cannot guide a product decision.",
+        "t": "Quick test: which feature, message, or priority changes because of this person's goals? A name alone can't guide a product decision.",
         "fig": "persona",
         "cite": "W8S15 p17-21"
       },
       {
         "h": "Use the same person throughout",
-        "t": "The persona guides your product and message. In a product story, this customer becomes the hero.",
+        "t": "The persona guides your product and your message. In a product story, this same customer becomes the hero.",
         "fig": "persona",
         "cite": "W8S15 p21; W10S20 p38"
       }
@@ -162,19 +162,19 @@
     "beats": [
       {
         "h": "A story about change",
-        "t": "The Hero's Journey is a pattern: someone leaves the familiar, faces challenges, and returns changed. Joseph Campbell described it across cultures.",
+        "t": "The <b>Hero's Journey</b> is a pattern: leave the familiar, face challenges, return changed. Joseph Campbell described it across cultures.",
         "fig": "heroJourney",
         "cite": "W10S20 p31-32"
       },
       {
         "h": "Three large stages",
-        "t": "Departure: leave the familiar. Initiation: navigate the unfamiliar and face challenges. Return: come back transformed.",
+        "t": "Three stages. <b>Departure</b>: leave the familiar. Initiation: navigate the unfamiliar and face challenges. Return: come back transformed. Leave, struggle, return.",
         "fig": "heroJourney",
         "cite": "W10S20 p31-32"
       },
       {
         "h": "Make it useful for marketing",
-        "t": "StoryBrand is Donald Miller's seven-part version. The customer is the hero. The problem is the villain. Your brand is the guide.",
+        "t": "<b>StoryBrand</b> is Donald Miller's seven-part version for marketing. Customer = hero. Problem = villain. Your brand = guide.",
         "fig": "storybrand",
         "cite": "W10S20 p37-38"
       },
@@ -192,43 +192,43 @@
       },
       {
         "h": "End with a changed life",
-        "t": "Part 7 is success: show how life improves. Practice example: a student finishes splitting the bill and enjoys dinner with friends.",
+        "t": "Part 7 is success: show life improving. So it's 3 + 3 + 1. Practice: a student finishes splitting the bill and enjoys dinner with friends.",
         "fig": "storybrand",
         "cite": "W10S20 p38"
       },
       {
         "h": "Where the pictures go",
-        "t": "Spend most frames on action and overcoming challenges. Show the product working step by step, including the hard parts.",
+        "t": "Spend most frames on action and overcoming challenges. Show the product working step by step, hard parts included.",
         "fig": "storybrand",
         "cite": "W10S20 p39"
       },
       {
         "h": "Why Swain emphasizes stories",
-        "t": "His slide claims people recall up to 70% more of a story than isolated facts. He connects storytelling with empathy, understanding, and action.",
+        "t": "Swain's slide claims people recall up to 70% more of a story than isolated facts. He links storytelling to empathy, understanding, and action.",
         "fig": "heroJourney",
         "cite": "W10S20 p11"
       },
       {
         "h": "The longer writer's adaptation",
-        "t": "Christopher Vogler adapted Campbell into twelve stages for writers. Swain uses it to discuss plot and character development before introducing the simpler StoryBrand model.",
+        "t": "Christopher Vogler adapted Campbell into twelve stages for writers. Swain uses it for plot and character before the simpler StoryBrand. Vogler = 12, StoryBrand = 7.",
         "fig": "heroJourney",
         "cite": "W10S20 p34-37"
       },
       {
         "h": "Work the obstacle, not a feature list",
-        "t": "Practice: the student uploads a receipt, corrects a shared item, and sends each share. Show those challenges being solved, rather than saying easy splitting.",
+        "t": "Practice: the student uploads a receipt, corrects a shared item, and sends each share. Show those challenges being solved, not just saying easy splitting.",
         "fig": "storybrand",
         "cite": "W10S20 p38-39, p58"
       },
       {
         "h": "Make success visible",
-        "t": "Practice: after everyone pays, show the student enjoying dinner again. The product's steps and the customer's improved life complete one story.",
+        "t": "Practice: after everyone pays, show the student enjoying dinner again. The product's steps and the customer's better life make one story.",
         "fig": "storybrand",
         "cite": "W10S20 p38, p157"
       },
       {
         "h": "Why this persuades",
-        "t": "Stories connect understanding and emotion. Features alone feel flat; good feelings without proof feel fluffy. Show both working together.",
+        "t": "Stories connect understanding and emotion. Features alone feel flat. Good feelings without proof feel fluffy. Show both working together.",
         "fig": "storybrand",
         "cite": "W10S20 p11, p157"
       }
