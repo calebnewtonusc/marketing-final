@@ -73,7 +73,7 @@ function paint() {
   app.append(reset, home);
 }
 paint();
-</script></body></html>
+</script><script src="pace.js" data-block="Lists, then key words"></script></body></html>
 """
     (root / "public" / filename).write_text(html)
     print(filename, "built with", len(items), "cards")

@@ -5376,5 +5376,6 @@ STUDIOS.cvr = (concept, memory, persist, complete) => metricStudio('cvr', concep
       const restoredConcept = C.find((c) => c.id === S.session?.id);
       if(S.session?.stage==='transfer'&&S.mixed)mixedQ();else if(S.session?.stage==='review')drill();else restoredConcept?resumeConcept(restoredConcept):home();
     </script>
-  </body>
+  <script src="pace.js"></script>
+</body>
 </html>
