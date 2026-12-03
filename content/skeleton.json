@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "sk-pillars-what",
+    "concept": "pillars",
+    "part": "what",
+    "q": "Visual components: WHAT are they? Key words.",
+    "items": [
+      {
+        "label": "space",
+        "accept": ["space", "spatial", "screen shape", "frame"]
+      },
+      { "label": "line and shape", "accept": ["line", "shape"] },
+      {
+        "label": "tone and color",
+        "accept": ["tone", "color", "colour", "hue"]
+      },
+      {
+        "label": "movement and rhythm",
+        "accept": ["movement", "motion", "rhythm"]
+      }
+    ],
+    "model": "The seven visual components are space, line, shape, tone, color, movement, and rhythm.",
+    "cite": "W8S16 p20, p22"
+  },
+  {
+    "id": "sk-pillars-why",
+    "concept": "pillars",
+    "part": "why",
+    "q": "Visual components: WHY do they matter? Key words.",
+    "items": [
+      {
+        "label": "contrast",
+        "accept": ["contrast", "difference", "different"]
+      },
+      {
+        "label": "affinity",
+        "accept": ["affinity", "similar", "similarity", "same"]
+      },
+      {
+        "label": "attention",
+        "accept": ["attention", "attract", "focus", "eye"]
+      },
+      {
+        "label": "intensity",
+        "accept": ["intensity", "intense", "energy", "emotion"]
+      }
+    ],
+    "model": "Controlling contrast and affinity in each component directs attention and raises or lowers emotional intensity.",
+    "cite": "W8S16 p20, p49-50"
+  },
+  {
+    "id": "sk-pillars-how",
+    "concept": "pillars",
+    "part": "how",
+    "q": "Visual components: HOW do you apply them? Key words.",
+    "items": [
+      {
+        "label": "tone",
+        "accept": ["tone", "light", "dark", "bright", "shadow"]
+      },
+      { "label": "line", "accept": ["line", "lines", "leading"] },
+      {
+        "label": "action button",
+        "accept": ["button", "cta", "call to action", "action"]
+      },
+      {
+        "label": "guide the eye",
+        "accept": ["guide", "lead", "eye", "direct", "point"]
+      }
+    ],
+    "model": "Use tone to make the action button stand out and lines to guide the eye toward it.",
+    "cite": "W8S16 p46, p49; W9S18 p39"
+  },
+
+  {
+    "id": "sk-contrast-affinity-what",
+    "concept": "contrast-affinity",
+    "part": "what",
+    "q": "Contrast vs affinity: WHAT are they? Key words.",
+    "items": [
+      {
+        "label": "contrast = difference",
+        "accept": ["difference", "different", "differ", "opposite"]
+      },
+      {
+        "label": "affinity = similarity",
+        "accept": ["similar", "similarity", "same", "alike"]
+      }
+    ],
+    "model": "Contrast is difference and affinity is similarity.",
+    "cite": "W8S16 p20"
+  },
+  {
+    "id": "sk-contrast-affinity-why",
+    "concept": "contrast-affinity",
+    "part": "why",
+    "q": "Contrast vs affinity: WHY does it matter? Key words.",
+    "items": [
+      {
+        "label": "intensity",
+        "accept": ["intensity", "intense", "energy", "excite"]
+      },
+      {
+        "label": "attention",
+        "accept": ["attention", "attract", "stand out", "notice", "eye"]
+      },
+      {
+        "label": "predictable / calm",
+        "accept": [
+          "predictable",
+          "calm",
+          "lower",
+          "less intense",
+          "harmony",
+          "boring"
+        ]
+      }
+    ],
+    "model": "Contrast raises intensity and attracts attention, while affinity lowers intensity and feels predictable.",
+    "cite": "W8S16 p20"
+  },
+  {
+    "id": "sk-contrast-affinity-how",
+    "concept": "contrast-affinity",
+    "part": "how",
+    "q": "Contrast vs affinity: HOW do you apply it? Key words.",
+    "items": [
+      {
+        "label": "harmonious page",
+        "accept": ["harmon", "consistent", "unified", "affinity", "similar"]
+      },
+      {
+        "label": "contrast",
+        "accept": ["contrast", "stand out", "pop", "different"]
+      },
+      {
+        "label": "CTA",
+        "accept": ["cta", "button", "call to action", "sign up", "action"]
+      }
+    ],
+    "model": "Keep the page harmonious with affinity, then contrast the one CTA visitors should notice.",
+    "cite": "W9S18 p40"
+  },
+
+  {
+    "id": "sk-linear-motif-what",
+    "concept": "linear-motif",
+    "part": "what",
+    "q": "Linear motif: WHAT is it? Key words.",
+    "items": [
+      { "label": "lines", "accept": ["line", "lines"] },
+      {
+        "label": "arrangement",
+        "accept": ["arrange", "arrangement", "layout", "composition", "frame"]
+      },
+      {
+        "label": "closure",
+        "accept": ["closure", "imaginary", "implied", "invisible"]
+      }
+    ],
+    "model": "Linear motif is the arrangement of still or moving lines in a frame, including imaginary lines made through closure.",
+    "cite": "W8S16 p38-39"
+  },
+  {
+    "id": "sk-linear-motif-why",
+    "concept": "linear-motif",
+    "part": "why",
+    "q": "Linear motif: WHY does it matter? Key words.",
+    "items": [
+      { "label": "attention", "accept": ["attention", "focus", "notice"] },
+      {
+        "label": "guide the eye",
+        "accept": ["eye", "guide", "lead", "direct", "where"]
+      },
+      {
+        "label": "intensity",
+        "accept": ["intensity", "intense", "energy", "tension"]
+      }
+    ],
+    "model": "Lines control where the eye goes and attention lands, and their arrangement changes visual intensity.",
+    "cite": "W8S16 p37, p39, p41, p46"
+  },
+  {
+    "id": "sk-linear-motif-how",
+    "concept": "linear-motif",
+    "part": "how",
+    "q": "Linear motif: HOW do you apply it? Key words.",
+    "items": [
+      { "label": "squint", "accept": ["squint", "blur"] },
+      {
+        "label": "dominant lines",
+        "accept": ["dominant", "main line", "strongest", "strong line"]
+      },
+      {
+        "label": "lead to subject",
+        "accept": [
+          "lead",
+          "point",
+          "toward",
+          "guide",
+          "direct",
+          "subject",
+          "action"
+        ]
+      }
+    ],
+    "model": "Squint at the layout, find the dominant lines, and arrange them to lead toward the subject or action.",
+    "cite": "W8S16 p39, p46"
+  },
+
+  {
+    "id": "sk-color-what",
+    "concept": "color",
+    "part": "what",
+    "q": "Color: WHAT are the three controls? Key words.",
+    "items": [
+      { "label": "hue", "accept": ["hue", "which color"] },
+      {
+        "label": "brightness",
+        "accept": ["brightness", "bright", "light", "dark", "value"]
+      },
+      {
+        "label": "saturation",
+        "accept": ["saturation", "saturated", "vivid", "muted", "desaturated"]
+      }
+    ],
+    "model": "Hue is which color, brightness is light or dark, and saturation is vivid or muted.",
+    "cite": "W9S18 p21-22, p37-39"
+  },
+  {
+    "id": "sk-color-why",
+    "concept": "color",
+    "part": "why",
+    "q": "Color: WHY does it matter? Key words.",
+    "items": [
+      {
+        "label": "emotion / mood",
+        "accept": ["emotion", "feeling", "mood", "feel"]
+      },
+      {
+        "label": "attention",
+        "accept": ["attention", "notice", "eye", "focus"]
+      },
+      { "label": "brand story", "accept": ["brand", "story"] }
+    ],
+    "model": "Color shapes emotion, mood, and attention, and choices should be justified by the brand story.",
+    "cite": "W9S18 p36"
+  },
+  {
+    "id": "sk-color-how",
+    "concept": "color",
+    "part": "how",
+    "q": "Color: HOW do you apply it? Key words.",
+    "items": [
+      {
+        "label": "hue association",
+        "accept": ["association", "meaning", "blue", "trust", "hue"]
+      },
+      {
+        "label": "brightness for the action",
+        "accept": ["bright", "emphasi", "cta", "button", "action"]
+      },
+      {
+        "label": "saturation for energy",
+        "accept": ["saturat", "vivid", "muted", "energy"]
+      }
+    ],
+    "model": "Pick a hue for its association like blue for trust, use brightness to emphasize the CTA, and set saturation for the intended energy.",
+    "cite": "W9S18 p36-39"
+  },
+
+  {
+    "id": "sk-color-story-what",
+    "concept": "color-story",
+    "part": "what",
+    "q": "Complementary vs analogous: WHAT are they? Key words.",
+    "items": [
+      {
+        "label": "complementary = opposite",
+        "accept": ["complement", "opposite", "across"]
+      },
+      {
+        "label": "analogous = neighbors",
+        "accept": [
+          "analog",
+          "neighbor",
+          "neighbour",
+          "adjacent",
+          "next to",
+          "beside"
+        ]
+      }
+    ],
+    "model": "Complementary colors are opposites on the wheel and analogous colors are neighbors.",
+    "cite": "W9S18 p40"
+  },
+  {
+    "id": "sk-color-story-why",
+    "concept": "color-story",
+    "part": "why",
+    "q": "Complementary vs analogous: WHY does it matter? Key words.",
+    "items": [
+      {
+        "label": "contrast / tension",
+        "accept": ["tension", "contrast", "conflict", "clash"]
+      },
+      {
+        "label": "calm / continuity",
+        "accept": [
+          "calm",
+          "continuity",
+          "harmony",
+          "harmonious",
+          "peace",
+          "unity"
+        ]
+      }
+    ],
+    "model": "Opposites create contrast and tension, while neighbors create calm and continuity.",
+    "cite": "W9S18 p40-42"
+  },
+  {
+    "id": "sk-color-story-how",
+    "concept": "color-story",
+    "part": "how",
+    "q": "Complementary vs analogous: HOW do you apply it? Key words.",
+    "items": [
+      {
+        "label": "match story states",
+        "accept": ["story", "state", "scene", "arc", "problem", "resolution"]
+      },
+      {
+        "label": "opposite-color button",
+        "accept": ["button", "cta", "opposite", "complementary"]
+      },
+      {
+        "label": "harmonious page",
+        "accept": ["harmon", "analogous", "calm", "consistent"]
+      }
+    ],
+    "model": "Plan palettes to match story states, or put a complementary colored CTA button on an analogous, harmonious page.",
+    "cite": "W9S18 p36-43"
+  },
+
+  {
+    "id": "sk-movement-what",
+    "concept": "movement",
+    "part": "what",
+    "q": "Movement: WHAT is it? Key words.",
+    "items": [
+      { "label": "objects", "accept": ["object", "subject", "thing"] },
+      { "label": "camera", "accept": ["camera", "pan", "zoom"] },
+      { "label": "viewer attention", "accept": ["eye", "attention", "viewer"] },
+      {
+        "label": "matching vs conflicting",
+        "accept": [
+          "match",
+          "conflict",
+          "sudden",
+          "consistent",
+          "affinity",
+          "contrast"
+        ]
+      }
+    ],
+    "model": "Movement comes from objects, the camera, or the viewer's eye, and matching movement creates affinity while sudden or conflicting movement creates contrast.",
+    "cite": "W9S18 p44-47, p49"
+  },
+  {
+    "id": "sk-movement-why",
+    "concept": "movement",
+    "part": "why",
+    "q": "Movement: WHY does it matter? Key words.",
+    "items": [
+      {
+        "label": "attention",
+        "accept": ["attention", "attract", "eye", "notice"]
+      },
+      {
+        "label": "controlled",
+        "accept": ["control", "consistent", "stable", "calm", "smooth"]
+      },
+      {
+        "label": "tension / surprise",
+        "accept": ["tension", "surprise", "instab", "unstable", "disrupt"]
+      }
+    ],
+    "model": "Movement attracts attention; consistency feels controlled while disruption creates tension, instability, or surprise.",
+    "cite": "W9S18 p44, p49"
+  },
+  {
+    "id": "sk-movement-how",
+    "concept": "movement",
+    "part": "how",
+    "q": "Movement: HOW do you apply it? Key words.",
+    "items": [
+      {
+        "label": "conflicting motion in problem",
+        "accept": ["conflict", "chaotic", "chaos", "jerky", "opposing", "shaky"]
+      },
+      {
+        "label": "matching motion in resolution",
+        "accept": ["match", "smooth", "sync", "steady", "resolution"]
+      },
+      {
+        "label": "emotional effect",
+        "accept": ["emotion", "feel", "relief", "tension", "effect"]
+      }
+    ],
+    "model": "Show conflicting motion during the problem, then smooth matching motion in the resolution, and explain the emotional shift from tension to relief.",
+    "cite": "W9S18 p45, p49"
+  },
+
+  {
+    "id": "sk-rhythm-what",
+    "concept": "rhythm",
+    "part": "what",
+    "q": "Rhythm: WHAT is it? Key words.",
+    "items": [
+      { "label": "pattern", "accept": ["pattern"] },
+      { "label": "repetition", "accept": ["repeat", "repetition", "repeated"] },
+      { "label": "tempo", "accept": ["tempo", "pace", "speed", "timing"] },
+      { "label": "alternation", "accept": ["alternat"] }
+    ],
+    "model": "Rhythm is a visual pattern made through repetition, tempo, or alternation.",
+    "cite": "W9S18 p50-53"
+  },
+  {
+    "id": "sk-rhythm-why",
+    "concept": "rhythm",
+    "part": "why",
+    "q": "Rhythm: WHY does it matter? Key words.",
+    "items": [
+      {
+        "label": "steady = affinity",
+        "accept": ["steady", "affinity", "regular", "consistent", "predictable"]
+      },
+      {
+        "label": "disrupted = contrast",
+        "accept": ["disrupt", "break", "contrast", "change"]
+      },
+      {
+        "label": "attention",
+        "accept": ["attention", "notice", "eye", "focus"]
+      }
+    ],
+    "model": "A steady pattern creates affinity, while a disrupted pattern creates contrast and draws attention.",
+    "cite": "W9S18 p51-53"
+  },
+  {
+    "id": "sk-rhythm-how",
+    "concept": "rhythm",
+    "part": "how",
+    "q": "Rhythm: HOW do you apply it? Key words.",
+    "items": [
+      {
+        "label": "establish a pattern",
+        "accept": [
+          "establish",
+          "regular",
+          "steady",
+          "consistent",
+          "pattern",
+          "cuts"
+        ]
+      },
+      {
+        "label": "break it deliberately",
+        "accept": ["change", "break", "disrupt", "shift", "switch"]
+      },
+      {
+        "label": "key moment",
+        "accept": ["moment", "key", "climax", "important", "reveal"]
+      }
+    ],
+    "model": "Establish a regular editing pattern, then deliberately break it at the key moment.",
+    "cite": "W9S18 p51-53"
+  },
+
+  {
+    "id": "sk-funnel-what",
+    "concept": "funnel",
+    "part": "what",
+    "q": "Funnel: WHAT is it? Key words.",
+    "items": [
+      { "label": "Facebook ad", "accept": ["ad", "facebook", "fb", "meta"] },
+      { "label": "landing page", "accept": ["landing", "page", "site"] },
+      {
+        "label": "action",
+        "accept": ["action", "cta", "signup", "sign up", "reservation", "email"]
+      }
+    ],
+    "model": "A funnel connects a Facebook ad to a landing page that asks the visitor for one action.",
+    "cite": "W9S18 p58"
+  },
+  {
+    "id": "sk-funnel-why",
+    "concept": "funnel",
+    "part": "why",
+    "q": "Funnel: WHY does it matter? Key words.",
+    "items": [
+      {
+        "label": "real visitor actions",
+        "accept": ["real", "actual", "visitor", "behavior", "behaviour"]
+      },
+      {
+        "label": "validate demand",
+        "accept": ["test", "validat", "demand", "market", "want"]
+      }
+    ],
+    "model": "Real visitor actions test whether the market actually wants the product.",
+    "cite": "W9S18 p57"
+  },
+  {
+    "id": "sk-funnel-how",
+    "concept": "funnel",
+    "part": "how",
+    "q": "Funnel: HOW do you build the page? Key words.",
+    "items": [
+      { "label": "hero sets expectations", "accept": ["hero", "expectation"] },
+      {
+        "label": "benefits fulfill",
+        "accept": ["benefit", "fulfill", "fulfil"]
+      },
+      {
+        "label": "benefit 3 surprises",
+        "accept": ["surprise", "third benefit", "benefit 3"]
+      },
+      {
+        "label": "CTA and reservation",
+        "accept": ["cta", "call to action", "reservation", "reserve"]
+      }
+    ],
+    "model": "The hero sets expectations, benefits 1 and 2 fulfill them, benefit 3 surprises, and CTAs lead to the reservation.",
+    "cite": "W9S18 p58"
+  },
+
+  {
+    "id": "sk-persona-what",
+    "concept": "persona",
+    "part": "what",
+    "q": "Persona: WHAT is it? Key words.",
+    "items": [
+      {
+        "label": "type of real user",
+        "accept": ["real", "user", "type", "archetype", "customer"]
+      },
+      {
+        "label": "behavior",
+        "accept": ["behavior", "behaviour", "activit", "habit"]
+      },
+      { "label": "needs and goals", "accept": ["need", "goal", "motivation"] }
+    ],
+    "model": "A persona models a type of real user who shares behavior, needs, and goals.",
+    "cite": "W8S15 p17, p31"
+  },
+  {
+    "id": "sk-persona-why",
+    "concept": "persona",
+    "part": "why",
+    "q": "Persona: WHY does it matter? Key words.",
+    "items": [
+      {
+        "label": "focus the team",
+        "accept": ["focus", "align", "team", "direct"]
+      },
+      { "label": "specific needs", "accept": ["specific", "need"] },
+      {
+        "label": "avoid broad features",
+        "accept": ["broad", "feature", "everyone", "bloat", "unusable"]
+      }
+    ],
+    "model": "Specific needs focus the team and prevent broad, unusable features built for everyone.",
+    "cite": "W8S15 p19, p21"
+  },
+  {
+    "id": "sk-persona-how",
+    "concept": "persona",
+    "part": "how",
+    "q": "Persona: HOW do you build and use one? Key words.",
+    "items": [
+      {
+        "label": "patterns",
+        "accept": ["pattern", "activit", "motivation", "aptitude", "skill"]
+      },
+      { "label": "primary and secondary", "accept": ["primary", "secondary"] },
+      {
+        "label": "feature to need",
+        "accept": ["feature", "message", "connect", "scenario", "need"]
+      }
+    ],
+    "model": "Find patterns in activities, motivations, aptitudes, and skills, name a primary and secondary persona, and tie each feature or message to that user's need.",
+    "cite": "W8S15 p24-26, p29, p31"
+  },
+
+  {
+    "id": "sk-hero-what",
+    "concept": "hero",
+    "part": "what",
+    "q": "Hero's Journey and StoryBrand: WHAT are they? Key words.",
+    "items": [
+      { "label": "departure", "accept": ["departure", "depart", "leave"] },
+      { "label": "initiation", "accept": ["initiation", "trial", "challenge"] },
+      { "label": "return transformed", "accept": ["return", "transform"] },
+      {
+        "label": "StoryBrand seven steps",
+        "accept": ["storybrand", "story brand", "guide", "plan", "seven"]
+      }
+    ],
+    "model": "The Hero's Journey is departure, initiation, and return transformed, and StoryBrand turns it into hero, problem, guide, plan, call to action, overcome problem, success.",
+    "cite": "W10S20 p31-32, p37-38"
+  },
+  {
+    "id": "sk-hero-why",
+    "concept": "hero",
+    "part": "why",
+    "q": "Hero's Journey: WHY use it in marketing? Key words.",
+    "items": [
+      {
+        "label": "empathy",
+        "accept": ["empathy", "empathize", "relate", "connect"]
+      },
+      { "label": "emotion", "accept": ["emotion", "emotional", "feeling"] },
+      {
+        "label": "functionality",
+        "accept": ["function", "feature", "proof", "practical"]
+      }
+    ],
+    "model": "Story builds empathy by combining functionality with emotional proof.",
+    "cite": "W10S20 p11, p157"
+  },
+  {
+    "id": "sk-hero-how",
+    "concept": "hero",
+    "part": "how",
+    "q": "Hero's Journey: HOW do you apply it? Key words.",
+    "items": [
+      { "label": "customer is hero", "accept": ["customer", "user", "hero"] },
+      { "label": "problem is villain", "accept": ["villain", "problem"] },
+      { "label": "brand is guide", "accept": ["guide", "mentor", "brand"] },
+      {
+        "label": "transformation",
+        "accept": ["transform", "success", "outcome", "after"]
+      }
+    ],
+    "model": "Make the customer the hero, the problem the villain, and the brand the guide, then show the transformed outcome.",
+    "cite": "W10S20 p38-39"
+  },
+
+  {
+    "id": "sk-media-what",
+    "concept": "media",
+    "part": "what",
+    "q": "Owned, earned, paid: WHAT are they? Key words.",
+    "items": [
+      { "label": "owned = control", "accept": ["owned", "own", "control"] },
+      {
+        "label": "earned = organic",
+        "accept": [
+          "earned",
+          "organic",
+          "share",
+          "review",
+          "press",
+          "word of mouth"
+        ]
+      },
+      {
+        "label": "paid = purchased",
+        "accept": ["paid", "purchase", "bought", "buy", "influencer"]
+      }
+    ],
+    "model": "Owned media is controlled by the brand, earned is free attention from others like shares and press, and paid is purchased promotion including influencer deals.",
+    "cite": "W11S21 p18"
+  },
+  {
+    "id": "sk-media-why",
+    "concept": "media",
+    "part": "why",
+    "q": "Owned, earned, paid: WHY does it matter? Key words.",
+    "items": [
+      {
+        "label": "mix reinforces",
+        "accept": ["mix", "reinforce", "together", "combine", "support"]
+      },
+      {
+        "label": "measurable KPIs",
+        "accept": ["measur", "kpi", "metric", "data", "track"]
+      },
+      { "label": "RoAS", "accept": ["roas", "ad spend", "return"] }
+    ],
+    "model": "A mix lets channels reinforce each other, and paid media gives measurable KPIs like RoAS.",
+    "cite": "W11S21 p18-20"
+  },
+  {
+    "id": "sk-media-how",
+    "concept": "media",
+    "part": "how",
+    "q": "Owned, earned, paid: HOW do you apply it? Key words.",
+    "items": [
+      {
+        "label": "classify the channel",
+        "accept": ["classify", "owned", "earned", "paid", "channel"]
+      },
+      {
+        "label": "concrete example",
+        "accept": [
+          "example",
+          "website",
+          "instagram",
+          "tiktok",
+          "email",
+          "review",
+          "press",
+          "ad"
+        ]
+      },
+      {
+        "label": "job for this product",
+        "accept": ["job", "role", "purpose", "goal", "product"]
+      }
+    ],
+    "model": "Classify a concrete channel as owned, earned, or paid and explain its job for this product.",
+    "cite": "W11S21 p18"
+  },
+
+  {
+    "id": "sk-fb-ad-what",
+    "concept": "fb-ad",
+    "part": "what",
+    "q": "Facebook ad: WHAT are the parts? Key words.",
+    "items": [
+      {
+        "label": "image",
+        "accept": ["image", "photo", "visual", "video", "creative"]
+      },
+      { "label": "headline", "accept": ["headline"] },
+      {
+        "label": "primary text",
+        "accept": ["primary text", "text", "copy", "caption"]
+      },
+      { "label": "CTA", "accept": ["cta", "button", "call to action"] }
+    ],
+    "model": "The six parts are page name, primary text above the image, the image, then headline, description, and CTA below.",
+    "cite": "W11S21 p31"
+  },
+  {
+    "id": "sk-fb-ad-why",
+    "concept": "fb-ad",
+    "part": "why",
+    "q": "Facebook ad: WHY does the structure matter? Key words.",
+    "items": [
+      { "label": "image", "accept": ["image", "visual", "photo"] },
+      { "label": "headline", "accept": ["headline"] },
+      {
+        "label": "most important",
+        "accept": ["most important", "attention", "first", "scroll", "stop"]
+      }
+    ],
+    "model": "The image and headline are the most important parts because they win attention first.",
+    "cite": "W11S21 p28"
+  },
+  {
+    "id": "sk-fb-ad-how",
+    "concept": "fb-ad",
+    "part": "how",
+    "q": "Facebook ad: HOW do you design one? Key words.",
+    "items": [
+      {
+        "label": "attention order",
+        "accept": ["order", "attention", "first", "priority"]
+      },
+      { "label": "image first", "accept": ["image", "visual", "photo"] },
+      { "label": "headline second", "accept": ["headline"] },
+      { "label": "each part a job", "accept": ["job", "role", "purpose"] }
+    ],
+    "model": "Design in attention order, image then headline then text then the rest, giving each part a concrete job for the product.",
+    "cite": "W11S21 p31-32"
+  },
+
+  {
+    "id": "sk-funnel-stages-what",
+    "concept": "funnel-stages",
+    "part": "what",
+    "q": "TOFU, MOFU, BOFU: WHAT are they? Key words.",
+    "items": [
+      { "label": "TOFU = attention", "accept": ["tofu", "top", "attention"] },
+      {
+        "label": "MOFU = trust",
+        "accept": ["mofu", "middle", "trust", "authority"]
+      },
+      {
+        "label": "BOFU = action",
+        "accept": ["bofu", "bottom", "action", "convert", "purchase"]
+      }
+    ],
+    "model": "TOFU seeks attention, MOFU builds trust and authority, and BOFU drives a specific action.",
+    "cite": "W11S21 p34, p36, p38"
+  },
+  {
+    "id": "sk-funnel-stages-why",
+    "concept": "funnel-stages",
+    "part": "why",
+    "q": "TOFU, MOFU, BOFU: WHY do stages matter? Key words.",
+    "items": [
+      {
+        "label": "awareness levels",
+        "accept": ["awareness", "aware", "level", "five"]
+      },
+      { "label": "unaware to most aware", "accept": ["unaware", "most aware"] },
+      { "label": "overlap", "accept": ["overlap"] }
+    ],
+    "model": "People sit at one of five awareness levels from unaware to most aware, and the stages overlap.",
+    "cite": "W11S21 p33-38"
+  },
+  {
+    "id": "sk-funnel-stages-how",
+    "concept": "funnel-stages",
+    "part": "how",
+    "q": "TOFU, MOFU, BOFU: HOW do you apply them? Key words.",
+    "items": [
+      {
+        "label": "behavior signals",
+        "accept": [
+          "search",
+          "behavior",
+          "behaviour",
+          "engagement",
+          "data",
+          "signal"
+        ]
+      },
+      {
+        "label": "cold: useful content",
+        "accept": ["cold", "entertain", "useful", "value"]
+      },
+      { "label": "warm: education", "accept": ["warm", "educat", "persua"] },
+      {
+        "label": "hot: proof and offer",
+        "accept": ["hot", "proof", "offer", "testimonial"]
+      }
+    ],
+    "model": "Infer awareness from behavior signals, then give cold people useful content, warm people persuasive education, and hot people proof and a direct offer.",
+    "cite": "W11S21 p33-38"
+  },
+
+  {
+    "id": "sk-super-ads-what",
+    "concept": "super-ads",
+    "part": "what",
+    "q": "Super Ad: WHAT is it? Key words.",
+    "items": [
+      { "label": "TOFU ad", "accept": ["tofu", "top"] },
+      { "label": "MOFU elements", "accept": ["mofu", "middle"] },
+      { "label": "BOFU elements", "accept": ["bofu", "bottom"] }
+    ],
+    "model": "A Super Ad is a TOFU ad that also includes MOFU and BOFU elements.",
+    "cite": "W11S21 p40"
+  },
+  {
+    "id": "sk-super-ads-why",
+    "concept": "super-ads",
+    "part": "why",
+    "q": "Super Ad: WHY use one? Key words.",
+    "items": [
+      {
+        "label": "small budget",
+        "accept": ["budget", "small", "cheap", "limited", "money"]
+      },
+      { "label": "validation", "accept": ["validat", "test"] }
+    ],
+    "model": "Swain recommends Super Ads during validation because budgets are small.",
+    "cite": "W11S21 p40"
+  },
+  {
+    "id": "sk-super-ads-how",
+    "concept": "super-ads",
+    "part": "how",
+    "q": "Super Ad: HOW do you write one? Key words.",
+    "items": [
+      { "label": "hook", "accept": ["hook", "attention", "grab"] },
+      {
+        "label": "why this product",
+        "accept": ["why", "benefit", "reason", "trust", "product"]
+      },
+      {
+        "label": "action plus offer",
+        "accept": ["offer", "action", "cta", "call to action", "reserve"]
+      }
+    ],
+    "model": "Open with an attention hook, explain why this product, and close with an action plus an offer.",
+    "cite": "W11S21 p44"
+  },
+
+  {
+    "id": "sk-audiences-what",
+    "concept": "audiences",
+    "part": "what",
+    "q": "Core, Custom, Lookalike: WHAT are they? Key words.",
+    "items": [
+      {
+        "label": "Core = selected traits",
+        "accept": ["core", "trait", "demographic", "interest"]
+      },
+      {
+        "label": "Custom = your own data",
+        "accept": ["custom", "own data", "retarget", "existing", "past", "list"]
+      },
+      {
+        "label": "Lookalike = similar new people",
+        "accept": ["lookalike", "similar", "seed"]
+      }
+    ],
+    "model": "Core uses manually selected traits, Custom uses your own interaction data, and Lookalike finds similar new people from a Custom seed.",
+    "cite": "W11S22 p22-24"
+  },
+  {
+    "id": "sk-audiences-why",
+    "concept": "audiences",
+    "part": "why",
+    "q": "Audiences: WHY do they matter? Key words.",
+    "items": [
+      { "label": "test response", "accept": ["test", "response", "respond"] },
+      {
+        "label": "right group",
+        "accept": ["group", "people", "persona", "target"]
+      }
+    ],
+    "model": "The audience is the group of people whose response you are testing.",
+    "cite": "W11S22 p22"
+  },
+  {
+    "id": "sk-audiences-how",
+    "concept": "audiences",
+    "part": "how",
+    "q": "Audiences: HOW do you set one up? Key words.",
+    "items": [
+      { "label": "persona traits", "accept": ["persona", "trait"] },
+      {
+        "label": "500K to 3M reach",
+        "accept": ["500", "3 million", "3m", "reach", "size"]
+      },
+      { "label": "2 or 3 interests", "accept": ["interest", "layer"] },
+      {
+        "label": "1 to 2% lookalike",
+        "accept": ["1%", "2%", "1 to 2", "1-2", "lookalike"]
+      }
+    ],
+    "model": "Map persona traits, layer two or three interests, aim for 500,000 to 3,000,000 reach, and start lookalikes at 1 to 2%.",
+    "cite": "W11S22 p24, p42, p44"
+  },
+
+  {
+    "id": "sk-zero-budget-what",
+    "concept": "zero-budget",
+    "part": "what",
+    "q": "Zero-budget traffic: WHAT is it? Key words.",
+    "items": [
+      {
+        "label": "useful content",
+        "accept": ["content", "post", "blog", "video", "unpaid"]
+      },
+      {
+        "label": "community",
+        "accept": ["community", "forum", "reddit", "group", "engag"]
+      },
+      { "label": "creators", "accept": ["creator", "influencer", "collab"] }
+    ],
+    "model": "Zero-budget traffic brings visitors through useful content, unpaid social posts, community engagement, and unpaid creator collaborations.",
+    "cite": "W12S24 p19"
+  },
+  {
+    "id": "sk-zero-budget-why",
+    "concept": "zero-budget",
+    "part": "why",
+    "q": "Zero-budget traffic: WHY does it matter? Key words.",
+    "items": [
+      {
+        "label": "relevant traffic",
+        "accept": ["relevant", "traffic", "visitor", "target"]
+      },
+      {
+        "label": "measure response",
+        "accept": ["measur", "response", "data", "test"]
+      }
+    ],
+    "model": "Relevant traffic gives you people whose response to the page can be measured.",
+    "cite": "W12S24 p18-19"
+  },
+  {
+    "id": "sk-zero-budget-how",
+    "concept": "zero-budget",
+    "part": "how",
+    "q": "Zero-budget traffic: HOW do you get it? Key words.",
+    "items": [
+      { "label": "Dream 100", "accept": ["dream 100", "dream"] },
+      {
+        "label": "Trojan Horse",
+        "accept": ["trojan", "feature them", "feature the creator"]
+      },
+      {
+        "label": "relationships first",
+        "accept": ["relationship", "before asking", "give first", "build"]
+      },
+      { "label": "tracked links", "accept": ["track", "utm", "link"] }
+    ],
+    "model": "Build relationships with your Dream 100, use the Trojan Horse by featuring creators in your content, and measure with tracked links.",
+    "cite": "W12S24 p20; W13S25 p13, p15"
+  },
+
+  {
+    "id": "sk-ctr-what",
+    "concept": "ctr",
+    "part": "what",
+    "q": "CTR: WHAT is it? Key words.",
+    "items": [
+      { "label": "clicks", "accept": ["click"] },
+      { "label": "impressions", "accept": ["impression", "views", "seen"] },
+      { "label": "x 100", "accept": ["100", "percent", "%"] },
+      { "label": "interest", "accept": ["interest"] }
+    ],
+    "model": "CTR is clicks divided by impressions times 100, and it measures interest in the ad.",
+    "cite": "W13S25 p11; W11S22 p27"
+  },
+  {
+    "id": "sk-ctr-why",
+    "concept": "ctr",
+    "part": "why",
+    "q": "CTR: WHY does it matter? Key words.",
+    "items": [
+      { "label": "creative", "accept": ["creative", "message", "ad", "copy"] },
+      { "label": "audience", "accept": ["audience", "targeting", "target"] },
+      {
+        "label": "connect",
+        "accept": ["connect", "resonate", "relevan", "interest"]
+      }
+    ],
+    "model": "CTR shows whether the creative and the audience connect.",
+    "cite": "W11S22 p27"
+  },
+  {
+    "id": "sk-ctr-how",
+    "concept": "ctr",
+    "part": "how",
+    "q": "CTR: HOW do you use it? Key words.",
+    "items": [
+      { "label": "3%+ excellent", "accept": ["3%", "excellent"] },
+      {
+        "label": "below 1% revise",
+        "accept": ["below 1", "under 1", "revis", "1%"]
+      },
+      {
+        "label": "low CTR: fix ad or targeting",
+        "accept": ["creative", "message", "targeting", "audience"]
+      },
+      {
+        "label": "high CTR, low CVR: fix page",
+        "accept": ["page", "offer", "landing"]
+      }
+    ],
+    "model": "3% or more is excellent and below 1% needs revision; low CTR means fix the message or targeting, and high CTR with low CVR means fix the page or offer.",
+    "cite": "W13S25 p12, p16; W11S22 p27"
+  },
+
+  {
+    "id": "sk-cvr-what",
+    "concept": "cvr",
+    "part": "what",
+    "q": "CVR: WHAT is it? Key words.",
+    "items": [
+      {
+        "label": "conversions",
+        "accept": ["conversion", "convert", "signup", "sign up"]
+      },
+      { "label": "clicks", "accept": ["click"] },
+      { "label": "x 100", "accept": ["100", "percent", "%"] },
+      { "label": "email signup", "accept": ["email"] }
+    ],
+    "model": "CVR is conversions divided by clicks times 100, where the conversion is an authentic email signup.",
+    "cite": "W13S25 p13"
+  },
+  {
+    "id": "sk-cvr-why",
+    "concept": "cvr",
+    "part": "why",
+    "q": "CVR: WHY does it matter? Key words.",
+    "items": [
+      { "label": "intent", "accept": ["intent", "intend", "want"] },
+      { "label": "trust", "accept": ["trust", "credib"] },
+      { "label": "motivation", "accept": ["motivat"] }
+    ],
+    "model": "CVR measures intent and reflects trust and motivation.",
+    "cite": "W11S22 p27"
+  },
+  {
+    "id": "sk-cvr-how",
+    "concept": "cvr",
+    "part": "how",
+    "q": "CVR: HOW do you use it? Key words.",
+    "items": [
+      { "label": "20%+ validated", "accept": ["20", "validat"] },
+      { "label": "11 to 19% medium", "accept": ["medium", "11"] },
+      {
+        "label": "high CTR, low CVR: fix page",
+        "accept": ["page", "offer", "landing"]
+      },
+      {
+        "label": "low CTR, high CVR: fix creative",
+        "accept": ["creative", "targeting", "ad"]
+      }
+    ],
+    "model": "20% or more meets the validation threshold and 11 to 19% is medium; high CTR with low CVR means fix the page or offer, and low CTR with high CVR means fix the creative or targeting.",
+    "cite": "W13S25 p14, p16"
+  }
+]

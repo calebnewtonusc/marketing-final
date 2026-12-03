@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACAD 185: Answer skeletons: What / Why / How</title><style>
+body{margin:0;background:#0e0d0c;color:#f1ece4;font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 18px 80px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:18px}
+.top h1{font-size:22px;margin:0}.meta{color:#a59d92;font-size:15px}
+.bar{height:6px;background:#ffffff14;border-radius:4px;overflow:hidden;margin-bottom:22px}.bar i{display:block;height:100%;background:#f4b24a}
+.next{margin-top:16px;padding:12px 20px;background:#f4b24a;color:#211805;border:0;border-radius:9px;font:inherit;font-weight:700;cursor:pointer}
+.ghost{background:none;color:#a59d92;border:0;text-decoration:underline;font:inherit;cursor:pointer;margin-top:28px;margin-right:16px}
+a.home{color:#a59d92}.done{font-size:20px;line-height:1.5}
+</style></head><body><main id="app"></main>
+<script>
+function renderExercise(task, onResult, onPeek = () => {}, options = {}) {
+  if (!document.getElementById("exercise-style")) {
+    const style = document.createElement("style");
+    style.id = "exercise-style";
+    style.textContent = `.exercise-card{width:100%;min-width:0;text-align:left}.exercise-card h3{font-size:20px;line-height:1.35;margin:0 0 14px}.exercise-card button,.exercise-card select,.exercise-card input{font:inherit;min-height:44px}.exercise-card button{cursor:pointer}.exercise-card button:disabled{cursor:default}.exercise-card .ex-stage{margin:12px 0}.exercise-card .ex-option{display:block;width:100%;margin:8px 0;padding:12px;border:1px solid #ffffff35;border-radius:9px;background:#ffffff08;color:inherit;text-align:left;line-height:1.4}.exercise-card .ex-option:focus-visible,.exercise-card select:focus-visible,.exercise-card input:focus-visible{outline:2px solid #f4b24a;outline-offset:3px}.exercise-card .ex-option svg{display:block;width:100%;height:auto;max-height:150px}.exercise-card .ex-option[aria-pressed=true]{border-color:#f4b24a;background:#f4b24a20}.exercise-card .ex-result{padding:12px;border-radius:9px;border:1px solid #ffffff35;font-size:16px;line-height:1.45;margin:12px 0}.exercise-card .ex-result[data-ok=true]{border-color:#7bd88f}.exercise-card .ex-result[data-ok=false]{border-color:#ff7a66}.exercise-card .ex-hint{padding:10px 0;color:#e4d5b9;line-height:1.45;font-size:16px}.exercise-card .ex-help{font-size:14px;color:#c9c2b9;text-decoration:underline;margin-top:8px;line-height:1.4}.exercise-card .ex-check{padding:10px 18px;background:#f4b24a;color:#211805;border-radius:9px;font-weight:650;margin-top:12px}.exercise-card .ex-match{display:grid;grid-template-columns:minmax(80px,1fr) minmax(0,1.2fr);align-items:center;gap:10px;margin:10px 0;font-size:16px}.exercise-card select,.exercise-card input{width:100%;min-width:0;max-width:100%;background:#253139;color:#fff;border:1px solid #ffffff45;padding:8px;border-radius:7px}.exercise-card .ex-sequence{display:flex;flex-wrap:wrap;gap:7px;min-height:44px;padding:10px;background:#ffffff08;border-radius:9px}.exercise-card .ex-sequence span{background:#f4b24a20;padding:7px;border-radius:6px;font-size:14px}.exercise-card .ex-ad,.exercise-card .ex-landing{max-width:360px;margin:auto;padding:8px;background:#f1f2f3;color:#1d2429;border-radius:10px}.exercise-card .ex-target{width:100%;display:block;border:2px solid transparent;background:transparent;text-align:left;border-radius:5px;padding:8px;color:inherit;line-height:1.3}.exercise-card .ex-target:hover,.exercise-card .ex-target:focus-visible{border-color:#167e72;outline:none}.exercise-card .ex-ad-image{display:flex;align-items:center;justify-content:center;min-height:120px;background:#b7d6c9;border-radius:4px}.exercise-card .ex-ad-image svg{width:130px;height:90px}.exercise-card .ex-ad-foot{display:grid;grid-template-columns:1fr 95px;align-items:center;background:#e1e6e7}.exercise-card .ex-ad-small{font-size:14px}.exercise-card .ex-ad-cta{background:#c6cfd5;font-weight:650;text-align:center}.exercise-card .ex-landing{background:#153b36;color:#fff}.exercise-card .ex-landing .ex-target{text-align:center;border-color:#ffffff18}.exercise-card .ex-landing .ex-target:focus-visible,.exercise-card .ex-landing .ex-target:hover{border-color:#f4b24a}.exercise-card .ex-landing-action{background:#f4b24a!important;color:#211805!important;font-weight:650}.exercise-card .ex-error{color:#ffad9f;font-size:15px;line-height:1.4}.exercise-card .ex-cite{font-size:13px;color:#a9a297;margin:8px 0}.exercise-card .ex-choice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px}.exercise-card .ex-color{height:76px;border-radius:6px;margin-bottom:8px;border:1px solid #ffffff35}.exercise-card .ex-label{font-size:14px;display:block;margin-top:6px}.exercise-card .ex-givens{font-size:16px;line-height:1.45;color:#d3d0c9;white-space:pre-wrap}`;
+    document.head.appendChild(style);
+  }
+  const escape = (value) =>
+    String(value ?? "").replace(
+      /[&<>"']/g,
+      (character) =>
+        ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;",
+        })[character],
+    );
+  const create = (tag, className, text) => {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (text !== undefined) element.textContent = text;
+    return element;
+  };
+  const shuffle = (values) => {
+    const result = [...values];
+    for (let index = result.length - 1; index > 0; index--) {
+      const other = Math.floor(Math.random() * (index + 1));
+      [result[index], result[other]] = [result[other], result[index]];
+    }
+    return result;
+  };
+  const host = create("div", "exercise-card");
+  host.dataset.exerciseId = task.id;
+  host.appendChild(create("h3", "", task.q));
+  if (task.givens) host.appendChild(create("p", "ex-givens", task.givens));
+  const stage = create("div", "ex-stage");
+  host.appendChild(stage);
+  const error = create("p", "ex-error");
+  error.setAttribute("role", "alert");
+  host.appendChild(error);
+  let submitted = false,
+    peeked = false;
+  function submit(ok, detail = {}) {
+    if (submitted) return;
+    submitted = true;
+    error.textContent = "";
+    host
+      .querySelectorAll("button,input,select")
+      .forEach((control) => (control.disabled = true));
+    const result = create("div", "ex-result");
+    result.dataset.ok = String(ok);
+    result.setAttribute("role", "status");
+    result.appendChild(create("strong", "", ok ? "Correct. " : "Not yet. "));
+    result.appendChild(
+      document.createTextNode(
+        task.why || "Review the lesson and try a fresh attempt.",
+      ),
+    );
+    host.appendChild(result);
+    onResult(ok, detail);
+  }
+  function button(label, handler, className = "ex-option") {
+    const element = create("button", className, label);
+    element.type = "button";
+    element.onclick = (event) => {
+      event.stopPropagation();
+      handler();
+    };
+    return element;
+  }
+  function check(handler) {
+    host.appendChild(button("Check answer", handler, "ex-check"));
+  }
+  function svgMarkup(markup) {
+    // Authored exercise-bank SVG is still restricted to inert local drawing primitives.
+    const parsed = new DOMParser().parseFromString(
+      String(markup),
+      "image/svg+xml",
+    );
+    const svg = parsed.documentElement;
+    if (svg.localName !== "svg" || parsed.querySelector("parsererror"))
+      return null;
+    const allowed = new Set([
+      "svg",
+      "g",
+      "path",
+      "rect",
+      "circle",
+      "ellipse",
+      "line",
+      "polyline",
+      "polygon",
+      "text",
+      "tspan",
+      "defs",
+      "linearGradient",
+      "radialGradient",
+      "stop",
+      "clipPath",
+      "title",
+      "desc",
+    ]);
+    for (const element of [...svg.querySelectorAll("*")])
+      if (!allowed.has(element.localName)) element.remove();
+    for (const element of [svg, ...svg.querySelectorAll("*")])
+      for (const attribute of [...element.attributes]) {
+        if (
+          /^on/i.test(attribute.name) ||
+          /href/i.test(attribute.name) ||
+          attribute.name === "style" ||
+          /url\(\s*(?!#)/i.test(attribute.value)
+        )
+          element.removeAttribute(attribute.name);
+      }
+    return document.importNode(svg, true);
+  }
+  if (task.type === "bundle") {
+    const responses = { ...(options.responses || {}) };
+    const changed = () =>
+      options.onChange?.(JSON.parse(JSON.stringify(responses)));
+    const drawing = task.svg && svgMarkup(task.svg);
+    if (drawing) {
+      drawing.style.width = "100%";
+      drawing.style.height = "auto";
+      stage.appendChild(drawing);
+    }
+    const fields = create("div", "ex-bundle");
+    stage.appendChild(fields);
+    task.parts.forEach((part, position) => {
+      const group = create("fieldset", "ex-bundle-part");
+      group.dataset.part = part.id;
+      group.style.cssText =
+        "border:1px solid #ffffff30;border-radius:9px;padding:12px;margin:14px 0;min-width:0";
+      group.appendChild(create("legend", "", `${position + 1}. ${part.label}`));
+      if (part.type === "number") {
+        const input = create("input");
+        input.type = "number";
+        input.inputMode = "decimal";
+        input.step = "any";
+        input.dataset.field = part.id;
+        input.setAttribute("aria-label", part.label);
+        input.value = responses[part.id] ?? "";
+        input.oninput = () => {
+          responses[part.id] = input.value;
+          changed();
+        };
+        group.appendChild(input);
+      } else if (part.type === "choice") {
+        const select = create("select");
+        select.dataset.field = part.id;
+        select.setAttribute("aria-label", part.label);
+        select.appendChild(new Option("Choose", ""));
+        shuffle(part.o.map((label, index) => ({ label, index }))).forEach(
+          ({ label, index }) =>
+            select.appendChild(new Option(label, String(index))),
+        );
+        select.value = responses[part.id] ?? "";
+        select.onchange = () => {
+          responses[part.id] = select.value;
+          changed();
+        };
+        group.appendChild(select);
+      } else if (part.type === "set") {
+        const selected = new Set(
+          Array.isArray(responses[part.id]) ? responses[part.id] : [],
+        );
+        shuffle(part.o.map((label, index) => ({ label, index }))).forEach(
+          ({ label, index }) => {
+            const choice = button(label, () => {
+              selected.has(index)
+                ? selected.delete(index)
+                : selected.add(index);
+              choice.setAttribute("aria-pressed", String(selected.has(index)));
+              responses[part.id] = [...selected];
+              changed();
+            });
+            choice.dataset.setItem = String(index);
+            choice.setAttribute("aria-pressed", String(selected.has(index)));
+            group.appendChild(choice);
+          },
+        );
+      } else if (part.type === "order") {
+        let order = Array.isArray(responses[part.id])
+          ? [...responses[part.id]]
+          : [];
+        const sequence = create("div", "ex-sequence");
+        const bank = create("div");
+        const orderItems = shuffle(
+          part.items.map((label, index) => ({ label, index })),
+        );
+        function paintOrder() {
+          sequence.replaceChildren();
+          bank.replaceChildren();
+          order.forEach((index, slot) => {
+            const item = button(`${slot + 1}. ${part.items[index]}`, () => {
+              order.splice(slot, 1);
+              responses[part.id] = [...order];
+              changed();
+              paintOrder();
+            });
+            item.dataset.slot = String(slot);
+            sequence.appendChild(item);
+          });
+          orderItems.forEach(({ label, index }) => {
+            const item = button(label, () => {
+              order.push(index);
+              responses[part.id] = [...order];
+              changed();
+              paintOrder();
+            });
+            item.dataset.orderItem = String(index);
+            item.disabled = order.includes(index);
+            bank.appendChild(item);
+          });
+        }
+        group.append(sequence, bank);
+        paintOrder();
+      }
+      fields.appendChild(group);
+    });
+    check(() => {
+      const incomplete = task.parts.some((part) => {
+        const value = responses[part.id];
+        if (part.type === "set")
+          return (
+            !Array.isArray(value) ||
+            !value.length ||
+            new Set(value).size !== value.length ||
+            value.some(
+              (index) =>
+                !Number.isInteger(index) || index < 0 || index >= part.o.length,
+            )
+          );
+        if (part.type === "order")
+          return (
+            !Array.isArray(value) ||
+            value.length !== part.items.length ||
+            new Set(value).size !== value.length ||
+            value.some(
+              (index) =>
+                !Number.isInteger(index) ||
+                index < 0 ||
+                index >= part.items.length,
+            )
+          );
+        if (part.type === "number")
+          return (
+            value === undefined ||
+            String(value).trim() === "" ||
+            !Number.isFinite(Number(value))
+          );
+        if (part.type === "choice")
+          return (
+            value === undefined ||
+            String(value).trim() === "" ||
+            !Number.isInteger(Number(value)) ||
+            Number(value) < 0 ||
+            Number(value) >= part.o.length
+          );
+        return value === undefined || String(value).trim() === "";
+      });
+      if (incomplete) {
+        error.textContent = "Complete every part before checking the case.";
+        return;
+      }
+      const components = task.parts.map((part) => {
+        const value = responses[part.id];
+        let ok;
+        if (part.type === "number")
+          ok =
+            Number.isFinite(Number(value)) &&
+            Math.abs(Number(value) - part.answer) <= (part.tolerance ?? 0.01);
+        else if (part.type === "choice") ok = Number(value) === part.a;
+        else if (part.type === "set")
+          ok =
+            value.length === part.answers.length &&
+            part.answers.every((index) => value.includes(index));
+        else ok = value.every((index, slot) => index === slot);
+        return { id: part.id, skill: part.skill, ok };
+      });
+      const detail = create("div", "ex-components");
+      components.forEach((component, index) =>
+        detail.appendChild(
+          create(
+            "p",
+            "",
+            `${component.ok ? "Correct" : "Revisit"}: ${task.parts[index].label}`,
+          ),
+        ),
+      );
+      host.appendChild(detail);
+      submit(
+        components.every((component) => component.ok),
+        { components, responses: JSON.parse(JSON.stringify(responses)) },
+      );
+    });
+  } else if (task.type === "tap") {
+    function target(id, html, className = "ex-target") {
+      const element = button("", () => submit(id === task.answer), className);
+      element.dataset.target = id;
+      element.innerHTML = html;
+      return element;
+    }
+    if (task.scene === "ad") {
+      const ad = create("div", "ex-ad");
+      ad.appendChild(
+        target(
+          "page",
+          '<b>CoolTrail</b><br><span class="ex-ad-small">Sponsored</span>',
+        ),
+      );
+      ad.appendChild(
+        target(
+          "primary",
+          "Stay cool on your next adventure. Meet the portable fan made for life outside.",
+        ),
+      );
+      ad.appendChild(
+        target(
+          "image",
+          '<div class="ex-ad-image"><svg viewBox="0 0 130 90" aria-label="Product photo illustration: portable fan" role="img"><circle cx="65" cy="37" r="29" fill="#f4b24a"/><circle cx="65" cy="37" r="21" fill="#21483d"/><path d="M65 37q-5-25 13-13t-13 13q25-5 13 13t-13-13q5 25-13 13t13-13" fill="#9fdaca"/><rect x="58" y="64" width="14" height="14" rx="3" fill="#21483d"/><rect x="41" y="77" width="48" height="8" rx="4" fill="#21483d"/></svg></div>',
+        ),
+      );
+      const foot = create("div", "ex-ad-foot"),
+        copy = create("div");
+      copy.appendChild(target("headline", "<b>Your breeze. Anywhere.</b>"));
+      copy.appendChild(
+        target(
+          "description",
+          '<span class="ex-ad-small">Lightweight. Rechargeable.</span>',
+        ),
+      );
+      foot.append(copy, target("cta", "Learn More", "ex-target ex-ad-cta"));
+      ad.appendChild(foot);
+      stage.appendChild(ad);
+    } else if (task.scene === "landing") {
+      const landing = create("div", "ex-landing");
+      const sections = [
+        [
+          "hero",
+          '<b>Dinner, split fairly.</b><br><span class="ex-ad-small">A simpler way to share the bill.</span>',
+        ],
+        ["cta1", "Get early access"],
+        [
+          "benefits",
+          '<b>Pay for your own meal</b><br><span class="ex-ad-small">Choose your items. See your share.</span>',
+        ],
+        [
+          "surprise",
+          '<b>Even the receipt does the work</b><br><span class="ex-ad-small">A photo becomes an itemized split.</span>',
+        ],
+        [
+          "usecase",
+          '<b>Friday dinner, without the follow-up</b><br><span class="ex-ad-small">See your group settle in a few taps.</span>',
+        ],
+        [
+          "mission",
+          '<b>More time together.</b><br><span class="ex-ad-small">Less time chasing payments.</span>',
+        ],
+        ["cta2", "Reserve your place"],
+      ];
+      for (const [id, html] of sections)
+        landing.appendChild(
+          target(
+            id,
+            html,
+            "ex-target" + (id.startsWith("cta") ? " ex-landing-action" : ""),
+          ),
+        );
+      stage.appendChild(landing);
+    } else {
+      const grid = create("div", "ex-choice-grid");
+      shuffle(task.choices || []).forEach((choice, index) => {
+        const tile = button("", () => submit(choice.id === task.answer));
+        tile.dataset.target = choice.id;
+        if (choice.svg) {
+          const drawing = svgMarkup(choice.svg);
+          if (drawing) tile.appendChild(drawing);
+        }
+        if (choice.color) {
+          const swatch = create("div", "ex-color");
+          if (
+            /^#[0-9a-f]{3,8}$/i.test(choice.color) ||
+            /^(hsl|rgb)a?\([\d\s.,%+-]+\)$/i.test(choice.color)
+          )
+            swatch.style.backgroundColor = choice.color;
+          tile.appendChild(swatch);
+        }
+        const label = create(
+          "span",
+          "ex-label",
+          choice.label || `Picture ${index + 1}`,
+        );
+        tile.appendChild(label);
+        tile.setAttribute("aria-label", choice.label || `Picture ${index + 1}`);
+        grid.appendChild(tile);
+      });
+      stage.appendChild(grid);
+    }
+  } else if (task.type === "match") {
+    const rightOptions = shuffle([
+      ...new Set(task.pairs.map((pair) => pair[1])),
+    ]);
+    const fields = shuffle(
+      task.pairs.map((pair, index) => ({ pair, index })),
+    ).map(({ pair, index }) => {
+      const row = create("label", "ex-match");
+      row.appendChild(create("span", "", pair[0]));
+      const select = create("select");
+      select.setAttribute("aria-label", `Match ${pair[0]}`);
+      select.dataset.pair = String(index);
+      select.appendChild(new Option("Choose a match", ""));
+      rightOptions.forEach((value) =>
+        select.appendChild(new Option(value, value)),
+      );
+      row.appendChild(select);
+      stage.appendChild(row);
+      return { select, answer: pair[1] };
+    });
+    check(() => {
+      if (fields.some((field) => !field.select.value)) {
+        error.textContent = "Choose a match for each item first.";
+        return;
+      }
+      submit(fields.every((field) => field.select.value === field.answer));
+    });
+  } else if (task.type === "order") {
+    const sequence = create("div", "ex-sequence");
+    sequence.setAttribute("aria-live", "polite");
+    sequence.setAttribute("aria-label", "Your sequence");
+    stage.appendChild(sequence);
+    const pool = create("div");
+    stage.appendChild(pool);
+    let chosen = [];
+    let positions = shuffle(task.items.map((_, index) => index));
+    if (
+      positions.length > 1 &&
+      positions.every((value, index) => value === index)
+    )
+      positions.push(positions.shift());
+    const paint = () => {
+      sequence.replaceChildren(
+        ...chosen.map((index, position) =>
+          create("span", "", `${position + 1}. ${task.items[index]}`),
+        ),
+      );
+      pool.replaceChildren();
+      positions.forEach((index) => {
+        if (!chosen.includes(index)) {
+          const item = button(task.items[index], () => {
+            chosen.push(index);
+            paint();
+          });
+          item.dataset.orderItem = String(index);
+          pool.appendChild(item);
+        }
+      });
+    };
+    paint();
+    host.appendChild(
+      button(
+        "Start sequence over",
+        () => {
+          chosen = [];
+          paint();
+          error.textContent = "";
+        },
+        "ex-help",
+      ),
+    );
+    check(() => {
+      if (chosen.length !== task.items.length) {
+        error.textContent = "Place every item in the sequence first.";
+        return;
+      }
+      submit(chosen.every((value, index) => value === index));
+    });
+  } else if (task.type === "recall") {
+    // Free recall of a list (e.g. the 7 visual components). Order does not matter.
+    const norm = (v) => String(v).toLowerCase().replace(/[^a-z0-9%+]+/g, " ").trim();
+    const hits = (typed, item) => {
+      const t = norm(typed);
+      if (!t) return false;
+      return item.accept.some((a) => {
+        const n = norm(a);
+        return t === n || (n.length >= 4 && (t.includes(n) || (t.length >= 4 && n.includes(t))));
+      });
+    };
+    stage.appendChild(create("p", "ex-givens", `Type all ${task.items.length} from memory, any order.`));
+    const inputs = task.items.map((_, index) => {
+      const input = create("input");
+      input.type = "text";
+      input.autocomplete = "off";
+      input.setAttribute("aria-label", `Item ${index + 1}`);
+      input.placeholder = `${index + 1}.`;
+      input.style.margin = "4px 0";
+      stage.appendChild(input);
+      return input;
+    });
+    const assess = () => {
+      if (inputs.every((input) => !input.value.trim())) {
+        error.textContent = "Type at least one item first.";
+        return;
+      }
+      const found = new Set();
+      inputs.forEach((input) => {
+        const index = task.items.findIndex((item, i) => !found.has(i) && hits(input.value, item));
+        if (index >= 0) found.add(index);
+      });
+      const missed = task.items.filter((_, i) => !found.has(i)).map((item) => item.label);
+      const report = create("p", "ex-givens");
+      report.textContent = missed.length
+        ? `Got ${found.size} of ${task.items.length}. Missed: ${missed.join(", ")}.`
+        : `All ${task.items.length}: ${task.items.map((item) => item.label).join(", ")}.`;
+      host.appendChild(report);
+      submit(missed.length === 0, { missed });
+    };
+    // Cue ladder: first letters keep it recall, not recognition; counts as assisted so it returns later.
+    host.appendChild(button("Show first letters (counts as assisted)", () => {
+      if (submitted || peeked) return;
+      peeked = true;
+      inputs.forEach((input, i) => (input.placeholder = `${i + 1}. ${task.items[i].label.charAt(0)}...`));
+      onPeek();
+    }, "ex-help"));
+    check(assess);
+    inputs[inputs.length - 1].addEventListener("keydown", (event) => {
+      if (event.key === "Enter") { event.preventDefault(); assess(); }
+    });
+  } else if (task.type === "number") {
+    const label = create(
+      "label",
+      "",
+      task.unit ? `Your answer (${task.unit})` : "Your answer",
+    );
+    const input = create("input");
+    input.type = "number";
+    input.step = "any";
+    input.inputMode = "decimal";
+    input.setAttribute(
+      "aria-label",
+      task.unit ? `Your answer in ${task.unit}` : "Your answer",
+    );
+    label.appendChild(input);
+    stage.appendChild(label);
+    const assess = () => {
+      const value = input.value.trim();
+      if (!value || !Number.isFinite(Number(value))) {
+        error.textContent = "Enter a number first.";
+        return;
+      }
+      submit(
+        Math.abs(Number(value) - Number(task.answer)) <=
+          (task.tolerance ?? 0.01),
+      );
+    };
+    check(assess);
+    input.addEventListener("keydown", (event) => {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        assess();
+      }
+    });
+  } else if (task.type === "choice") {
+    if (
+      task.fig &&
+      typeof FIG !== "undefined" &&
+      typeof FIG[task.fig] === "function"
+    ) {
+      const figure = create("div");
+      const rendered = FIG[task.fig]();
+      if (typeof rendered === "string") {
+        const drawing = svgMarkup(rendered);
+        if (drawing) figure.appendChild(drawing);
+      } else figure.appendChild(rendered);
+      stage.appendChild(figure);
+    }
+    shuffle(task.o.map((label, index) => ({ label, index }))).forEach(
+      ({ label, index }) => {
+        const option = button(label, () => submit(index === task.a));
+        option.dataset.answer = String(index);
+        stage.appendChild(option);
+      },
+    );
+  } else {
+    stage.appendChild(
+      create(
+        "p",
+        "ex-error",
+        "This exercise could not load. Return to the lesson.",
+      ),
+    );
+  }
+  const help = button(
+    "Help: show a hint (this attempt becomes assisted)",
+    () => {
+      if (submitted || peeked) return;
+      peeked = true;
+      help.disabled = true;
+      host.appendChild(
+        create(
+          "p",
+          "ex-hint",
+          task.hint ||
+            "Return to the lesson and compare the example with this question.",
+        ),
+      );
+      onPeek();
+    },
+    "ex-help",
+  );
+  host.appendChild(help);
+  if (task.cite) host.appendChild(create("p", "ex-cite", task.cite));
+  host.addEventListener("click", (event) => event.stopPropagation());
+  return host;
+}
+
+const ITEMS = [{"id": "sk-pillars-what", "concept": "pillars", "type": "recall", "q": "Visual components: WHAT are they? Key words.", "items": [{"label": "space", "accept": ["space", "spatial", "screen shape", "frame"]}, {"label": "line and shape", "accept": ["line", "shape"]}, {"label": "tone and color", "accept": ["tone", "color", "colour", "hue"]}, {"label": "movement and rhythm", "accept": ["movement", "motion", "rhythm"]}], "why": "The seven visual components are space, line, shape, tone, color, movement, and rhythm.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S16 p20, p22"}, {"id": "sk-pillars-why", "concept": "pillars", "type": "recall", "q": "Visual components: WHY do they matter? Key words.", "items": [{"label": "contrast", "accept": ["contrast", "difference", "different"]}, {"label": "affinity", "accept": ["affinity", "similar", "similarity", "same"]}, {"label": "attention", "accept": ["attention", "attract", "focus", "eye"]}, {"label": "intensity", "accept": ["intensity", "intense", "energy", "emotion"]}], "why": "Controlling contrast and affinity in each component directs attention and raises or lowers emotional intensity.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S16 p20, p49-50"}, {"id": "sk-pillars-how", "concept": "pillars", "type": "recall", "q": "Visual components: HOW do you apply them? Key words.", "items": [{"label": "tone", "accept": ["tone", "light", "dark", "bright", "shadow"]}, {"label": "line", "accept": ["line", "lines", "leading"]}, {"label": "action button", "accept": ["button", "cta", "call to action", "action"]}, {"label": "guide the eye", "accept": ["guide", "lead", "eye", "direct", "point"]}], "why": "Use tone to make the action button stand out and lines to guide the eye toward it.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S16 p46, p49; W9S18 p39"}, {"id": "sk-contrast-affinity-what", "concept": "contrast-affinity", "type": "recall", "q": "Contrast vs affinity: WHAT are they? Key words.", "items": [{"label": "contrast = difference", "accept": ["difference", "different", "differ", "opposite"]}, {"label": "affinity = similarity", "accept": ["similar", "similarity", "same", "alike"]}], "why": "Contrast is difference and affinity is similarity.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S16 p20"}, {"id": "sk-contrast-affinity-why", "concept": "contrast-affinity", "type": "recall", "q": "Contrast vs affinity: WHY does it matter? Key words.", "items": [{"label": "intensity", "accept": ["intensity", "intense", "energy", "excite"]}, {"label": "attention", "accept": ["attention", "attract", "stand out", "notice", "eye"]}, {"label": "predictable / calm", "accept": ["predictable", "calm", "lower", "less intense", "harmony", "boring"]}], "why": "Contrast raises intensity and attracts attention, while affinity lowers intensity and feels predictable.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S16 p20"}, {"id": "sk-contrast-affinity-how", "concept": "contrast-affinity", "type": "recall", "q": "Contrast vs affinity: HOW do you apply it? Key words.", "items": [{"label": "harmonious page", "accept": ["harmon", "consistent", "unified", "affinity", "similar"]}, {"label": "contrast", "accept": ["contrast", "stand out", "pop", "different"]}, {"label": "CTA", "accept": ["cta", "button", "call to action", "sign up", "action"]}], "why": "Keep the page harmonious with affinity, then contrast the one CTA visitors should notice.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p40"}, {"id": "sk-linear-motif-what", "concept": "linear-motif", "type": "recall", "q": "Linear motif: WHAT is it? Key words.", "items": [{"label": "lines", "accept": ["line", "lines"]}, {"label": "arrangement", "accept": ["arrange", "arrangement", "layout", "composition", "frame"]}, {"label": "closure", "accept": ["closure", "imaginary", "implied", "invisible"]}], "why": "Linear motif is the arrangement of still or moving lines in a frame, including imaginary lines made through closure.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S16 p38-39"}, {"id": "sk-linear-motif-why", "concept": "linear-motif", "type": "recall", "q": "Linear motif: WHY does it matter? Key words.", "items": [{"label": "attention", "accept": ["attention", "focus", "notice"]}, {"label": "guide the eye", "accept": ["eye", "guide", "lead", "direct", "where"]}, {"label": "intensity", "accept": ["intensity", "intense", "energy", "tension"]}], "why": "Lines control where the eye goes and attention lands, and their arrangement changes visual intensity.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S16 p37, p39, p41, p46"}, {"id": "sk-linear-motif-how", "concept": "linear-motif", "type": "recall", "q": "Linear motif: HOW do you apply it? Key words.", "items": [{"label": "squint", "accept": ["squint", "blur"]}, {"label": "dominant lines", "accept": ["dominant", "main line", "strongest", "strong line"]}, {"label": "lead to subject", "accept": ["lead", "point", "toward", "guide", "direct", "subject", "action"]}], "why": "Squint at the layout, find the dominant lines, and arrange them to lead toward the subject or action.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S16 p39, p46"}, {"id": "sk-color-what", "concept": "color", "type": "recall", "q": "Color: WHAT are the three controls? Key words.", "items": [{"label": "hue", "accept": ["hue", "which color"]}, {"label": "brightness", "accept": ["brightness", "bright", "light", "dark", "value"]}, {"label": "saturation", "accept": ["saturation", "saturated", "vivid", "muted", "desaturated"]}], "why": "Hue is which color, brightness is light or dark, and saturation is vivid or muted.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p21-22, p37-39"}, {"id": "sk-color-why", "concept": "color", "type": "recall", "q": "Color: WHY does it matter? Key words.", "items": [{"label": "emotion / mood", "accept": ["emotion", "feeling", "mood", "feel"]}, {"label": "attention", "accept": ["attention", "notice", "eye", "focus"]}, {"label": "brand story", "accept": ["brand", "story"]}], "why": "Color shapes emotion, mood, and attention, and choices should be justified by the brand story.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p36"}, {"id": "sk-color-how", "concept": "color", "type": "recall", "q": "Color: HOW do you apply it? Key words.", "items": [{"label": "hue association", "accept": ["association", "meaning", "blue", "trust", "hue"]}, {"label": "brightness for the action", "accept": ["bright", "emphasi", "cta", "button", "action"]}, {"label": "saturation for energy", "accept": ["saturat", "vivid", "muted", "energy"]}], "why": "Pick a hue for its association like blue for trust, use brightness to emphasize the CTA, and set saturation for the intended energy.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p36-39"}, {"id": "sk-color-story-what", "concept": "color-story", "type": "recall", "q": "Complementary vs analogous: WHAT are they? Key words.", "items": [{"label": "complementary = opposite", "accept": ["complement", "opposite", "across"]}, {"label": "analogous = neighbors", "accept": ["analog", "neighbor", "neighbour", "adjacent", "next to", "beside"]}], "why": "Complementary colors are opposites on the wheel and analogous colors are neighbors.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p40"}, {"id": "sk-color-story-why", "concept": "color-story", "type": "recall", "q": "Complementary vs analogous: WHY does it matter? Key words.", "items": [{"label": "contrast / tension", "accept": ["tension", "contrast", "conflict", "clash"]}, {"label": "calm / continuity", "accept": ["calm", "continuity", "harmony", "harmonious", "peace", "unity"]}], "why": "Opposites create contrast and tension, while neighbors create calm and continuity.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p40-42"}, {"id": "sk-color-story-how", "concept": "color-story", "type": "recall", "q": "Complementary vs analogous: HOW do you apply it? Key words.", "items": [{"label": "match story states", "accept": ["story", "state", "scene", "arc", "problem", "resolution"]}, {"label": "opposite-color button", "accept": ["button", "cta", "opposite", "complementary"]}, {"label": "harmonious page", "accept": ["harmon", "analogous", "calm", "consistent"]}], "why": "Plan palettes to match story states, or put a complementary colored CTA button on an analogous, harmonious page.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p36-43"}, {"id": "sk-movement-what", "concept": "movement", "type": "recall", "q": "Movement: WHAT is it? Key words.", "items": [{"label": "objects", "accept": ["object", "subject", "thing"]}, {"label": "camera", "accept": ["camera", "pan", "zoom"]}, {"label": "viewer attention", "accept": ["eye", "attention", "viewer"]}, {"label": "matching vs conflicting", "accept": ["match", "conflict", "sudden", "consistent", "affinity", "contrast"]}], "why": "Movement comes from objects, the camera, or the viewer's eye, and matching movement creates affinity while sudden or conflicting movement creates contrast.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p44-47, p49"}, {"id": "sk-movement-why", "concept": "movement", "type": "recall", "q": "Movement: WHY does it matter? Key words.", "items": [{"label": "attention", "accept": ["attention", "attract", "eye", "notice"]}, {"label": "controlled", "accept": ["control", "consistent", "stable", "calm", "smooth"]}, {"label": "tension / surprise", "accept": ["tension", "surprise", "instab", "unstable", "disrupt"]}], "why": "Movement attracts attention; consistency feels controlled while disruption creates tension, instability, or surprise.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p44, p49"}, {"id": "sk-movement-how", "concept": "movement", "type": "recall", "q": "Movement: HOW do you apply it? Key words.", "items": [{"label": "conflicting motion in problem", "accept": ["conflict", "chaotic", "chaos", "jerky", "opposing", "shaky"]}, {"label": "matching motion in resolution", "accept": ["match", "smooth", "sync", "steady", "resolution"]}, {"label": "emotional effect", "accept": ["emotion", "feel", "relief", "tension", "effect"]}], "why": "Show conflicting motion during the problem, then smooth matching motion in the resolution, and explain the emotional shift from tension to relief.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p45, p49"}, {"id": "sk-rhythm-what", "concept": "rhythm", "type": "recall", "q": "Rhythm: WHAT is it? Key words.", "items": [{"label": "pattern", "accept": ["pattern"]}, {"label": "repetition", "accept": ["repeat", "repetition", "repeated"]}, {"label": "tempo", "accept": ["tempo", "pace", "speed", "timing"]}, {"label": "alternation", "accept": ["alternat"]}], "why": "Rhythm is a visual pattern made through repetition, tempo, or alternation.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p50-53"}, {"id": "sk-rhythm-why", "concept": "rhythm", "type": "recall", "q": "Rhythm: WHY does it matter? Key words.", "items": [{"label": "steady = affinity", "accept": ["steady", "affinity", "regular", "consistent", "predictable"]}, {"label": "disrupted = contrast", "accept": ["disrupt", "break", "contrast", "change"]}, {"label": "attention", "accept": ["attention", "notice", "eye", "focus"]}], "why": "A steady pattern creates affinity, while a disrupted pattern creates contrast and draws attention.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p51-53"}, {"id": "sk-rhythm-how", "concept": "rhythm", "type": "recall", "q": "Rhythm: HOW do you apply it? Key words.", "items": [{"label": "establish a pattern", "accept": ["establish", "regular", "steady", "consistent", "pattern", "cuts"]}, {"label": "break it deliberately", "accept": ["change", "break", "disrupt", "shift", "switch"]}, {"label": "key moment", "accept": ["moment", "key", "climax", "important", "reveal"]}], "why": "Establish a regular editing pattern, then deliberately break it at the key moment.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p51-53"}, {"id": "sk-funnel-what", "concept": "funnel", "type": "recall", "q": "Funnel: WHAT is it? Key words.", "items": [{"label": "Facebook ad", "accept": ["ad", "facebook", "fb", "meta"]}, {"label": "landing page", "accept": ["landing", "page", "site"]}, {"label": "action", "accept": ["action", "cta", "signup", "sign up", "reservation", "email"]}], "why": "A funnel connects a Facebook ad to a landing page that asks the visitor for one action.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p58"}, {"id": "sk-funnel-why", "concept": "funnel", "type": "recall", "q": "Funnel: WHY does it matter? Key words.", "items": [{"label": "real visitor actions", "accept": ["real", "actual", "visitor", "behavior", "behaviour"]}, {"label": "validate demand", "accept": ["test", "validat", "demand", "market", "want"]}], "why": "Real visitor actions test whether the market actually wants the product.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p57"}, {"id": "sk-funnel-how", "concept": "funnel", "type": "recall", "q": "Funnel: HOW do you build the page? Key words.", "items": [{"label": "hero sets expectations", "accept": ["hero", "expectation"]}, {"label": "benefits fulfill", "accept": ["benefit", "fulfill", "fulfil"]}, {"label": "benefit 3 surprises", "accept": ["surprise", "third benefit", "benefit 3"]}, {"label": "CTA and reservation", "accept": ["cta", "call to action", "reservation", "reserve"]}], "why": "The hero sets expectations, benefits 1 and 2 fulfill them, benefit 3 surprises, and CTAs lead to the reservation.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W9S18 p58"}, {"id": "sk-persona-what", "concept": "persona", "type": "recall", "q": "Persona: WHAT is it? Key words.", "items": [{"label": "type of real user", "accept": ["real", "user", "type", "archetype", "customer"]}, {"label": "behavior", "accept": ["behavior", "behaviour", "activit", "habit"]}, {"label": "needs and goals", "accept": ["need", "goal", "motivation"]}], "why": "A persona models a type of real user who shares behavior, needs, and goals.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S15 p17, p31"}, {"id": "sk-persona-why", "concept": "persona", "type": "recall", "q": "Persona: WHY does it matter? Key words.", "items": [{"label": "focus the team", "accept": ["focus", "align", "team", "direct"]}, {"label": "specific needs", "accept": ["specific", "need"]}, {"label": "avoid broad features", "accept": ["broad", "feature", "everyone", "bloat", "unusable"]}], "why": "Specific needs focus the team and prevent broad, unusable features built for everyone.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S15 p19, p21"}, {"id": "sk-persona-how", "concept": "persona", "type": "recall", "q": "Persona: HOW do you build and use one? Key words.", "items": [{"label": "patterns", "accept": ["pattern", "activit", "motivation", "aptitude", "skill"]}, {"label": "primary and secondary", "accept": ["primary", "secondary"]}, {"label": "feature to need", "accept": ["feature", "message", "connect", "scenario", "need"]}], "why": "Find patterns in activities, motivations, aptitudes, and skills, name a primary and secondary persona, and tie each feature or message to that user's need.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W8S15 p24-26, p29, p31"}, {"id": "sk-hero-what", "concept": "hero", "type": "recall", "q": "Hero's Journey and StoryBrand: WHAT are they? Key words.", "items": [{"label": "departure", "accept": ["departure", "depart", "leave"]}, {"label": "initiation", "accept": ["initiation", "trial", "challenge"]}, {"label": "return transformed", "accept": ["return", "transform"]}, {"label": "StoryBrand seven steps", "accept": ["storybrand", "story brand", "guide", "plan", "seven"]}], "why": "The Hero's Journey is departure, initiation, and return transformed, and StoryBrand turns it into hero, problem, guide, plan, call to action, overcome problem, success.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W10S20 p31-32, p37-38"}, {"id": "sk-hero-why", "concept": "hero", "type": "recall", "q": "Hero's Journey: WHY use it in marketing? Key words.", "items": [{"label": "empathy", "accept": ["empathy", "empathize", "relate", "connect"]}, {"label": "emotion", "accept": ["emotion", "emotional", "feeling"]}, {"label": "functionality", "accept": ["function", "feature", "proof", "practical"]}], "why": "Story builds empathy by combining functionality with emotional proof.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W10S20 p11, p157"}, {"id": "sk-hero-how", "concept": "hero", "type": "recall", "q": "Hero's Journey: HOW do you apply it? Key words.", "items": [{"label": "customer is hero", "accept": ["customer", "user", "hero"]}, {"label": "problem is villain", "accept": ["villain", "problem"]}, {"label": "brand is guide", "accept": ["guide", "mentor", "brand"]}, {"label": "transformation", "accept": ["transform", "success", "outcome", "after"]}], "why": "Make the customer the hero, the problem the villain, and the brand the guide, then show the transformed outcome.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W10S20 p38-39"}, {"id": "sk-media-what", "concept": "media", "type": "recall", "q": "Owned, earned, paid: WHAT are they? Key words.", "items": [{"label": "owned = control", "accept": ["owned", "own", "control"]}, {"label": "earned = organic", "accept": ["earned", "organic", "share", "review", "press", "word of mouth"]}, {"label": "paid = purchased", "accept": ["paid", "purchase", "bought", "buy", "influencer"]}], "why": "Owned media is controlled by the brand, earned is free attention from others like shares and press, and paid is purchased promotion including influencer deals.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p18"}, {"id": "sk-media-why", "concept": "media", "type": "recall", "q": "Owned, earned, paid: WHY does it matter? Key words.", "items": [{"label": "mix reinforces", "accept": ["mix", "reinforce", "together", "combine", "support"]}, {"label": "measurable KPIs", "accept": ["measur", "kpi", "metric", "data", "track"]}, {"label": "RoAS", "accept": ["roas", "ad spend", "return"]}], "why": "A mix lets channels reinforce each other, and paid media gives measurable KPIs like RoAS.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p18-20"}, {"id": "sk-media-how", "concept": "media", "type": "recall", "q": "Owned, earned, paid: HOW do you apply it? Key words.", "items": [{"label": "classify the channel", "accept": ["classify", "owned", "earned", "paid", "channel"]}, {"label": "concrete example", "accept": ["example", "website", "instagram", "tiktok", "email", "review", "press", "ad"]}, {"label": "job for this product", "accept": ["job", "role", "purpose", "goal", "product"]}], "why": "Classify a concrete channel as owned, earned, or paid and explain its job for this product.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p18"}, {"id": "sk-fb-ad-what", "concept": "fb-ad", "type": "recall", "q": "Facebook ad: WHAT are the parts? Key words.", "items": [{"label": "image", "accept": ["image", "photo", "visual", "video", "creative"]}, {"label": "headline", "accept": ["headline"]}, {"label": "primary text", "accept": ["primary text", "text", "copy", "caption"]}, {"label": "CTA", "accept": ["cta", "button", "call to action"]}], "why": "The six parts are page name, primary text above the image, the image, then headline, description, and CTA below.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p31"}, {"id": "sk-fb-ad-why", "concept": "fb-ad", "type": "recall", "q": "Facebook ad: WHY does the structure matter? Key words.", "items": [{"label": "image", "accept": ["image", "visual", "photo"]}, {"label": "headline", "accept": ["headline"]}, {"label": "most important", "accept": ["most important", "attention", "first", "scroll", "stop"]}], "why": "The image and headline are the most important parts because they win attention first.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p28"}, {"id": "sk-fb-ad-how", "concept": "fb-ad", "type": "recall", "q": "Facebook ad: HOW do you design one? Key words.", "items": [{"label": "attention order", "accept": ["order", "attention", "first", "priority"]}, {"label": "image first", "accept": ["image", "visual", "photo"]}, {"label": "headline second", "accept": ["headline"]}, {"label": "each part a job", "accept": ["job", "role", "purpose"]}], "why": "Design in attention order, image then headline then text then the rest, giving each part a concrete job for the product.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p31-32"}, {"id": "sk-funnel-stages-what", "concept": "funnel-stages", "type": "recall", "q": "TOFU, MOFU, BOFU: WHAT are they? Key words.", "items": [{"label": "TOFU = attention", "accept": ["tofu", "top", "attention"]}, {"label": "MOFU = trust", "accept": ["mofu", "middle", "trust", "authority"]}, {"label": "BOFU = action", "accept": ["bofu", "bottom", "action", "convert", "purchase"]}], "why": "TOFU seeks attention, MOFU builds trust and authority, and BOFU drives a specific action.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p34, p36, p38"}, {"id": "sk-funnel-stages-why", "concept": "funnel-stages", "type": "recall", "q": "TOFU, MOFU, BOFU: WHY do stages matter? Key words.", "items": [{"label": "awareness levels", "accept": ["awareness", "aware", "level", "five"]}, {"label": "unaware to most aware", "accept": ["unaware", "most aware"]}, {"label": "overlap", "accept": ["overlap"]}], "why": "People sit at one of five awareness levels from unaware to most aware, and the stages overlap.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p33-38"}, {"id": "sk-funnel-stages-how", "concept": "funnel-stages", "type": "recall", "q": "TOFU, MOFU, BOFU: HOW do you apply them? Key words.", "items": [{"label": "behavior signals", "accept": ["search", "behavior", "behaviour", "engagement", "data", "signal"]}, {"label": "cold: useful content", "accept": ["cold", "entertain", "useful", "value"]}, {"label": "warm: education", "accept": ["warm", "educat", "persua"]}, {"label": "hot: proof and offer", "accept": ["hot", "proof", "offer", "testimonial"]}], "why": "Infer awareness from behavior signals, then give cold people useful content, warm people persuasive education, and hot people proof and a direct offer.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p33-38"}, {"id": "sk-super-ads-what", "concept": "super-ads", "type": "recall", "q": "Super Ad: WHAT is it? Key words.", "items": [{"label": "TOFU ad", "accept": ["tofu", "top"]}, {"label": "MOFU elements", "accept": ["mofu", "middle"]}, {"label": "BOFU elements", "accept": ["bofu", "bottom"]}], "why": "A Super Ad is a TOFU ad that also includes MOFU and BOFU elements.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p40"}, {"id": "sk-super-ads-why", "concept": "super-ads", "type": "recall", "q": "Super Ad: WHY use one? Key words.", "items": [{"label": "small budget", "accept": ["budget", "small", "cheap", "limited", "money"]}, {"label": "validation", "accept": ["validat", "test"]}], "why": "Swain recommends Super Ads during validation because budgets are small.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p40"}, {"id": "sk-super-ads-how", "concept": "super-ads", "type": "recall", "q": "Super Ad: HOW do you write one? Key words.", "items": [{"label": "hook", "accept": ["hook", "attention", "grab"]}, {"label": "why this product", "accept": ["why", "benefit", "reason", "trust", "product"]}, {"label": "action plus offer", "accept": ["offer", "action", "cta", "call to action", "reserve"]}], "why": "Open with an attention hook, explain why this product, and close with an action plus an offer.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S21 p44"}, {"id": "sk-audiences-what", "concept": "audiences", "type": "recall", "q": "Core, Custom, Lookalike: WHAT are they? Key words.", "items": [{"label": "Core = selected traits", "accept": ["core", "trait", "demographic", "interest"]}, {"label": "Custom = your own data", "accept": ["custom", "own data", "retarget", "existing", "past", "list"]}, {"label": "Lookalike = similar new people", "accept": ["lookalike", "similar", "seed"]}], "why": "Core uses manually selected traits, Custom uses your own interaction data, and Lookalike finds similar new people from a Custom seed.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S22 p22-24"}, {"id": "sk-audiences-why", "concept": "audiences", "type": "recall", "q": "Audiences: WHY do they matter? Key words.", "items": [{"label": "test response", "accept": ["test", "response", "respond"]}, {"label": "right group", "accept": ["group", "people", "persona", "target"]}], "why": "The audience is the group of people whose response you are testing.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S22 p22"}, {"id": "sk-audiences-how", "concept": "audiences", "type": "recall", "q": "Audiences: HOW do you set one up? Key words.", "items": [{"label": "persona traits", "accept": ["persona", "trait"]}, {"label": "500K to 3M reach", "accept": ["500", "3 million", "3m", "reach", "size"]}, {"label": "2 or 3 interests", "accept": ["interest", "layer"]}, {"label": "1 to 2% lookalike", "accept": ["1%", "2%", "1 to 2", "1-2", "lookalike"]}], "why": "Map persona traits, layer two or three interests, aim for 500,000 to 3,000,000 reach, and start lookalikes at 1 to 2%.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S22 p24, p42, p44"}, {"id": "sk-zero-budget-what", "concept": "zero-budget", "type": "recall", "q": "Zero-budget traffic: WHAT is it? Key words.", "items": [{"label": "useful content", "accept": ["content", "post", "blog", "video", "unpaid"]}, {"label": "community", "accept": ["community", "forum", "reddit", "group", "engag"]}, {"label": "creators", "accept": ["creator", "influencer", "collab"]}], "why": "Zero-budget traffic brings visitors through useful content, unpaid social posts, community engagement, and unpaid creator collaborations.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W12S24 p19"}, {"id": "sk-zero-budget-why", "concept": "zero-budget", "type": "recall", "q": "Zero-budget traffic: WHY does it matter? Key words.", "items": [{"label": "relevant traffic", "accept": ["relevant", "traffic", "visitor", "target"]}, {"label": "measure response", "accept": ["measur", "response", "data", "test"]}], "why": "Relevant traffic gives you people whose response to the page can be measured.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W12S24 p18-19"}, {"id": "sk-zero-budget-how", "concept": "zero-budget", "type": "recall", "q": "Zero-budget traffic: HOW do you get it? Key words.", "items": [{"label": "Dream 100", "accept": ["dream 100", "dream"]}, {"label": "Trojan Horse", "accept": ["trojan", "feature them", "feature the creator"]}, {"label": "relationships first", "accept": ["relationship", "before asking", "give first", "build"]}, {"label": "tracked links", "accept": ["track", "utm", "link"]}], "why": "Build relationships with your Dream 100, use the Trojan Horse by featuring creators in your content, and measure with tracked links.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W12S24 p20; W13S25 p13, p15"}, {"id": "sk-ctr-what", "concept": "ctr", "type": "recall", "q": "CTR: WHAT is it? Key words.", "items": [{"label": "clicks", "accept": ["click"]}, {"label": "impressions", "accept": ["impression", "views", "seen"]}, {"label": "x 100", "accept": ["100", "percent", "%"]}, {"label": "interest", "accept": ["interest"]}], "why": "CTR is clicks divided by impressions times 100, and it measures interest in the ad.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W13S25 p11; W11S22 p27"}, {"id": "sk-ctr-why", "concept": "ctr", "type": "recall", "q": "CTR: WHY does it matter? Key words.", "items": [{"label": "creative", "accept": ["creative", "message", "ad", "copy"]}, {"label": "audience", "accept": ["audience", "targeting", "target"]}, {"label": "connect", "accept": ["connect", "resonate", "relevan", "interest"]}], "why": "CTR shows whether the creative and the audience connect.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S22 p27"}, {"id": "sk-ctr-how", "concept": "ctr", "type": "recall", "q": "CTR: HOW do you use it? Key words.", "items": [{"label": "3%+ excellent", "accept": ["3%", "excellent"]}, {"label": "below 1% revise", "accept": ["below 1", "under 1", "revis", "1%"]}, {"label": "low CTR: fix ad or targeting", "accept": ["creative", "message", "targeting", "audience"]}, {"label": "high CTR, low CVR: fix page", "accept": ["page", "offer", "landing"]}], "why": "3% or more is excellent and below 1% needs revision; low CTR means fix the message or targeting, and high CTR with low CVR means fix the page or offer.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W13S25 p12, p16; W11S22 p27"}, {"id": "sk-cvr-what", "concept": "cvr", "type": "recall", "q": "CVR: WHAT is it? Key words.", "items": [{"label": "conversions", "accept": ["conversion", "convert", "signup", "sign up"]}, {"label": "clicks", "accept": ["click"]}, {"label": "x 100", "accept": ["100", "percent", "%"]}, {"label": "email signup", "accept": ["email"]}], "why": "CVR is conversions divided by clicks times 100, where the conversion is an authentic email signup.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W13S25 p13"}, {"id": "sk-cvr-why", "concept": "cvr", "type": "recall", "q": "CVR: WHY does it matter? Key words.", "items": [{"label": "intent", "accept": ["intent", "intend", "want"]}, {"label": "trust", "accept": ["trust", "credib"]}, {"label": "motivation", "accept": ["motivat"]}], "why": "CVR measures intent and reflects trust and motivation.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W11S22 p27"}, {"id": "sk-cvr-how", "concept": "cvr", "type": "recall", "q": "CVR: HOW do you use it? Key words.", "items": [{"label": "20%+ validated", "accept": ["20", "validat"]}, {"label": "11 to 19% medium", "accept": ["medium", "11"]}, {"label": "high CTR, low CVR: fix page", "accept": ["page", "offer", "landing"]}, {"label": "low CTR, high CVR: fix creative", "accept": ["creative", "targeting", "ad"]}], "why": "20% or more meets the validation threshold and 11 to 19% is medium; high CTR with low CVR means fix the page or offer, and low CTR with high CVR means fix the creative or targeting.", "hint": "Think about what a grader would circle in a full-credit answer.", "cite": "W13S25 p14, p16"}];
+const KEY = "acad185-skeleton-v1", TITLE = "Answer skeletons: What / Why / How";
+
+let S = JSON.parse(localStorage.getItem(KEY) || "null");
+const fresh = () => ({ queue: ITEMS.map(i => i.id).sort(() => Math.random() - 0.5), clean: {} });
+if (!S || !Array.isArray(S.queue)) S = fresh();
+S.queue = S.queue.filter(id => ITEMS.some(i => i.id === id));
+const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+const app = document.getElementById("app");
+function paint() {
+  app.innerHTML = "";
+  const mastered = ITEMS.filter(i => (S.clean[i.id] || 0) >= 2).length;
+  const top = document.createElement("div"); top.className = "top";
+  top.innerHTML = `<h1>${TITLE}</h1><span class="meta">${mastered}/${ITEMS.length} locked in</span>`;
+  const bar = document.createElement("div"); bar.className = "bar";
+  bar.innerHTML = `<i style="width:${(100 * mastered / ITEMS.length).toFixed(1)}%"></i>`;
+  app.append(top, bar);
+  if (!S.queue.length) {
+    const d = document.createElement("p"); d.className = "done";
+    d.textContent = "All locked in twice. Run it once more right before bed and once tomorrow morning.";
+    app.appendChild(d);
+  } else {
+    const task = ITEMS.find(i => i.id === S.queue[0]);
+    let peeked = false;
+    const card = renderExercise(task, (ok) => {
+      const id = S.queue.shift();
+      S.clean[id] = ok && !peeked ? (S.clean[id] || 0) + 1 : 0;
+      if ((S.clean[id] || 0) < 2) S.queue.splice(Math.min(3, S.queue.length), 0, id);
+      save();
+      const next = document.createElement("button"); next.className = "next";
+      next.textContent = S.queue.length ? "Next" : "Finish";
+      next.onclick = paint; app.appendChild(next); next.focus();
+    }, () => { peeked = true; });
+    app.appendChild(card);
+    const first = card.querySelector("input"); if (first) first.focus();
+  }
+  const reset = document.createElement("button"); reset.className = "ghost";
+  reset.textContent = "Start the loop over";
+  reset.onclick = () => { S = fresh(); save(); paint(); };
+  const home = document.createElement("a"); home.className = "home"; home.href = "./"; home.textContent = "Back to the site";
+  app.append(reset, home);
+}
+paint();
+</script></body></html>
