@@ -309,7 +309,7 @@
           "Cost per lead",
         ];
         app.innerHTML = `<h1>Funnel math</h1><div class="meta">Problem ${S.done + 1}. ${S.clean} solved with no help. ${teach ? "Learning mode: formulas shown." : "Formulas hidden. Use Show formula if stuck."}</div>
-  <div class="given">${P.given}</div>
+  <details ${S.done < 2 ? "open" : ""} style="margin:0 0 14px;background:#ffffff08;border-radius:10px;padding:10px 14px;line-height:1.55"><summary style="cursor:pointer;font-weight:700">The words, in plain English</summary><b>Impression</b> = 1 time your ad shows on someone's screen.<br><b>CPM</b> = cost per 1,000 impressions (M = Roman 1,000). $25 CPM = $25 buys 1,000 showings.<br><b>CTR</b> (click-through rate) = of everyone who SAW it, the % who clicked.<br><b>CVR</b> (conversion rate) = of everyone who CLICKED, the % who gave their email.<br><b>Lead</b> = one person who gave their email. <b>Cost per lead</b> = dollars paid per email.</details><div class="given">${P.given}</div>
   <div class="funnel">${labels.map((l, i) => `<div class="box ${values[i] !== null ? "on" : ""}"><b>${l}</b><span>${values[i] ?? "?"}</span></div>`).join("")}</div>
   <div class="step">${st.q}</div><div class="formula" id="f">${teach ? st.f : ""}</div><div id="in"></div><div id="fb"></div>
   ${teach ? "" : '<button class="help" id="h">Show formula (counts as help)</button>'}
