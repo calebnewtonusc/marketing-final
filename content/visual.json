@@ -3,1057 +3,692 @@
     "id": "pillars",
     "title": "Pillars of Visual Storytelling",
     "cite": "W8S16",
-    "oneLiner": "Every picture is built from seven ingredients (space, line, shape, tone, color, movement, rhythm), and turning each one up or down changes where people look and how they feel.",
+    "oneLiner": "Seven components: space, line, shape, tone, color, movement, rhythm.",
     "teach": [
       {
-        "h": "Where this comes from",
-        "body": "Swain borrows theory and technique from cinematography, through USC Prof Bruce Block's book, and applies it to funnel conversion. The idea is that a landing page, ad, or video is a frame just like a movie shot, so the same rules for steering attention apply.",
+        "h": "Pictures can persuade",
+        "body": "A landing page is a web page asking someone to act. Its pictures and layout can direct attention before anyone reads.",
         "cite": "W8S16 p13"
       },
       {
-        "h": "Shapes carry feelings: Kiki and Buuba",
-        "body": "Swain opens with a psych experiment: one shape is named Kiki and one is named Buuba, and the class guesses which is which. The lesson he draws is that a storyteller can choose visual cues, here shapes, to influence how the audience feels about the imagery.",
-        "cite": "W8S16 p18"
+        "h": "Seven things you can change",
+        "body": "Bruce Block names seven visual components: space, line, shape, tone, color, movement, and rhythm. These are the pillars.",
+        "cite": "W8S16 p19-20"
       },
       {
-        "h": "The seven basic visual elements",
-        "body": "The pillars are the seven basic visual components: space, line, shape, tone, color, movement, and rhythm. Swain tells you to think of them as the physics of visual storytelling. They are the building blocks of any image.",
-        "cite": "W8S16 p19"
+        "h": "Space, line, shape",
+        "body": "Space is the arrangement and feeling of depth. Line is an edge or direction. Shape is an outline, such as a circle.",
+        "cite": "W8S16 p20, p22, p37"
       },
       {
-        "h": "One dial on every pillar: contrast vs affinity",
-        "body": "Each of the seven components can be pushed toward contrast (difference) or affinity (similarity). By manipulating that level, a creator controls the audience's emotional response and guides their attention. So the pillars are what you adjust, and contrast/affinity is how you adjust them.",
+        "h": "Tone and color",
+        "body": "Tone means light and dark. Color means the colors you choose. A bright button against a dark background catches attention.",
+        "cite": "W8S16 p20, p49; W9S18 p39"
+      },
+      {
+        "h": "Movement and rhythm",
+        "body": "Movement is change in position or attention. Rhythm is a repeating pattern, like evenly spaced shapes or regularly timed video cuts.",
+        "cite": "W9S18 p44, p50-51"
+      },
+      {
+        "h": "What the pillars control",
+        "body": "Make elements different for contrast; make them similar for affinity. These choices change where viewers look and how intensely they react.",
         "cite": "W8S16 p20"
       },
       {
-        "h": "Space",
-        "body": "Space is categorized three ways: the physical space in front of the camera, how that space appears on a 2D screen, and the size and shape of the screen itself. Depth cues include vanishing point, textural diffusion, tonal separation, color separation, and focus. Our eyes are drawn to vanishing points, so creating one is a way to control attention.",
-        "cite": "W8S16 p22"
-      },
-      {
-        "h": "Types of space",
-        "body": "Flat space (almost all of The Grand Budapest Hotel) creates high affinity. Deep space (Inception, especially its vanishing points) is very high contrast. Limited space (Inglourious Basterds) mixes deep and flat cues to keep attention in one area, and ambiguous space lacks clear depth cues, which creates uncertainty and can raise intensity.",
-        "cite": "W8S16 p31"
-      },
-      {
-        "h": "Line, shape, and tone",
-        "body": "Line is a result of tonal contrast, shapes are all built from lines, and Swain calls line the most important component because it also controls space, movement, rhythm, and attention. Tone is the brightness of objects from black to white, controlled by art direction, lighting, and exposure. Color, movement, and rhythm were covered the following week in W9S18.",
-        "cite": "W8S16 p37"
+        "h": "Use two deliberately",
+        "body": "For a signup page, use tone to brighten the signup button and line to lead the eye toward it. Each choice has a job.",
+        "cite": "W8S16 p13, p46, p49; W9S18 p39"
       }
     ],
-    "what": "The pillars of visual storytelling are Bruce Block's seven basic visual components: space, line, shape, tone, color, movement, and rhythm. Swain calls them the physics of visual storytelling, the parts every image is made of.",
-    "why": "Each pillar can be pushed toward contrast or affinity, and that lets a creator control the viewer's emotional response and where their attention goes. Swain teaches it because a product creator can use the same cinematography rules to raise funnel conversion.",
-    "how": "A product lead audits a landing page pillar by pillar: where is the vanishing point or diagonal line pointing (space, line), what is brightest (tone), which color pops (color), what moves first (movement), and is the pacing steady or broken (rhythm). Then they set each pillar so the eye lands on the hero message and the CTA, using contrast where they want attention and affinity everywhere else.",
+    "what": "Seven components: space, line, shape, tone, color, movement, rhythm.",
+    "why": "Their contrast or similarity controls attention and emotional intensity.",
+    "how": "Name two components and explain how each guides attention toward your page goal.",
     "keyPoints": [
       {
         "part": "what",
-        "text": "Names the seven components: space, line, shape, tone, color, movement, rhythm.",
-        "cite": "W8S16 p20"
-      },
-      {
-        "part": "what",
-        "text": "Credits the framework to Prof Bruce Block's cinematography book, borrowed for marketing.",
-        "cite": "W8S16 p13"
-      },
-      {
-        "part": "why",
-        "text": "Manipulating contrast or affinity on these components controls emotional response and guides attention.",
+        "text": "Seven components: space, line, shape, tone, color, movement, rhythm.",
         "cite": "W8S16 p20"
       },
       {
         "part": "why",
-        "text": "Visual cues like shape change how an audience feels about an image (Kiki and Buuba).",
-        "cite": "W8S16 p18"
-      },
-      {
-        "part": "why",
-        "text": "Swain applies it to funnel conversion, not just film.",
-        "cite": "W8S16 p13"
+        "text": "Their contrast or similarity controls attention and emotional intensity.",
+        "cite": "W8S16 p20"
       },
       {
         "part": "how",
-        "text": "Use depth cues such as a vanishing point to pull the eye to a subject.",
-        "cite": "W8S16 p24"
-      },
-      {
-        "part": "how",
-        "text": "Translate the techniques to landing page design to increase conversion and tell your story, as in the Shootout exercise.",
-        "cite": "W8S16 p14"
+        "text": "Name two components and explain how each guides attention toward your page goal.",
+        "cite": "W8S16 p46, p49; W9S18 p39"
       }
     ],
-    "kyber": "For a Kyber landing page, every pillar should point at one thing: the split. A diagonal line or vanishing point can lead the eye to the phone showing the iMessage bill split, the brightest tone can sit on the 'don't pay for your friend's steak' line, and the rest of the page stays calm so nothing competes with the CTA.",
+    "kyber": "On Kyber's signup page, use tone to brighten the action button and line to guide the eye toward it. Explain why each change helps attention.",
     "mistakes": [
-      "Treating contrast and affinity as two of the pillars. They are the dial you turn on each of the seven pillars.",
-      "Forgetting shape and line are listed together on the slides but count as two components, which is how you get to seven."
+      "The pillars are things you adjust. Contrast and affinity describe how similar or different you make them."
     ],
     "drills": [
       {
-        "q": "Which list is Block's set of basic visual components as taught by Swain?",
+        "q": "Which list contains all seven pillars?",
         "o": [
           "Space, line, shape, tone, color, movement, rhythm",
-          "Hue, brightness, saturation, contrast, affinity, tempo, focus",
-          "Hero, CTA, benefits, testimonials, mission, reservation, ad",
-          "Repetition, tempo, alternation, closure, motif, diffusion, depth"
+          "Hue, brightness, saturation, sound, price, speed, texture",
+          "Hero, problem, guide, plan, action, challenge, success"
         ],
         "a": 0,
-        "e": "The principle is applied to the seven basic visual components: space, line, shape, tone, color, movement, rhythm (W8S16 p20). The other lists mix sub-concepts and the funnel template."
+        "e": "Swain lists these seven visual components in W8S16 p20."
       },
       {
-        "q": "Why does Swain call these elements the 'physics of visual storytelling'?",
+        "q": "A signup button is brighter than the dark background. Which pillar is being changed?",
         "o": [
-          "They are drawn from physics research on light waves",
-          "They only apply to physical products, not software",
-          "They are the basic forces you adjust to control what viewers feel and where they look",
-          "They describe how fast a page loads"
+          "Tone",
+          "Rhythm",
+          "Shape"
         ],
-        "a": 2,
-        "e": "Manipulating contrast and affinity on these components controls emotional response and guides attention (W8S16 p19, p20)."
+        "a": 0,
+        "e": "Tone is lightness and darkness. The brightness difference guides attention (W8S16 p49; W9S18 p39)."
       },
       {
-        "q": "Your team's hero image uses flat space, like The Grand Budapest Hotel. What effect should you expect?",
+        "q": "A designer repeats evenly spaced circles across a still poster. Which two pillars are most directly involved?",
         "o": [
-          "High contrast and high intensity",
-          "Ambiguity and confusion",
-          "A strong vanishing point that drags the eye",
-          "High affinity and a calmer, more predictable feeling"
-        ],
-        "a": 3,
-        "e": "Swain says flat space in Grand Budapest creates high affinity, which decreases intensity (W8S16 p31)."
-      },
-      {
-        "q": "Which depth cue says bright objects seem closer and dark objects seem farther away?",
-        "o": [
-          "Textural diffusion",
-          "Tonal separation",
-          "Focus",
-          "Vanishing point"
+          "Movement and color",
+          "Shape and rhythm",
+          "Space and brightness"
         ],
         "a": 1,
-        "e": "Tonal separation uses brightness differences to create depth (W8S16 p28)."
+        "e": "Circles are shapes; their repeating spacing creates visual rhythm even in a still image (W8S16 p20; W9S18 p50-51)."
       }
     ],
-    "cards": [
-      {
-        "front": "The 7 basic visual components (pillars)",
-        "back": "Space, line, shape, tone, color, movement, rhythm (W8S16 p20)."
-      },
-      {
-        "front": "Whose framework is this?",
-        "back": "USC Prof Bruce Block's cinematography book, applied by Swain to funnel conversion (W8S16 p13)."
-      },
-      {
-        "front": "Five depth cues for space",
-        "back": "Vanishing point, textural diffusion, tonal separation, color separation, focus (W8S16 p23-30)."
-      },
-      {
-        "front": "Four types of space",
-        "back": "Flat (affinity, Grand Budapest), deep (contrast, Inception), limited (Inglourious Basterds), ambiguous (uncertainty) (W8S16 p31-34)."
-      }
-    ],
+    "cards": [],
     "scenario": "You are the product lead at a budgeting app launching a new landing page. Name the pillars of visual storytelling, explain why they matter for conversion, and describe how you would use two of them on the hero section."
   },
   {
     "id": "contrast-affinity",
     "title": "Contrast vs Affinity",
     "cite": "W8S16",
-    "oneLiner": "Contrast means things look different and feel intense, affinity means things look alike and feel calm, and you choose which one to use to control attention.",
+    "oneLiner": "Contrast is difference; affinity is similarity.",
     "teach": [
       {
-        "h": "Contrast means difference",
-        "body": "Contrast refers to visual elements that are highly dissimilar to each other. A high degree of contrast increases the visual intensity and dynamic energy of a picture.",
+        "h": "Start with difference",
+        "body": "Contrast means difference. One bright shape among dark shapes stands out because it differs from its surroundings.",
         "cite": "W8S16 p20"
       },
       {
-        "h": "Affinity means similarity",
-        "body": "Affinity refers to visual elements that are alike or harmonious. A high degree of affinity decreases visual intensity and creates a calmer or more predictable feeling.",
+        "h": "Now make them similar",
+        "body": "Affinity means similarity. Similar colors, shapes, or directions create a more harmonious, predictable picture.",
         "cite": "W8S16 p20"
       },
       {
-        "h": "What manipulating it does",
-        "body": "Manipulating contrast and affinity impacts attention, meaning the viewer's natural, immediate focus, and visual intensity, meaning the viewer's reaction. Increase contrast to increase intensity. Increase affinity to decrease intensity.",
+        "h": "What is intensity?",
+        "body": "Visual intensity is how strongly the picture makes a viewer react. More contrast raises intensity; more affinity lowers it.",
         "cite": "W8S16 p20"
       },
       {
-        "h": "It works on every element",
-        "body": "The principle applies to all seven components: space, line, shape, tone, color, movement, and rhythm. Deep space in Inception is very high contrast, while flat space in The Grand Budapest Hotel is high affinity.",
-        "cite": "W8S16 p31"
-      },
-      {
-        "h": "Lines and tone examples",
-        "body": "Diagonal lines contrast with our orderly world of verticals and horizontals, including the frame of your screen, so they draw the eye. Vertical lines create a sense of order. With tone, the image with bigger brightness differences is the higher contrast one.",
-        "cite": "W8S16 p41"
-      },
-      {
-        "h": "Applying it to a page",
-        "body": "In the Shootout exercise, teams shot high contrast and high affinity examples of space, line, shape, and tone, then wrote how those techniques apply to landing page design to increase conversion. In W9S18, Swain's color example: to make a button stand out on a green site, make it red, the highest contrast from a hue point of view.",
-        "cite": "W8S16 p14"
-      }
-    ],
-    "what": "Contrast means difference: visual elements that are highly dissimilar, which raises visual intensity and energy. Affinity means similarity: elements that are alike or harmonious, which lowers intensity and feels calm and predictable. The principle applies to all seven visual components.",
-    "why": "Manipulating the two controls the viewer's attention, their natural immediate focus, and their visual intensity, their reaction. More contrast means more intensity, more affinity means less, so a creator can decide what gets noticed and how the audience feels.",
-    "how": "On a landing page, keep most of the page in affinity (consistent colors, aligned lines, even spacing) so it feels trustworthy and easy, then spend contrast on the one thing you need clicked. For example, a red CTA button on a green page, or a diagonal line pointing at the signup field. In a video ad, open with high contrast to grab attention and resolve into affinity when you show the calm outcome.",
-    "keyPoints": [
-      {
-        "part": "what",
-        "text": "Contrast = difference between visual elements; high contrast increases visual intensity and dynamic energy.",
+        "h": "What is attention?",
+        "body": "Attention is where the viewer looks first. Contrast helps one element stand out instead of making everything equally loud.",
         "cite": "W8S16 p20"
       },
       {
-        "part": "what",
-        "text": "Affinity = similarity or harmony; high affinity decreases intensity and feels calmer or more predictable.",
-        "cite": "W8S16 p20"
-      },
-      {
-        "part": "what",
-        "text": "Applies to all seven components: space, line, shape, tone, color, movement, rhythm.",
-        "cite": "W8S16 p20"
-      },
-      {
-        "part": "why",
-        "text": "Manipulating it impacts attention (natural, immediate focus).",
-        "cite": "W8S16 p20"
-      },
-      {
-        "part": "why",
-        "text": "Manipulating it impacts visual intensity: increase contrast to raise it, increase affinity to lower it.",
-        "cite": "W8S16 p20"
-      },
-      {
-        "part": "how",
-        "text": "Gives a concrete example on one element, such as a diagonal line drawing the eye or a red button on a green page.",
+        "h": "Try it on a page",
+        "body": "A call to action asks the visitor to act, such as Sign up. Swain makes a green page's button red.",
         "cite": "W9S18 p40"
       },
       {
-        "part": "how",
-        "text": "Ties it to landing page design or conversion.",
-        "cite": "W8S16 p14"
+        "h": "Give each choice a reason",
+        "body": "Use similarity around the page for calm, then difference at the signup button to guide attention. Explain the intended effect.",
+        "cite": "W8S16 p20; W9S18 p40"
       }
     ],
-    "kyber": "Kyber's page can stay in affinity (one calm, trustworthy palette, consistent iMessage-style bubbles) so splitting money feels safe, then break it with one high contrast element: the 'don't pay for your friend's steak' headline or the add-to-iMessage button in a complementary color. That one point of contrast is where the eye lands first.",
+    "what": "Contrast is difference; affinity is similarity.",
+    "why": "Contrast raises intensity and attracts attention; affinity lowers intensity and feels predictable.",
+    "how": "Keep a page harmonious, then contrast the one action visitors should notice.",
+    "keyPoints": [
+      {
+        "part": "what",
+        "text": "Contrast is difference; affinity is similarity.",
+        "cite": "W8S16 p20"
+      },
+      {
+        "part": "why",
+        "text": "Contrast raises intensity and attracts attention; affinity lowers intensity and feels predictable.",
+        "cite": "W8S16 p20"
+      },
+      {
+        "part": "how",
+        "text": "Keep a page harmonious, then contrast the one action visitors should notice.",
+        "cite": "W9S18 p40"
+      }
+    ],
+    "kyber": "Keep Kyber's page colors and layout similar for calm. Give the signup button a contrasting color so it stands out.",
     "mistakes": [
-      "Thinking contrast only means light vs dark. In Block's sense it is any difference in any of the seven components, including line direction, space, color, movement, and rhythm.",
-      "Assuming more contrast is always better. Contrast everywhere means nothing stands out; affinity is what makes the one contrast point work.",
-      "Mixing up the directions: contrast raises intensity, affinity lowers it."
+      "Contrast is not only color. It also applies to line, shape, space, tone, movement, and rhythm."
     ],
     "drills": [
       {
-        "q": "A fintech wants users to feel calm and trusting on its onboarding screens. Which move fits Swain's model?",
+        "q": "A finance app wants a calm, predictable background. Which choice fits?",
         "o": [
-          "Raise affinity so elements are similar and harmonious, lowering intensity",
-          "Raise contrast across every element to add energy",
-          "Use ambiguous space so users explore",
-          "Add a dutch-angle diagonal to every screen"
+          "Similar colors and aligned elements",
+          "Conflicting colors everywhere",
+          "Random sizes and directions"
         ],
         "a": 0,
-        "e": "High affinity decreases visual intensity and creates a calmer, more predictable feeling (W8S16 p20)."
+        "e": "Similarity is affinity, which lowers visual intensity and creates predictability (W8S16 p20)."
       },
       {
-        "q": "What two things does Swain say manipulating contrast and affinity impacts?",
+        "q": "A red signup button stands out on a green page. Why?",
         "o": [
-          "Page speed and SEO",
-          "Price and perceived value",
-          "Attention and visual intensity",
-          "Brand equity and CAC"
-        ],
-        "a": 2,
-        "e": "It impacts attention (natural immediate focus) and visual intensity (viewer reaction) (W8S16 p20)."
-      },
-      {
-        "q": "Which line direction creates the most contrast, according to Swain?",
-        "o": [
-          "Vertical",
-          "Horizontal",
-          "Curved lines only",
-          "Diagonal"
-        ],
-        "a": 3,
-        "e": "Diagonals contrast with our orderly world of verticals and horizontals, including the screen frame, and draw the eye (W8S16 p41)."
-      },
-      {
-        "q": "Your site is mostly green and the signup button disappears. Swain's fix?",
-        "o": [
-          "Make the button a lighter green",
-          "Make the button red, the highest hue contrast",
-          "Make the button gray to stay neutral",
-          "Remove the button and rely on the headline"
+          "High affinity hides the button",
+          "Hue contrast directs attention",
+          "Its color guarantees a sale"
         ],
         "a": 1,
-        "e": "Complementary colors are higher contrast; on a green site, make the button red (W9S18 p40)."
+        "e": "Swain uses red on green as high hue contrast. It helps the button stand out; it does not guarantee conversion (W9S18 p40)."
+      },
+      {
+        "q": "What two effects does Swain connect to contrast and affinity?",
+        "o": [
+          "Attention and visual intensity",
+          "Page speed and price",
+          "Customer count and profit"
+        ],
+        "a": 0,
+        "e": "They affect where viewers look and how strongly they react (W8S16 p20)."
       }
     ],
-    "cards": [
-      {
-        "front": "Contrast means...",
-        "back": "Difference. Highly dissimilar elements; increases visual intensity and dynamic energy (W8S16 p20)."
-      },
-      {
-        "front": "Affinity means...",
-        "back": "Similarity. Alike or harmonious elements; decreases intensity, calmer and more predictable (W8S16 p20)."
-      },
-      {
-        "front": "Two impacts of manipulating contrast/affinity",
-        "back": "Attention (immediate focus) and visual intensity (viewer reaction) (W8S16 p20)."
-      },
-      {
-        "front": "Flat space vs deep space",
-        "back": "Flat (Grand Budapest) = high affinity. Deep (Inception) = very high contrast (W8S16 p31-32)."
-      }
-    ],
+    "cards": [],
     "scenario": "You are the creative lead at a meal kit startup redesigning its homepage, which tests poorly because users do not notice the 'Get your first box' button. Explain contrast and affinity, why they matter, and how you would use them to fix the page."
   },
   {
     "id": "linear-motif",
     "title": "Line & Shape: Linear Motif",
     "cite": "W8S16",
-    "oneLiner": "If you squint at a picture and see only its main lines, that pattern of lines is the linear motif, and it decides where your eye travels and how intense the picture feels.",
+    "oneLiner": "Linear motif is the arrangement of still or moving lines in a frame.",
     "teach": [
       {
-        "h": "Line is the master component",
-        "body": "Line is a result of tonal contrast, and shapes are all constructed from lines. Swain calls line the most important visual component because it also contributes to control of space, movement, rhythm, and ultimately attention.",
-        "cite": "W8S16 p37"
-      },
-      {
-        "h": "What linear motif is",
-        "body": "Linear motif is the arrangement of stationary or moving lines within a frame. It helps creators reduce a shot to its most basic lines so they can understand and manipulate its visual intensity. Swain's test: what do you see if you squint at the image?",
+        "h": "Ignore the details",
+        "body": "Squint at an image. Look for the main lines left after details disappear. Their arrangement is the linear motif.",
         "cite": "W8S16 p39"
       },
       {
-        "h": "Lines set rhythm too",
-        "body": "Repetition of stationary lines defines the visual rhythm of a static shot. A few evenly spaced lines create a slow, regular rhythm, while more lines or more irregular lines speed the rhythm up.",
-        "cite": "W8S16 p39"
-      },
-      {
-        "h": "Diagonal vs vertical vs horizontal",
-        "body": "Diagonal lines create the most contrast because they break our orderly world of verticals and horizontals, including the frame of the screen itself. Diagonals draw the eye and create contrast, while vertical lines create a sense of order.",
-        "cite": "W8S16 p41"
-      },
-      {
-        "h": "Linear motif guides attention",
-        "body": "In Saving Private Ryan, a diagonal line guides your eye to the soldier's face, so the linear motif is steering where the viewer looks. Swain then asks directly whether you can use this in a landing page or conversion funnel.",
+        "h": "Lines steer attention",
+        "body": "A line can lead the eye toward a subject. Swain shows a diagonal leading to a soldier's face in Saving Private Ryan.",
         "cite": "W8S16 p46"
       },
       {
-        "h": "Imaginary lines",
-        "body": "Lines do not have to be drawn. Imaginary lines are a psychological construct the audience creates by connecting points of interest, a process called closure, as in the Lawrence of Arabia example. They give the image structure even though they are not physically in the frame.",
-        "cite": "W8S16 p38"
+        "h": "Orderly lines",
+        "body": "Vertical and horizontal lines fit the orderly frame of a screen. Swain associates vertical lines with a sense of order.",
+        "cite": "W8S16 p41"
       },
       {
-        "h": "Tone makes lines visible",
-        "body": "Light and shadow (tone) are fundamentally what let us perceive lines and patterns, the linear motifs, in a composition. So lighting choices and line choices work together.",
-        "cite": "W8S16 p49"
+        "h": "Tilt the lines",
+        "body": "A diagonal is a tilted line. It contrasts with horizontal and vertical surroundings, adding intensity and drawing the eye.",
+        "cite": "W8S16 p41"
+      },
+      {
+        "h": "Lines can set a rhythm",
+        "body": "A few evenly spaced lines create a slow, regular pattern. More lines or irregular spacing increase its visual pace.",
+        "cite": "W8S16 p39"
+      },
+      {
+        "h": "Apply the squint test",
+        "body": "For a shoe ad, arrange a leg or trail diagonally toward the shoe. The main line should lead to what matters.",
+        "cite": "W8S16 p46"
       }
     ],
-    "what": "Linear motif is the arrangement of stationary or moving lines in a frame, the basic line pattern you see if you squint at an image. It lets a creator reduce a shot to its most basic lines to understand and manipulate its visual intensity.",
-    "why": "Line is the most important visual component because it also controls space, movement, rhythm, and attention. Lines guide where people look (the diagonal in Saving Private Ryan leads to the soldier's face) and set intensity: diagonals create contrast and draw the eye, verticals and horizontals feel orderly.",
-    "how": "On a landing page or ad, squint at the layout and check where the dominant lines point, then aim them at the CTA or product. Use a diagonal (a tilted phone, a road, an arm) to pull the eye to the button and add energy, and use clean verticals and horizontals in the rest of the layout so it feels ordered and trustworthy. Evenly spaced repeated lines give a calm rhythm; irregular ones add urgency.",
+    "what": "Linear motif is the arrangement of still or moving lines in a frame.",
+    "why": "It simplifies composition so you can control attention and intensity.",
+    "how": "Squint at an ad and arrange dominant lines to guide the eye toward its subject or action.",
     "keyPoints": [
       {
         "part": "what",
-        "text": "Linear motif = the arrangement of stationary or moving lines within a frame.",
-        "cite": "W8S16 p39"
-      },
-      {
-        "part": "what",
-        "text": "Reduce a shot to its most basic lines (squint test) to understand and manipulate visual intensity.",
+        "text": "Linear motif is the arrangement of still or moving lines in a frame.",
         "cite": "W8S16 p39"
       },
       {
         "part": "why",
-        "text": "Line is the most important component because it controls space, movement, rhythm, and attention.",
-        "cite": "W8S16 p37"
-      },
-      {
-        "part": "why",
-        "text": "Diagonals create contrast and draw the eye; verticals create order.",
-        "cite": "W8S16 p41"
-      },
-      {
-        "part": "why",
-        "text": "Linear motif guides where we are looking (Saving Private Ryan diagonal to the soldier's face).",
-        "cite": "W8S16 p46"
+        "text": "It simplifies composition so you can control attention and intensity.",
+        "cite": "W8S16 p37, p41"
       },
       {
         "part": "how",
-        "text": "Repetition of lines sets rhythm: few evenly spaced lines = slow and regular, more or irregular lines = faster.",
-        "cite": "W8S16 p39"
-      },
-      {
-        "part": "how",
-        "text": "Apply it to a landing page or conversion funnel by pointing lines at the key element.",
+        "text": "Squint at an ad and arrange dominant lines to guide the eye toward its subject or action.",
         "cite": "W8S16 p46"
       }
     ],
-    "kyber": "In a Kyber ad, shoot the group dinner from above with the table's edge running diagonally into the phone screen showing the split, so the line drags the eye to the product. Keep the landing page grid clean and vertical so the money side feels orderly, and save the diagonal for the hero shot pointing at the add-to-iMessage CTA.",
+    "kyber": "In a Kyber dinner ad, angle the table edge toward the phone showing the split. The dominant diagonal directs attention to the product.",
     "mistakes": [
-      "Thinking linear motif only means drawn lines. It includes the edges of objects, moving lines, and imaginary lines viewers connect through closure.",
-      "Mixing up which line is intense: diagonal is high contrast, vertical and horizontal are orderly and calmer."
+      "An image can have a linear motif even when nothing is moving."
     ],
     "drills": [
       {
-        "q": "A designer squints at a mockup and sees mostly vertical and horizontal lines. What does Swain's model predict?",
+        "q": "What are you looking for in the squint test?",
         "o": [
-          "A sense of order and lower intensity",
-          "High contrast and high intensity",
-          "Ambiguous space",
-          "Induced movement"
+          "The dominant arrangement of lines",
+          "Every small texture",
+          "The written headline only"
         ],
         "a": 0,
-        "e": "Vertical lines create a sense of order; diagonals are what create contrast (W8S16 p41)."
+        "e": "Reducing the image to its main lines reveals its linear motif (W8S16 p39)."
       },
       {
-        "q": "Why does Swain call line the most important visual component?",
+        "q": "A tilted trail leads toward the boot in an ad. What is its purpose?",
         "o": [
-          "It is the cheapest to produce",
-          "It is the only element AI can generate",
-          "It also contributes to control of space, movement, rhythm, and attention",
-          "It replaces the need for color"
+          "Guide the eye toward the boot",
+          "Make the composition more orderly than verticals",
+          "Hide the product"
         ],
-        "a": 2,
-        "e": "Line contributes to the control of space, movement, rhythm, and ultimately attention (W8S16 p37)."
+        "a": 0,
+        "e": "Diagonals draw attention and can direct it toward the subject (W8S16 p41, p46)."
       },
       {
-        "q": "In the Saving Private Ryan example, what is the linear motif doing?",
+        "q": "Which line arrangement creates a slower, more regular visual rhythm?",
         "o": [
-          "Creating flat space",
-          "Slowing the tempo",
-          "Separating warm and cool colors",
-          "Guiding the viewer's eye to the soldier's face with a diagonal"
-        ],
-        "a": 3,
-        "e": "The diagonal line guides your eye to the soldier's face; linear motif guides where we look (W8S16 p46)."
-      },
-      {
-        "q": "A static shot has many irregularly spaced lines instead of a few evenly spaced ones. What happens to its rhythm?",
-        "o": [
-          "It slows down and becomes regular",
-          "Its pace increases",
-          "It has no rhythm because nothing moves",
-          "It becomes ambiguous space"
+          "Many irregularly spaced lines",
+          "A few evenly spaced lines",
+          "Several lines at random angles"
         ],
         "a": 1,
-        "e": "Increasing the number or irregularity of lines increases the rhythm's pace (W8S16 p39)."
+        "e": "Swain contrasts a few evenly spaced lines with more numerous or irregular ones (W8S16 p39)."
       }
     ],
-    "cards": [
-      {
-        "front": "Linear motif",
-        "back": "Arrangement of stationary or moving lines in a frame; reduce a shot to basic lines to understand and manipulate intensity (W8S16 p39)."
-      },
-      {
-        "front": "Most contrasting line direction",
-        "back": "Diagonal. It breaks the vertical/horizontal order of the world and the screen frame; draws the eye (W8S16 p41)."
-      },
-      {
-        "front": "Imaginary lines and closure",
-        "back": "Lines the audience creates by connecting points of interest; not physically there (Lawrence of Arabia) (W8S16 p38)."
-      },
-      {
-        "front": "Line comes from...",
-        "back": "Tonal contrast. Shapes are all built from lines (W8S16 p37)."
-      }
-    ],
+    "cards": [],
     "scenario": "You are the product lead at an outdoor gear brand making a hero image for a new hiking boot landing page. Explain linear motif, why it matters, and how you would compose the image so visitors look at the 'Shop now' button."
   },
   {
     "id": "color",
     "title": "Color and Strategic Narrative: Hue, Brightness, Saturation",
     "cite": "W9S18",
-    "oneLiner": "Color has three knobs: hue (which color, sets the feeling), brightness (how light, decides what you look at first), and saturation (how vivid, sets the energy).",
+    "oneLiner": "Hue is which color; brightness is light or dark; saturation is vivid or muted.",
     "teach": [
       {
-        "h": "Why color matters",
-        "body": "Color is a powerful visual component that drives attention, space, and emotional impact. Different colors evoke different emotions and neurological impact.",
-        "cite": "W9S18 p12"
+        "h": "Three separate controls",
+        "body": "A color has hue, brightness, and saturation. Change one at a time so you can see what each does.",
+        "cite": "W9S18 p36-39"
       },
       {
-        "h": "Color as strategic narrative",
-        "body": "Swain's point: a product leader should not just choose colors but author an emotional journey using hue, brightness, and saturation. Hue defines emotional character and aligns product and brand tone. Brightness directs visual attention and guides user flow and focus. Saturation controls intensity and mood and shapes engagement energy.",
-        "cite": "W9S18 p36"
+        "h": "Hue: which color",
+        "body": "Hue is position on the color wheel: red, green, blue, and so on. It helps set the emotional character of a brand.",
+        "cite": "W9S18 p36-37"
       },
       {
-        "h": "Hue",
-        "body": "Hue is the position on the color wheel, each wedge is a different hue. Use color schemes to evoke emotions, build tension, and communicate character states, like warm colors for passion or cool colors for sadness.",
-        "cite": "W9S18 p37"
-      },
-      {
-        "h": "Hue and brand emotion",
-        "body": "Swain maps hues to emotions with brand examples. Red is energy, danger, love, passion (Red Bull, Ferrari, Tinder). Blue is trustworthy, professional, calm, refreshing (Chase, PayPal, LinkedIn). Green is growth, success, health (Acorns, Fidelity, Whole Foods). Black is luxury, prestige, strength (Chanel, Amex Centurion, Nike).",
-        "cite": "W9S18 p14"
-      },
-      {
-        "h": "Saturation",
-        "body": "Saturation is the intensity or purity of a color. High saturation is vivid and bright; low saturation is dull, muted, or washed out toward gray. Contrasting saturation levels guide the eye and set mood: high saturation creates energy, desaturated colors feel softer and subdued.",
-        "cite": "W9S18 p38"
-      },
-      {
-        "h": "Brightness",
-        "body": "Brightness is the relative lightness or darkness of a color. Bright elements draw the eye first, contrasting tones create drama, and a range of tones adds depth. Use it to direct attention, create mood, and emphasize subjects.",
+        "h": "Brightness: light or dark",
+        "body": "Brightness is relative lightness or darkness. Bright elements attract the eye, so use it to emphasize the important subject.",
         "cite": "W9S18 p39"
       },
       {
-        "h": "Orchestrate, not decorate",
-        "body": "A product leader fluent in Block's model uses color to orchestrate, shaping user trust, focus, and emotion in line with product strategy and brand experience. Swain notes an enlightened student could prompt AI with these principles to get the effect she wants.",
+        "h": "Saturation: vivid or muted",
+        "body": "High saturation is vivid color. Low saturation moves toward gray. Vivid colors can create energy; muted colors can feel softer.",
+        "cite": "W9S18 p38"
+      },
+      {
+        "h": "Different jobs",
+        "body": "Hue sets emotional character. Brightness directs attention. Saturation controls intensity and mood. These controls work together but mean different things.",
         "cite": "W9S18 p36"
+      },
+      {
+        "h": "Make a deliberate choice",
+        "body": "For a calm app, try muted backgrounds, a brand hue fitting its mood, and a brighter action button. Explain each control's job.",
+        "cite": "W9S18 p36-39"
       }
     ],
-    "what": "Color as strategic narrative means using color's three components to author an emotional journey. Hue is the position on the color wheel and defines emotional character; brightness is relative lightness or darkness and directs attention; saturation is a color's intensity or purity and controls intensity and mood.",
-    "why": "Color drives attention, space, and emotional impact, and different colors evoke different emotions. Used strategically, hue aligns product and brand tone, brightness guides user flow and focus, and saturation shapes engagement energy, so color shapes user trust, focus, and emotion instead of just decorating.",
-    "how": "Pick the brand hue for the emotion you need (blue for trust like Chase or PayPal, red for energy like Red Bull). Make the CTA the brightest element so the eye hits it first, and use high saturation on it while keeping backgrounds desaturated so the page feels calm except where you want action. In a video, shift saturation from muted (the problem) to vivid (life with the product).",
+    "what": "Hue is which color; brightness is light or dark; saturation is vivid or muted.",
+    "why": "They shape emotional character, attention, and mood.",
+    "how": "Choose a hue for brand tone, brightness for focus, and saturation for the intended energy.",
     "keyPoints": [
       {
         "part": "what",
-        "text": "Hue = position on the color wheel; defines emotional character.",
-        "cite": "W9S18 p37"
-      },
-      {
-        "part": "what",
-        "text": "Brightness = relative lightness or darkness; directs visual attention.",
-        "cite": "W9S18 p39"
-      },
-      {
-        "part": "what",
-        "text": "Saturation = intensity or purity; high is vivid, low moves toward gray; controls intensity and mood.",
-        "cite": "W9S18 p38"
+        "text": "Hue is which color; brightness is light or dark; saturation is vivid or muted.",
+        "cite": "W9S18 p37-39"
       },
       {
         "part": "why",
-        "text": "Color drives attention, space, and emotional impact; different colors evoke different emotions.",
-        "cite": "W9S18 p12"
-      },
-      {
-        "part": "why",
-        "text": "Author an emotional journey, orchestrate rather than decorate, to shape trust, focus, and emotion.",
+        "text": "They shape emotional character, attention, and mood.",
         "cite": "W9S18 p36"
       },
       {
         "part": "how",
-        "text": "Strategic uses: hue aligns brand tone, brightness guides user flow and focus, saturation shapes engagement energy.",
-        "cite": "W9S18 p36"
-      },
-      {
-        "part": "how",
-        "text": "Bright elements draw the eye first, so make the key element brightest.",
-        "cite": "W9S18 p39"
+        "text": "Choose a hue for brand tone, brightness for focus, and saturation for the intended energy.",
+        "cite": "W9S18 p36-39"
       }
     ],
-    "kyber": "Kyber handles money between friends, so a blue base hue borrows the trust Swain ties to Chase and PayPal, with an orange or pink accent for the friendly, optimistic side (Swain lists Lyft, T-Mobile, and Lemonade under pink for optimism). The split total and the CTA get the brightest, most saturated treatment, and everything else stays muted so the eye goes straight there.",
+    "kyber": "For Kyber, choose a hue to fit the intended brand mood, mute the background's saturation, and brighten the signup button to guide attention.",
     "mistakes": [
-      "Mixing up brightness and saturation. Brightness is light vs dark; saturation is vivid vs grayish.",
-      "Listing color-emotion pairs without tying them to strategy. The exam wants hue to brand tone, brightness to flow, saturation to energy."
+      "A vivid color is highly saturated. That does not mean its brightness setting is high."
     ],
     "drills": [
       {
-        "q": "Users skip past the 'Split it' button on Kyber's page. Which color component should you raise first to fix where the eye goes?",
+        "q": "You keep a blue button blue but make it lighter. Which control changed?",
         "o": [
-          "Brightness, since bright elements draw the eye first",
-          "Hue, by switching the whole brand palette",
-          "Saturation of the background",
-          "Nothing, color does not affect attention"
-        ],
-        "a": 0,
-        "e": "Brightness directs visual attention and guides user flow and focus; bright elements draw the eye first (W9S18 p36, p39)."
-      },
-      {
-        "q": "Which component does Swain say 'defines emotional character' and 'aligns product and brand tone'?",
-        "o": [
-          "Saturation",
-          "Brightness",
           "Hue",
-          "Tempo"
-        ],
-        "a": 2,
-        "e": "Hue defines emotional character; strategic use aligns product and brand tone (W9S18 p36)."
-      },
-      {
-        "q": "A meditation app wants its screens to feel soft and subdued. Which choice matches Swain?",
-        "o": [
-          "Highly saturated reds",
-          "Complementary red and green",
-          "Maximum brightness everywhere",
-          "Desaturated colors"
-        ],
-        "a": 3,
-        "e": "Desaturated colors create a softer or more subdued atmosphere; high saturation creates energy (W9S18 p38)."
-      },
-      {
-        "q": "Per Swain's color mapping, which hue best fits a bank that wants to feel trustworthy and professional?",
-        "o": [
-          "Orange",
-          "Blue",
-          "Pink",
-          "Yellow"
+          "Brightness",
+          "Saturation"
         ],
         "a": 1,
-        "e": "Blue = trustworthy, professional, calm, refreshing (Chase Bank, PayPal, LinkedIn, IBM) (W9S18 p21-22)."
+        "e": "Brightness is relative lightness or darkness (W9S18 p39)."
+      },
+      {
+        "q": "A red background becomes muted and closer to gray. Which control decreased?",
+        "o": [
+          "Saturation",
+          "Brightness only",
+          "Tempo"
+        ],
+        "a": 0,
+        "e": "Lower saturation moves color toward gray and a softer mood (W9S18 p38)."
+      },
+      {
+        "q": "Which mapping matches Swain's strategic uses?",
+        "o": [
+          "Hue: emotional character; brightness: attention; saturation: intensity",
+          "Hue: pace; brightness: audience; saturation: price",
+          "Hue: attention only; brightness: vividness; saturation: position on wheel"
+        ],
+        "a": 0,
+        "e": "Swain assigns these jobs to the three components in W9S18 p36."
       }
     ],
-    "cards": [
-      {
-        "front": "Hue: definition and strategic use",
-        "back": "Position on the color wheel. Defines emotional character; aligns product and brand tone (W9S18 p36-37)."
-      },
-      {
-        "front": "Brightness: definition and strategic use",
-        "back": "Relative lightness or darkness. Directs visual attention; guides user flow and focus (W9S18 p36, p39)."
-      },
-      {
-        "front": "Saturation: definition and strategic use",
-        "back": "Intensity or purity, vivid vs grayish. Controls intensity and mood; shapes engagement energy (W9S18 p36, p38)."
-      },
-      {
-        "front": "Blue / Red / Green / Black emotions",
-        "back": "Blue: trust, professional, calm. Red: energy, danger, love, passion. Green: growth, success, health. Black: luxury, prestige, strength (W9S18 p13-35)."
-      }
-    ],
+    "cards": [],
     "scenario": "You are the product lead at a new telehealth startup choosing the color system for its app and landing page. Explain hue, brightness, and saturation, why color is a strategic narrative tool, and how you would use each component."
   },
   {
     "id": "color-story",
     "title": "Storytelling Using Colors",
     "cite": "W9S18",
-    "oneLiner": "Filmmakers pick color combos on purpose: clashing opposite colors create tension, neighboring colors create calm flow, and a color plan across a story can show a character changing.",
+    "oneLiner": "Complementary colors are opposites; analogous colors are neighbors on the wheel.",
     "teach": [
       {
-        "h": "Author an emotional journey",
-        "body": "Swain frames color as narrative: a product leader does not just choose colors but authors an emotional journey with hue, brightness, and saturation. Hue can also build tension and communicate character states, like warm for passion and cool for sadness.",
-        "cite": "W9S18 p36"
+        "h": "Use color to tell a story",
+        "body": "A color palette is the set of colors you use. Choose it to support a feeling or a change in the story.",
+        "cite": "W9S18 p36-37"
       },
       {
-        "h": "Complementary colors = contrast",
-        "body": "Complementary colors are higher contrast. To make a button stand out on a green website, make it red, the highest contrast from a hue point of view.",
+        "h": "Opposites: complementary",
+        "body": "Complementary colors sit opposite each other on the color wheel. Their difference creates strong contrast, such as red beside green.",
         "cite": "W9S18 p40"
       },
       {
-        "h": "Analogous colors = affinity",
-        "body": "Analogous colors minimize visual contrast, so they evoke continuity, calm, and flow rather than tension or disruption. When you want users to feel guided, not jolted, analogous colors deliver psychological and narrative stability.",
+        "h": "Neighbors: analogous",
+        "body": "Analogous colors are neighbors on the wheel. Their similarity creates continuity, calm, and flow rather than a visual jolt.",
         "cite": "W9S18 p40"
       },
       {
-        "h": "Case study: Amélie (complementary)",
-        "body": "Jean-Pierre Jeunet uses a high contrast palette of saturated greens and reds. The reds convey Amélie's romantic imagination and intensity, the greens an undercurrent of melancholy and alienation. The clash creates visual tension that mirrors her inner push and pull between a vibrant inner life and a lonely outer reality.",
+        "h": "Swain's tension example",
+        "body": "Amélie uses saturated reds and greens. Their clash mirrors the character's emotional tension, rather than simply decorating the scene.",
         "cite": "W9S18 p41"
       },
       {
-        "h": "Case study: Traffic (analogous)",
-        "body": "The US drug czar's storyline is in cool, desaturated blues and cyans, showing detachment, bureaucracy, and moral distance. The Mexican cop's storyline is in warm golds, ambers, and dusty oranges, showing heat, immediacy, and human struggle. Each storyline sticks to one analogous family, so color tells you which world you are in.",
+        "h": "Swain's separate worlds",
+        "body": "Traffic gives one storyline cool blues and another warm ambers. Color helps viewers recognize different worlds and emotional states.",
         "cite": "W9S18 p42"
       },
       {
-        "h": "Color across a whole story",
-        "body": "Swain shows a 'Colorizing Walter White's Decay' chart mapping the colors worn by Breaking Bad characters episode by episode across five seasons, with a Vince Gilligan quote about doing color timing for each episode. It shows color planned as an arc over time, not one frame at a time.",
-        "cite": "W9S18 p43"
+        "h": "Translate it to a product",
+        "body": "Use neighboring colors for a calm page, then an opposite color for its action button. Color supports both the mood and attention.",
+        "cite": "W9S18 p40"
+      },
+      {
+        "h": "Think across the whole story",
+        "body": "In a video, plan colors across its scenes. A palette change can signal a character's changing emotional state.",
+        "cite": "W9S18 p37, p43"
       }
     ],
-    "what": "Storytelling with color means choosing color relationships on purpose to carry the story's emotion. Complementary colors (opposites on the wheel) are high contrast and create tension; analogous colors (neighbors) minimize contrast and create continuity, calm, and flow.",
-    "why": "Color combinations mirror what characters or users feel: Amélie's red and green clash mirrors her inner conflict, and Traffic's cool vs warm storylines tell you which world you are in. For a product, analogous palettes make users feel guided, not jolted, while a complementary accent makes one element stand out.",
-    "how": "Build the landing page or app in an analogous palette so the flow feels stable, then use a complementary color only on the CTA (red button on a green site). In a video ad, give the 'before' scenes one color family (cool, desaturated) and the 'after with the product' scenes another (warm, saturated), the way Traffic separates its two worlds.",
+    "what": "Complementary colors are opposites; analogous colors are neighbors on the wheel.",
+    "why": "Opposites create contrast and tension; neighbors create calm and continuity.",
+    "how": "Plan palettes to match story states, or use an opposite-colored button on a harmonious page.",
     "keyPoints": [
       {
         "part": "what",
-        "text": "Complementary colors are higher contrast (red button on a green site).",
-        "cite": "W9S18 p40"
-      },
-      {
-        "part": "what",
-        "text": "Analogous colors minimize contrast and evoke continuity, calm, and flow.",
+        "text": "Complementary colors are opposites; analogous colors are neighbors on the wheel.",
         "cite": "W9S18 p40"
       },
       {
         "part": "why",
-        "text": "Analogous colors make users feel guided, not jolted: psychological and narrative stability.",
-        "cite": "W9S18 p40"
-      },
-      {
-        "part": "why",
-        "text": "Amélie: saturated red/green clash creates visual tension mirroring the character's psychological tension.",
-        "cite": "W9S18 p41"
-      },
-      {
-        "part": "why",
-        "text": "Traffic: cool blues for the drug czar (detachment) vs warm ambers for the Mexican cop (heat, struggle) separate two worlds.",
-        "cite": "W9S18 p42"
+        "text": "Opposites create contrast and tension; neighbors create calm and continuity.",
+        "cite": "W9S18 p40-42"
       },
       {
         "part": "how",
-        "text": "Use hue to build tension and show character states, warm for passion, cool for sadness.",
-        "cite": "W9S18 p37"
-      },
-      {
-        "part": "how",
-        "text": "Plan color as an arc across a story, as in the Breaking Bad color chart.",
-        "cite": "W9S18 p43"
+        "text": "Plan palettes to match story states, or use an opposite-colored button on a harmonious page.",
+        "cite": "W9S18 p36-43"
       }
     ],
-    "kyber": "A Kyber video ad can shoot the awkward 'who owes what' moment in cool, desaturated blues (tension, distance between friends) and switch to warm ambers once the bill splits itself in the group chat, like Traffic's two worlds. On the landing page, keep an analogous palette for calm and put the one complementary accent on the add-to-iMessage button.",
+    "kyber": "A Kyber ad can use one palette during the awkward bill discussion and another after the split. The color change supports the emotional change.",
     "mistakes": [
-      "Swapping the two terms: complementary = opposite, high contrast, tension; analogous = neighbors, low contrast, calm.",
-      "The Traffic slide says 'low affinity palette', but the same deck says analogous colors minimize contrast, which is affinity. If asked, explain analogous palettes as stable and predictable (affinity) and note the slide's wording."
+      "Complementary and analogous describe color relationships. Saturation describes the vividness of an individual color."
     ],
     "drills": [
       {
-        "q": "A checkout flow should feel smooth so users don't hesitate. Which color strategy matches Swain?",
+        "q": "A sleep app uses neighboring blues and blue-greens. What relationship is that?",
         "o": [
-          "An analogous palette for continuity and flow",
-          "Complementary colors on every screen",
-          "Randomly changing hues per step",
-          "Saturated red and green throughout"
-        ],
-        "a": 0,
-        "e": "Analogous colors evoke continuity, calm, and flow; users feel guided, not jolted (W9S18 p40)."
-      },
-      {
-        "q": "Why does Amélie's red and green palette work as storytelling?",
-        "o": [
-          "It matches the French flag",
-          "Analogous colors calm the viewer",
-          "The complementary clash creates visual tension mirroring her inner push and pull",
-          "It lowers saturation for a sad mood"
-        ],
-        "a": 2,
-        "e": "The clash of complementary colors mirrors her psychological tension (W9S18 p41)."
-      },
-      {
-        "q": "In Traffic, what does each storyline's color treatment accomplish?",
-        "o": [
-          "It hides scene transitions",
-          "It shows all characters are the same",
-          "It increases contrast inside each storyline",
-          "It ties each world to a feeling: cool blues for detachment, warm ambers for heat and struggle"
-        ],
-        "a": 3,
-        "e": "The czar's cool desaturated blues show detachment; the cop's warm golds show immediacy and struggle (W9S18 p42)."
-      },
-      {
-        "q": "What does the 'Colorizing Walter White's Decay' chart illustrate?",
-        "o": [
-          "That color should change randomly",
-          "Color planned as an arc across a whole series to track characters",
-          "That Breaking Bad used one color only",
-          "How to price a TV show"
+          "Complementary",
+          "Analogous",
+          "Unrelated to a color wheel"
         ],
         "a": 1,
-        "e": "The chart maps colors worn by each character across seasons, with Gilligan on color timing each episode (W9S18 p43)."
+        "e": "Analogous colors are neighbors and support continuity, calm, and flow (W9S18 p40)."
+      },
+      {
+        "q": "Why does Swain discuss red and green in Amélie?",
+        "o": [
+          "Their clash mirrors emotional tension",
+          "They eliminate visual contrast",
+          "They prove red is always positive"
+        ],
+        "a": 0,
+        "e": "The complementary palette creates tension that reflects the character's inner world (W9S18 p41)."
+      },
+      {
+        "q": "A video moves from muted cool scenes to warm vivid scenes as a character's situation changes. What is the strategic idea?",
+        "o": [
+          "Color can communicate emotional change",
+          "Every scene must use identical colors",
+          "Only the written dialogue can tell a story"
+        ],
+        "a": 0,
+        "e": "Color can author an emotional journey and communicate character states (W9S18 p36-37)."
       }
     ],
-    "cards": [
-      {
-        "front": "Complementary colors",
-        "back": "Opposites on the wheel; higher contrast; red button on a green site (W9S18 p40)."
-      },
-      {
-        "front": "Analogous colors",
-        "back": "Neighbors; minimize contrast; continuity, calm, flow; users feel guided not jolted (W9S18 p40)."
-      },
-      {
-        "front": "Amélie",
-        "back": "Saturated red (romantic imagination) vs green (melancholy); complementary clash mirrors inner tension (W9S18 p41)."
-      },
-      {
-        "front": "Traffic",
-        "back": "Drug czar in cool desaturated blues (detachment); Mexican cop in warm ambers (heat, struggle) (W9S18 p42)."
-      }
-    ],
+    "cards": [],
     "scenario": "You are the creative lead at a sleep tracking startup producing a 30 second launch video and landing page. Explain how storytelling with color works, why complementary vs analogous palettes matter, and how you would use color across the video and page."
   },
   {
     "id": "movement",
     "title": "Movement: Contrast & Affinity",
     "cite": "W9S18",
-    "oneLiner": "Moving things grab your eye first, and steady movement feels calm while sudden changes in movement feel tense.",
+    "oneLiner": "Movement comes from objects, the camera, or changing viewer attention.",
     "teach": [
       {
-        "h": "Movement grabs attention first",
-        "body": "Movement is the visual component that first attracts the viewer's attention. There are three ways to create it: objects create movement, the camera creates movement, and the viewer's point of attention creates movement.",
+        "h": "Movement grabs the eye",
+        "body": "Movement attracts attention first in Swain's model. It can come from an object, the camera, or the viewer's changing focus.",
         "cite": "W9S18 p44"
       },
       {
-        "h": "Camera movement",
-        "body": "Camera movement is the most direct way to guide the viewer's eyes through a scene: it can emphasize an object, reveal a detail, or control focus. A push-in can convey intimacy or tension, a high-angle tilt can make a character look vulnerable. In Goodfellas, Scorsese's continuous camera move makes you feel part of the action in the nightclub.",
-        "cite": "W9S18 p45"
+        "h": "Objects and cameras",
+        "body": "An object moves when a bike crosses the frame. A camera moves when the view follows that bike or pushes closer.",
+        "cite": "W9S18 p45-46"
       },
       {
-        "h": "Object movement",
-        "body": "Object movement is the physical motion of a character, vehicle, or element in the frame. In 2001: A Space Odyssey, slow, precise spacecraft movement conveys grandeur and technological perfection, often in high visual affinity, which creates an almost meditative pace. Use it to guide the eye, create rhythm, enhance the narrative, and convey depth.",
-        "cite": "W9S18 p46"
-      },
-      {
-        "h": "Point of attention movement",
-        "body": "Point of attention movement is the audience's eye moving as it is directed to different areas of the screen. It creates a visual path that supports the narrative, emphasizes key information, and builds engagement, like leading the eye to a clue, a subtle reaction, or a specific object.",
+        "h": "The eye can move too",
+        "body": "The viewer's attention can travel between important details. You can guide that path even if the picture itself stays still.",
         "cite": "W9S18 p47"
       },
       {
-        "h": "Induced movement",
-        "body": "Induced movement is when a moving object transfers its motion to a nearby stationary object, so the still object seems to move and the moving one seems still, because the brain judges objects relative to each other. In Halt and Catch Fire it makes the environment feel alive and closing in, showing the character's overwhelm.",
-        "cite": "W9S18 p48"
+        "h": "Matching movement: affinity",
+        "body": "When objects move in the same direction at a matched pace, movement has affinity. It feels controlled, cohesive, and predictable.",
+        "cite": "W9S18 p49"
       },
       {
-        "h": "Affinity vs contrast in movement",
-        "body": "Affinity: when movement stays consistent, like characters walking the same direction or the camera matching their pace, viewers feel harmony, order, and stability (La La Land's night dance scene). Contrast: when direction, speed, or rhythm changes suddenly, or movements conflict, like the camera dollying forward while subjects move back, viewers feel tension and instability (Mad Max: Fury Road's first chase).",
+        "h": "Conflicting movement: contrast",
+        "body": "Sudden speed or direction changes, or objects moving against each other, create contrast. They can communicate instability, surprise, or tension.",
         "cite": "W9S18 p49"
+      },
+      {
+        "h": "Apply it to an ad",
+        "body": "For an e-bike ad, opposing traffic can show stress. Then smoothly follow the rider to show the calmer experience after using the bike.",
+        "cite": "W9S18 p45-49"
       }
     ],
-    "what": "Movement is the visual component that first attracts attention, created by objects, the camera, or the viewer's point of attention. Affinity in movement is consistent direction and speed; contrast in movement is sudden changes or conflicting movements.",
-    "why": "Because movement is noticed first, it is the strongest tool for guiding the eye. Consistent movement (affinity) evokes order, peace, and continuity, like La La Land's dance; sudden or conflicting movement (contrast) creates tension, instability, and surprise, like Mad Max: Fury Road's chase.",
-    "how": "In a product video, use smooth, consistent camera moves and on-screen motion in the same direction while explaining the product so it feels easy and trustworthy, then hit one abrupt change (a fast push-in or a direction reversal) on the reveal or the problem moment. On a landing page, one subtle animation near the CTA uses point of attention movement to pull the eye there, since motion is seen first.",
+    "what": "Movement comes from objects, the camera, or changing viewer attention.",
+    "why": "Matching movement feels stable; sudden or conflicting movement raises tension and attracts attention.",
+    "how": "Use contrasting motion to show a problem, then smooth matching motion to show the outcome.",
     "keyPoints": [
       {
         "part": "what",
-        "text": "Movement is the visual component that first attracts the viewer's attention.",
-        "cite": "W9S18 p44"
-      },
-      {
-        "part": "what",
-        "text": "Three sources: objects, the camera, the viewer's point of attention.",
-        "cite": "W9S18 p44"
-      },
-      {
-        "part": "what",
-        "text": "Affinity = consistent movement (same direction, matched pace); contrast = sudden changes in direction, speed, or rhythm, or conflicting movements.",
-        "cite": "W9S18 p49"
+        "text": "Movement comes from objects, the camera, or changing viewer attention.",
+        "cite": "W9S18 p44-47"
       },
       {
         "part": "why",
-        "text": "Affinity evokes order, peace, continuity (La La Land); contrast evokes instability, conflict, surprise (Mad Max: Fury Road).",
+        "text": "Matching movement feels stable; sudden or conflicting movement raises tension and attracts attention.",
         "cite": "W9S18 p49"
       },
       {
-        "part": "why",
-        "text": "Camera movement is the most direct way to guide the eye; push-in for intimacy or tension.",
-        "cite": "W9S18 p45"
-      },
-      {
         "part": "how",
-        "text": "Use point of attention movement to create a visual path to key information.",
-        "cite": "W9S18 p47"
-      },
-      {
-        "part": "how",
-        "text": "Use object movement to guide the eye, create rhythm, enhance narrative, convey depth.",
-        "cite": "W9S18 p46"
+        "text": "Use contrasting motion to show a problem, then smooth matching motion to show the outcome.",
+        "cite": "W9S18 p45-49"
       }
     ],
-    "kyber": "In a Kyber Reel, the iMessage bubbles and the split amounts can slide in smoothly in one direction (affinity) to show how easy it is, then one hard contrast beat, a quick push-in on the friend who ordered the steak, lands the 'don't pay for your friend's steak' joke. On the landing page, a single animated bubble next to the CTA uses motion to grab the eye first.",
+    "kyber": "In a Kyber ad, show conflicting motion during bill confusion, then matching motion as the group resolves it. Contrast shows tension; affinity shows stability.",
     "mistakes": [
-      "Thinking movement only means things moving in the frame. The camera and the viewer's eye path count too, plus induced movement.",
-      "Assuming more motion means more contrast. Lots of motion in one consistent direction is still affinity; contrast comes from changes or conflict."
+      "Movement affinity does not mean nothing moves. It means the motion is consistent."
     ],
     "drills": [
       {
-        "q": "Why does Swain put movement front and center for capturing attention?",
+        "q": "Two cyclists travel together at a matched pace. Which movement relationship is this?",
         "o": [
-          "It is the visual component that first attracts the viewer's attention",
-          "It is the cheapest element",
-          "It replaces the need for a CTA",
-          "It only works in film, not ads"
+          "Affinity",
+          "Contrast",
+          "No movement"
         ],
         "a": 0,
-        "e": "Movement is the visual component that first attracts the viewer's attention (W9S18 p44)."
+        "e": "Consistent direction and pace produce harmony and stability (W9S18 p49)."
       },
       {
-        "q": "A product video has the camera dolly forward while the people on screen walk backward. In Block's terms this is...",
+        "q": "A subject suddenly reverses direction while the camera continues forward. What effect fits Swain's model?",
         "o": [
-          "Affinity in movement, calm",
-          "Induced movement",
-          "Contrast in movement, tension",
-          "Flat space"
+          "Contrast and tension",
+          "Affinity and predictability",
+          "Guaranteed trust"
         ],
-        "a": 2,
-        "e": "Conflicting movements like the camera dollying forward while subjects move back disrupt equilibrium and heighten intensity (W9S18 p49)."
+        "a": 0,
+        "e": "Conflicting motion or sudden changes disrupt stability (W9S18 p49)."
       },
       {
-        "q": "Which film does Swain use for affinity in movement?",
+        "q": "A still page guides your eye from a product photo to a signup button. Which movement source is involved?",
         "o": [
-          "Mad Max: Fury Road",
-          "Whiplash",
-          "Uncut Gems",
-          "La La Land"
-        ],
-        "a": 3,
-        "e": "La La Land's night dance scene shows consistent movement, harmony and stability (W9S18 p49)."
-      },
-      {
-        "q": "A stationary object appears to move because something next to it is moving. This is...",
-        "o": [
-          "Point of attention movement",
-          "Induced movement",
           "Object movement",
-          "Tempo"
+          "Point of attention movement",
+          "Camera movement"
         ],
         "a": 1,
-        "e": "Induced movement transfers motion from a moving object to a nearby stationary one (W9S18 p48)."
+        "e": "The viewer's attention can move between important details even when objects stay still (W9S18 p47)."
       }
     ],
-    "cards": [
-      {
-        "front": "Three ways to create movement",
-        "back": "Objects, the camera, the viewer's point of attention (W9S18 p44)."
-      },
-      {
-        "front": "Affinity in movement",
-        "back": "Consistent direction and pace; harmony, order, stability. La La Land dance scene (W9S18 p49)."
-      },
-      {
-        "front": "Contrast in movement",
-        "back": "Sudden change in direction, speed, or rhythm, or conflicting moves; tension, instability. Mad Max: Fury Road chase (W9S18 p49)."
-      },
-      {
-        "front": "Induced movement",
-        "back": "A moving object makes a nearby still object seem to move; Halt and Catch Fire bridge shot (W9S18 p48)."
-      }
-    ],
+    "cards": [],
     "scenario": "You are the creative lead at an e-bike startup making a 15 second TikTok ad. Explain contrast and affinity in movement, why movement matters for attention, and how you would use both in the ad."
   },
   {
     "id": "rhythm",
     "title": "Rhythm: Contrast & Affinity",
     "cite": "W9S18",
-    "oneLiner": "Visual rhythm is the beat of repeated shapes, edits, and pacing, and a steady beat feels calm while a broken beat grabs attention.",
+    "oneLiner": "Rhythm is a visual pattern made through repetition, tempo, or alternation.",
     "teach": [
       {
-        "h": "Visual rhythm exists",
-        "body": "We know rhythm from sound, but there is also visual rhythm. It shows up in stationary objects, moving objects, and editing.",
+        "h": "A pattern your eyes can feel",
+        "body": "Visual rhythm is a pattern in still objects, moving objects, or video editing. It is not limited to music.",
         "cite": "W9S18 p50"
       },
       {
-        "h": "Rhythm in still images",
-        "body": "Even a still frame has rhythm: repetition of stationary lines defines the rhythm of a static shot. A few evenly spaced lines give a slow, regular rhythm; more or more irregular lines speed it up.",
-        "cite": "W8S16 p39"
-      },
-      {
-        "h": "Repetition",
-        "body": "Repetition is elements repeating consistently with the same timing, pattern, and framing, which gives harmony and order and builds expectation. Affinity: steady repetition (evenly paced edits, recurring camera moves) feels calm and cohesive, as in 2001: A Space Odyssey. Contrast: breaking the established pattern creates energy, tension, and surprise, as in Whiplash.",
+        "h": "Repetition builds expectation",
+        "body": "Repetition means a visual element or timing pattern comes back. Repeating evenly spaced shapes helps viewers anticipate what comes next.",
         "cite": "W9S18 p51"
       },
       {
-        "h": "Why repetition matters",
-        "body": "Repetition lets the audience anticipate, and so feel, when the rhythm changes or breaks. You need a steady pattern first for the break to land.",
-        "cite": "W9S18 p51"
-      },
-      {
-        "h": "Tempo",
-        "body": "Tempo is the pace of visual or narrative events: the frequency of edits, movements, or compositional shifts. It controls emotional velocity: slow means tension or grandeur, fast means urgency or chaos. Affinity in tempo is steady pacing that feels calm (Her); contrast is an abrupt speed change that signals urgency or transformation (Saving Private Ryan).",
+        "h": "Tempo is pace",
+        "body": "Tempo is how quickly events happen, such as video cuts. A steady tempo can be slow or fast.",
         "cite": "W9S18 p52"
       },
       {
-        "h": "Alternation",
-        "body": "Alternation is the back-and-forth pattern that sets a beat, like cutting close-up, wide, close-up. Affinity is changes at regular, predictable intervals that build trust and feel like a steady heartbeat (Lost in Translation). Contrast is irregular intervals that keep viewers alert and uneasy (Uncut Gems).",
+        "h": "Pace changes feeling",
+        "body": "Slow pacing can build tension or grandeur; fast pacing can create urgency or chaos. The intended feeling decides which pace to use.",
+        "cite": "W9S18 p52"
+      },
+      {
+        "h": "Alternation goes back and forth",
+        "body": "Alternation is a back-and-forth pattern: close shot, wide shot, close shot. A regular pattern sets an expectation.",
         "cite": "W9S18 p53"
+      },
+      {
+        "h": "Steady rhythm: affinity",
+        "body": "Consistent spacing, timing, or patterns create affinity. They make the sequence feel coherent, controlled, and predictable.",
+        "cite": "W9S18 p51-53"
+      },
+      {
+        "h": "Break the pattern: contrast",
+        "body": "Unexpected spacing or a sudden pace change creates contrast. The break draws attention and can add energy, tension, or surprise.",
+        "cite": "W9S18 p51-53"
+      },
+      {
+        "h": "Use the break deliberately",
+        "body": "Show three evenly timed product shots, then break the rhythm at the reveal. Establish the pattern first so its change can be noticed.",
+        "cite": "W9S18 p51-53"
       }
     ],
-    "what": "Visual rhythm is the pattern of repeated elements in stationary objects, moving objects, and editing, built from repetition, tempo, and alternation. Affinity in rhythm is a steady, predictable pattern; contrast in rhythm is when that pattern, timing, or spacing breaks.",
-    "why": "Steady rhythm builds coherence, calm, and trust, letting the audience relax into the story (2001, Her, Lost in Translation). Breaking the rhythm creates energy, tension, and surprise and pulls attention to the change (Whiplash, Saving Private Ryan, Uncut Gems). Repetition matters because it lets viewers feel the moment it breaks.",
-    "how": "In a 30 second ad, cut at an even tempo while showing the problem so viewers settle in, then break the pattern with a sudden speed change or an off-beat cut at the product reveal or the price. On a landing page, repeat the same benefit card layout for rhythm and trust, then break it once with a differently sized section for the CTA so it stands out.",
+    "what": "Rhythm is a visual pattern made through repetition, tempo, or alternation.",
+    "why": "Steady patterns create affinity; disrupted patterns create contrast and draw attention.",
+    "how": "Establish a regular editing pattern, then change it deliberately at the moment that matters.",
     "keyPoints": [
       {
         "part": "what",
-        "text": "Visual rhythm is found in stationary objects, moving objects, and editing.",
-        "cite": "W9S18 p50"
-      },
-      {
-        "part": "what",
-        "text": "Three tools: repetition, tempo (pace of events), alternation (back-and-forth beat).",
-        "cite": "W9S18 p51"
-      },
-      {
-        "part": "what",
-        "text": "Affinity = consistent timing, spacing, pattern; contrast = disrupted or irregular pattern.",
-        "cite": "W9S18 p51"
+        "text": "Rhythm is a visual pattern made through repetition, tempo, or alternation.",
+        "cite": "W9S18 p50-53"
       },
       {
         "part": "why",
-        "text": "Affinity creates calm, harmony, trust, letting viewers relax into the story.",
-        "cite": "W9S18 p53"
-      },
-      {
-        "part": "why",
-        "text": "Contrast creates energy, tension, surprise and draws attention to change.",
-        "cite": "W9S18 p51"
-      },
-      {
-        "part": "why",
-        "text": "Tempo controls emotional velocity: slow = tension or grandeur, fast = urgency or chaos.",
-        "cite": "W9S18 p52"
+        "text": "Steady patterns create affinity; disrupted patterns create contrast and draw attention.",
+        "cite": "W9S18 p51-53"
       },
       {
         "part": "how",
-        "text": "Repetition builds the expectation that makes a break land; set the pattern before breaking it.",
-        "cite": "W9S18 p51"
-      },
-      {
-        "part": "how",
-        "text": "Uses a film example correctly (2001/Whiplash, Her/Saving Private Ryan, Lost in Translation/Uncut Gems).",
-        "cite": "W9S18 p52"
+        "text": "Establish a regular editing pattern, then change it deliberately at the moment that matters.",
+        "cite": "W9S18 p51-53"
       }
     ],
-    "kyber": "A Kyber Reel can alternate on a steady beat between friends at dinner and close-ups of the group chat, so it feels like a normal night, then break the rhythm with a hard, fast cut when the bill lands and nobody moves. The next beat resolves back to a steady pace as Kyber splits it, so the contrast moment is the pain point and the return to affinity is the relief.",
+    "kyber": "Repeat evenly timed dinner shots in a Kyber ad, then break the pace when the bill arrives. Return to steady timing after the split.",
     "mistakes": [
-      "Thinking rhythm needs motion. Still images have rhythm through repeated lines and objects.",
-      "Mixing up tempo (how fast events happen) and alternation (the back-and-forth pattern of what is shown)."
+      "Fast does not automatically mean contrast. An abruptly changing pace creates contrast; a consistent pace has affinity."
     ],
     "drills": [
       {
-        "q": "A brand video cuts on a perfectly even beat for 20 seconds, then suddenly speeds up at the product reveal. Which concept is this?",
+        "q": "A video cuts every second without changing pace. What is true?",
         "o": [
-          "Contrast in tempo at the reveal",
-          "Affinity in tempo the whole time",
-          "Induced movement",
-          "Analogous color"
+          "Its tempo is steady, creating affinity",
+          "It has contrast because every cut is fast",
+          "Rhythm cannot exist in editing"
         ],
         "a": 0,
-        "e": "Contrast in tempo is an abrupt change in speed that draws attention to key moments (W9S18 p52)."
+        "e": "Affinity in tempo means a consistent pace. Contrast comes from abrupt pace changes (W9S18 p52)."
       },
       {
-        "q": "Why does Swain say repetition matters for storytelling?",
+        "q": "Close shot, wide shot, close shot, wide shot is an example of what?",
         "o": [
-          "It saves editing time",
-          "It replaces the need for color",
-          "It builds expectation so the audience can feel when the rhythm changes or breaks",
-          "It always increases intensity"
+          "Alternation",
+          "Hue",
+          "Camera speed only"
         ],
-        "a": 2,
-        "e": "Repetition builds coherence and expectation, allowing the audience to anticipate and feel when rhythm breaks (W9S18 p51)."
+        "a": 0,
+        "e": "Alternation is a recurring back-and-forth visual pattern (W9S18 p53)."
       },
       {
-        "q": "Which film pair matches affinity vs contrast in alternation?",
+        "q": "Why establish three evenly timed shots before a surprising pause?",
         "o": [
-          "La La Land vs Mad Max",
-          "Amélie vs Traffic",
-          "Inception vs Grand Budapest Hotel",
-          "Lost in Translation vs Uncut Gems"
+          "The repeated pattern makes its break noticeable",
+          "All repetition makes an audience bored",
+          "The pause removes all rhythm"
         ],
-        "a": 3,
-        "e": "Lost in Translation shows regular alternation (affinity); Uncut Gems shows irregular alternation (contrast) (W9S18 p53)."
-      },
-      {
-        "q": "Per Swain, a slow tempo tends to communicate...",
-        "o": [
-          "Urgency or chaos",
-          "Tension or grandeur",
-          "Low trust",
-          "Nothing, tempo only matters in music"
-        ],
-        "a": 1,
-        "e": "Slow = tension or grandeur; fast = urgency or chaos (W9S18 p52)."
+        "a": 0,
+        "e": "Repetition builds expectation; breaking the established pattern creates contrast and draws attention (W9S18 p51-52)."
       }
     ],
-    "cards": [
-      {
-        "front": "Where visual rhythm is found",
-        "back": "Stationary objects, moving objects, and editing (W9S18 p50)."
-      },
-      {
-        "front": "Repetition: affinity vs contrast",
-        "back": "Steady repetition = calm, cohesion (2001). Broken pattern = energy, tension (Whiplash) (W9S18 p51)."
-      },
-      {
-        "front": "Tempo: affinity vs contrast",
-        "back": "Steady pace = calm (Her). Abrupt speed change = urgency, conflict (Saving Private Ryan). Slow = tension/grandeur, fast = urgency/chaos (W9S18 p52)."
-      },
-      {
-        "front": "Alternation: affinity vs contrast",
-        "back": "Regular intervals = trust, steady heartbeat (Lost in Translation). Irregular = alert, uneasy (Uncut Gems) (W9S18 p53)."
-      }
-    ],
+    "cards": [],
     "scenario": "You are the product lead at a fitness app editing a 30 second YouTube pre-roll ad. Explain contrast and affinity in rhythm, why they matter, and how you would use repetition, tempo, or alternation to make viewers remember the app."
   }
 ]

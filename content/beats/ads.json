@@ -2,450 +2,219 @@
   "media": {
     "beats": [
       {
-        "h": "Three buckets",
-        "t": "Swain sorts digital marketing into three buckets: owned, earned, and paid media. All three are ways to run <b>quantitative validation</b> on a product idea.",
-        "fig": null,
+        "h": "Media means channels",
+        "t": "Media are the channels through which people encounter your brand. Swain groups them into owned, earned, and paid.",
+        "fig": "oep",
         "cite": "W11S21 p18"
       },
       {
-        "h": "Owned",
-        "t": "<b>Owned media</b> = channels you CONTROL. Your website, mobile site, blog, and your own social media accounts.",
+        "h": "Owned: your channel",
+        "t": "Owned media are channels you directly control: your website, blog, or social account. You decide what your channel publishes.",
         "fig": "landingPage",
         "cite": "W11S21 p18"
       },
       {
-        "h": "Earned",
-        "t": "<b>Earned media</b> = attention other people give you for FREE. Press, mentions, shares, reposts, reviews. You don't pay for it and you don't control it.",
-        "fig": null,
+        "h": "Earned: someone shares",
+        "t": "Earned media are attention others give without payment: press coverage, a review, a mention, or someone sharing your post.",
+        "fig": "oep",
         "cite": "W11S21 p18"
       },
       {
-        "h": "Paid",
-        "t": "<b>Paid media</b> = attention you BUY. Pay per click, display ads, retargeting, paid influencers, paid content promotion, social media ads.",
+        "h": "Paid: you buy exposure",
+        "t": "Paid media are promotion you purchase: an ad, boosted post, or paid influencer deal. Payment determines the category.",
         "fig": "fbAd",
         "cite": "W11S21 p18"
       },
       {
-        "h": "The 3 second test",
-        "t": "Do you control it? Owned. Did someone share it for free? Earned. Did you pay for it? Paid.",
-        "fig": null,
+        "h": "Same platform, different category",
+        "t": "Your Instagram post is owned. Someone freely reposting it is earned. Paying to promote it is paid.",
+        "fig": "oep",
         "cite": "W11S21 p18"
       },
       {
-        "h": "They feed each other",
-        "t": "Paid promotion pushes sharing, which is earned. <b>SEO</b> and brand content drive earned traffic. SEO plus <b>PPC</b> bring more people to your owned sites.",
-        "fig": null,
+        "h": "They work together",
+        "t": "A paid ad can send visitors to your owned page. Someone sharing that page gives earned attention. This combination is your marketing mix.",
+        "fig": "oep",
         "cite": "W11S21 p18"
       },
       {
-        "h": "Use all three",
-        "t": "Smart product marketers run a mix of all three at once. Swain calls that blend the product's <b>marketing mix</b>.",
-        "fig": null,
-        "cite": "W11S21 p18"
-      },
-      {
-        "h": "Why paid for validation",
-        "t": "Paid media spits out numbers, called <b>KPIs</b>. The big one is <b>RoAS</b>, return on ad spend.",
-        "fig": "adMath",
-        "cite": "W11S21 p19"
-      },
-      {
-        "h": "The 300% line",
-        "t": "Swain's line: RoAS above 300% removes RISK for investors. 300% means every $1 of ads brings back $3.",
-        "fig": "adMath",
-        "cite": "W11S21 p19"
-      },
-      {
-        "h": "Why Facebook ads",
-        "t": "Four reasons: precision audience targeting, low cost of entry, rich number feedback, and it's the industry standard. The skills carry over to TikTok, X, and LinkedIn.",
-        "fig": "audiences",
-        "cite": "W11S21 p20"
-      },
-      {
-        "h": "What the numbers say",
-        "t": "<b>CTR</b> shows INTEREST in your message. Conversion to email subscriber shows INTENT, that people actually want it.",
-        "fig": "ctrCalc",
-        "cite": "W11S21 p20"
-      },
-      {
-        "h": "How it fits together",
-        "t": "Build owned first: a landing page that collects emails. Send paid Facebook ads to it. Shares and reviews that follow are earned.",
-        "fig": "landingPage",
-        "cite": "W11S21 p18, p20"
-      },
-      {
-        "h": "Kyber version",
-        "t": "Owned: Kyber's landing page. Paid: a Facebook ad for college students, \"don't pay for your friend's steak.\" Earned: students sharing it in group chats.",
-        "fig": "fbAd",
-        "cite": "W11S21 p18"
-      },
-      {
-        "h": "On the exam",
-        "t": "Name all three with an example each. Then the WHY: paid gives KPIs like RoAS, and RoAS over 300% removes investor risk.",
-        "fig": null,
-        "cite": "W11S21 p18, p19"
-      }
-    ],
-    "traps": [
-      {
-        "t": "A brand's own Instagram account is OWNED, not earned, because you control it.",
-        "cite": "W11S21 p18"
-      },
-      {
-        "t": "A paid influencer post is PAID media, not earned. If you paid for it, it's paid.",
-        "cite": "W11S21 p18"
-      },
-      {
-        "t": "It's not either/or: Swain says sophisticated marketers run a mix of all three.",
+        "h": "Choose for the situation",
+        "t": "Practice example: a cafe uses its website, local customers' free reviews, and a paid neighborhood ad. Each channel has a different job.",
+        "fig": "oep",
         "cite": "W11S21 p18"
       }
     ],
+    "traps": [],
     "say": {
-      "what": "Owned = channels you control. Earned = attention others give you free. Paid = attention you buy.",
-      "why": "They feed each other, and paid gives KPIs like RoAS. RoAS over 300% removes risk for investors.",
-      "how": "Build an owned landing page, drive paid Facebook ads to it, track CTR and email signups, count shares as earned."
+      "what": "Owned means control, earned means free attention from others, paid means purchased promotion.",
+      "why": "The three channels reinforce each other and bring people to your product.",
+      "how": "Build your page, choose paid or free distribution, and encourage genuine sharing."
     },
-    "gloss": {
-      "quantitative validation": "Proving with real numbers that people want your product.",
-      "owned media": "Channels you control yourself, like your website, blog, and social accounts.",
-      "earned media": "Free attention other people give you, like press, shares, and reviews.",
-      "paid media": "Attention you pay for, like ads, boosts, and paid influencers.",
-      "seo": "Search engine optimization: showing up in search results without paying for ads.",
-      "ppc": "Pay per click: ads where you pay each time someone clicks.",
-      "marketing mix": "The blend of owned, earned, and paid media a product uses.",
-      "kpis": "Key performance indicators: the numbers that show if your marketing is working.",
-      "roas": "Return on ad spend: money made from ads divided by money spent on them.",
-      "ctr": "Click through rate: the share of people who see your ad and click it."
-    }
+    "gloss": {}
   },
   "fb-ad": {
     "beats": [
       {
-        "h": "What it is",
-        "t": "A Facebook ad isn't one blob. Swain labels SIX parts, and people notice them in a set order.",
+        "h": "An ad has named parts",
+        "t": "A Facebook ad is a small designed message. Its parts work together to get attention and invite an action.",
+        "fig": "fbAd",
+        "cite": "W11S21 p31-32"
+      },
+      {
+        "h": "Who is speaking?",
+        "t": "The page name identifies the brand. Primary text is the written message above the picture.",
         "fig": "fbAd",
         "cite": "W11S21 p31"
       },
       {
-        "h": "The six parts",
-        "t": "Page Name, Text (aka <b>Primary Text</b>), Image, <b>Headline</b>, Description, and <b>CTA</b>.",
+        "h": "The visual stops the scroll",
+        "t": "The image or video is the main visual. People notice the image first, so design that before writing the supporting details.",
+        "fig": "fbAd",
+        "cite": "W11S21 p28, p32"
+      },
+      {
+        "h": "Headline is not primary text",
+        "t": "The headline is the short line below the image. People read it second, after the picture.",
+        "fig": "fbAd",
+        "cite": "W11S21 p31-32"
+      },
+      {
+        "h": "Description and CTA",
+        "t": "The description adds supporting detail. CTA means call to action: the button asking people to do something, such as Learn More.",
         "fig": "fbAd",
         "cite": "W11S21 p31"
       },
       {
-        "h": "Top of the ad",
-        "t": "Page Name sits at the very top, next to \"Sponsored.\" Primary Text sits right under it, ABOVE the image.",
+        "h": "Reading order guides design",
+        "t": "Design in attention order: image, headline, primary text, everything else. The image and headline matter most.",
         "fig": "fbAd",
-        "cite": "W11S21 p31"
+        "cite": "W11S21 p28, p32"
       },
       {
-        "h": "Middle of the ad",
-        "t": "The Image is the big square in the middle of the ad.",
+        "h": "Apply it to one promise",
+        "t": "Practice example: a quiet desk fan. Show the fan beside a sleeping person; headline: Cool air. Quiet nights. Button: Learn More.",
         "fig": "fbAd",
-        "cite": "W11S21 p31"
-      },
-      {
-        "h": "Bottom strip",
-        "t": "Under the image sits a strip with the Headline, the Description, and the CTA button.",
-        "fig": "fbAd",
-        "cite": "W11S21 p31"
-      },
-      {
-        "h": "The two that matter most",
-        "t": "Swain singles out two parts as the MOST important: the Image and the Headline.",
-        "fig": "fbAd",
-        "cite": "W11S21 p28"
-      },
-      {
-        "h": "The attention flow",
-        "t": "His mockup labels the <b>attention flow</b>: image \"You see this first,\" headline \"You read this second,\" text \"You read this third.\"",
-        "fig": "fbAd",
-        "cite": "W11S21 p31"
-      },
-      {
-        "h": "After that",
-        "t": "The description says \"You might read this next.\" Everything else comes after that.",
-        "fig": "fbAd",
-        "cite": "W11S21 p31"
-      },
-      {
-        "h": "The lesson",
-        "t": "Design in that order: 1. Image, 2. Headline, 3. Text, 4. Everything else. Spend effort where the eye goes first.",
-        "fig": null,
-        "cite": "W11S21 p32"
-      },
-      {
-        "h": "Why order matters",
-        "t": "Weak image = your great text never gets read. The image is seen first, so it decides if people stop scrolling.",
-        "fig": null,
-        "cite": "W11S21 p32"
-      },
-      {
-        "h": "Class exercise",
-        "t": "Teams make a 1080 by 1080 square image and write the copy in a Facebook Ad Mockup tool.",
-        "fig": "fbAd",
-        "cite": "W11S21 p45"
-      },
-      {
-        "h": "Kyber version",
-        "t": "Image: a group dinner bill moment students recognize. Headline: \"Don't pay for your friend's steak.\" CTA button sends them to sign up.",
-        "fig": "fbAd",
-        "cite": "W11S21 p31, p32"
-      },
-      {
-        "h": "On the exam",
-        "t": "Name all six parts. Say Image and Headline matter most. Give the order: Image, Headline, Text, everything else.",
-        "fig": null,
-        "cite": "W11S21 p28, p31, p32"
+        "cite": "W11S21 p31-32"
       }
     ],
-    "traps": [
-      {
-        "t": "Primary Text sits ABOVE the image; the Headline is the bold line BELOW it. Don't swap them.",
-        "cite": "W11S21 p31"
-      },
-      {
-        "t": "Don't start with body text: Swain's order is Image, Headline, Text, then everything else.",
-        "cite": "W11S21 p32"
-      },
-      {
-        "t": "Not all parts are equal: Swain names Image and Headline the most important.",
-        "cite": "W11S21 p28"
-      }
-    ],
+    "traps": [],
     "say": {
-      "what": "Six parts: Page Name, Primary Text, Image, Headline, Description, CTA. Image and Headline matter most.",
-      "why": "People see the image first, headline second, text third, so weak first parts mean nobody reads the rest.",
-      "how": "Design in attention flow order: image first, then headline, then text, then description, CTA, and page name."
+      "what": "Page name, primary text, image, headline, description, and CTA are the six ad parts.",
+      "why": "The picture and headline decide whether people notice and keep reading.",
+      "how": "Design image first, headline second, primary text third, then supporting details and action."
     },
-    "gloss": {
-      "primary text": "The main ad copy, sitting above the image under the page name.",
-      "headline": "The bold line under the image that lands your main promise.",
-      "cta": "Call to action: the button telling people what to do next, like Sign Up.",
-      "attention flow": "The order people notice ad parts: image, headline, text, then everything else."
-    }
+    "gloss": {}
   },
   "funnel-stages": {
     "beats": [
       {
-        "h": "The big idea",
-        "t": "People are at different stages. Some never heard of you, some are curious, some are ready to buy. So each group gets a different ad.",
-        "fig": "funnelShape",
+        "h": "People arrive knowing different things",
+        "t": "A funnel moves people toward action. Some strangers barely know the problem; others already know your product and want an offer.",
+        "fig": "tofu",
         "cite": "W11S21 p33"
       },
       {
-        "h": "Built on awareness",
-        "t": "Swain designs ads for each stage of the <b>conversion funnel</b>, based on how AWARE people are.",
-        "fig": "funnelShape",
+        "h": "Five awareness levels",
+        "t": "Unaware: no known problem. Problem aware: knows the problem. Solution aware: knows options. Product aware: knows yours. Most aware: knows and trusts yours.",
+        "fig": "tofu",
         "cite": "W11S21 p33"
       },
       {
-        "h": "Awareness, part 1",
-        "t": "Unaware: don't know they have a problem. Problem Aware: know the problem, not the solution.",
-        "fig": "funnelShape",
-        "cite": "W11S21 p33"
-      },
-      {
-        "h": "Awareness, part 2",
-        "t": "Solution Aware: know solutions exist, not you. Product Aware: know you, haven't bought. Most Aware: trust you, just need the right offer.",
-        "fig": "funnelShape",
-        "cite": "W11S21 p33"
-      },
-      {
-        "h": "How you tell who's where",
-        "t": "Signals: <b>search intent</b>, website behavior, ad engagement, <b>CRM data</b>. Googling \"why can't I sleep\" = problem aware. Revisiting a mattress pricing page = product aware.",
-        "fig": null,
-        "cite": "W11S21 p33"
-      },
-      {
-        "h": "TOFU",
-        "t": "<b>TOFU</b>, top of funnel. Goal: ATTENTION. Audience: your cold target persona. Content: broad, value driven stuff that educates, entertains, or intrigues.",
+        "h": "Top: get attention",
+        "t": "TOFU means top of funnel. Reach cold people with useful, entertaining, or intriguing content. Cold means they have little relationship with your brand.",
         "fig": "tofu",
         "cite": "W11S21 p34"
       },
       {
-        "h": "Who TOFU catches",
-        "t": "Unaware, Problem Aware, and Solution Aware people. Example: Final Boss Sour's video ad, \"Hey kid, want some candy?\"",
-        "fig": "tofu",
-        "cite": "W11S21 p35"
-      },
-      {
-        "h": "MOFU",
-        "t": "<b>MOFU</b>, middle of funnel. Goal: TRUST and authority. Audience: warm persona and community. Content: educational and persuasive, bridging the problem to your solution.",
+        "h": "Middle: build trust",
+        "t": "MOFU means middle of funnel. Warm people already have some interest. Explain why your solution fits their problem and why they should trust you.",
         "fig": "tofu",
         "cite": "W11S21 p36"
       },
       {
-        "h": "Who MOFU catches",
-        "t": "Problem Aware, Solution Aware, and Product Aware. Notice the overlap: Problem and Solution Aware show up in TOFU too.",
-        "fig": "tofu",
-        "cite": "W11S21 p34, p36"
-      },
-      {
-        "h": "BOFU",
-        "t": "<b>BOFU</b>, bottom of funnel. Goal: ACTION, make the sale or trigger a CTA. Audience: <b>hot leads</b>. Content: clear, direct, urgent, with proof and offers.",
+        "h": "Bottom: ask for action",
+        "t": "BOFU means bottom of funnel. Hot leads are people ready to act. Give clear proof, a specific offer, and a direct next step.",
         "fig": "tofu",
         "cite": "W11S21 p38"
       },
       {
-        "h": "Who BOFU catches",
-        "t": "Product Aware and Most Aware. Examples: a review ad, and Final Boss Sour's \"Free bag with your first order.\"",
+        "h": "Use behavior as evidence",
+        "t": "A vague problem search suggests early awareness. Repeated pricing-page visits suggest product awareness. These signals help choose the message.",
         "fig": "tofu",
-        "cite": "W11S21 p39"
-      },
-      {
-        "h": "The shorthand",
-        "t": "Cold, warm, hot. Attention, trust, action. Content gets narrower and more direct as you go down.",
-        "fig": "funnelShape",
-        "cite": "W11S21 p34, p36, p38"
-      },
-      {
-        "h": "Kyber version",
-        "t": "TOFU: a funny ad about the awkward group dinner bill. MOFU: how Kyber splits costs in iMessage. BOFU: \"sign up now\" to landing page visitors.",
-        "fig": "tofu",
-        "cite": "W11S21 p34, p36, p38"
-      },
-      {
-        "h": "On the exam",
-        "t": "Give each stage's goal, audience, and content. Then the WHY: people sit at different awareness levels, so one message can't fit everyone.",
-        "fig": null,
         "cite": "W11S21 p33"
-      }
-    ],
-    "traps": [
+      },
       {
-        "t": "Goals don't swap: TOFU = attention, MOFU = trust and authority, BOFU = action.",
+        "h": "Same product, different message",
+        "t": "Practice: cold hikers see a heat-safety tip. Interested hikers see how the cooler works. Ready buyers see the offer and purchase button.",
+        "fig": "tofu",
         "cite": "W11S21 p34, p36, p38"
       },
       {
-        "t": "A hard \"buy now\" offer to a cold audience is wrong; urgent offers are for hot leads at the bottom.",
-        "cite": "W11S21 p38"
-      },
-      {
-        "t": "Awareness levels overlap stages: Problem and Solution Aware appear in both TOFU and MOFU.",
-        "cite": "W11S21 p34, p36"
+        "h": "Stages are not rigid boxes",
+        "t": "Awareness levels overlap across stages. Match the ad's goal to the person: attention, trust, then action.",
+        "fig": "tofu",
+        "cite": "W11S21 p34, p36, p38"
       }
     ],
+    "traps": [],
     "say": {
-      "what": "TOFU grabs attention from cold people, MOFU builds trust with warm people, BOFU drives action from hot leads.",
-      "why": "People sit at different awareness levels, Unaware to Most Aware, so one message can't fit everyone.",
-      "how": "Read signals like search intent and CRM data, then run broad TOFU, educational MOFU, and urgent BOFU offers with proof."
+      "what": "TOFU seeks attention, MOFU builds trust, BOFU drives action.",
+      "why": "People at different awareness levels need different messages.",
+      "how": "Use behavior signals, then give cold people interest, warm people proof, ready buyers an offer."
     },
-    "gloss": {
-      "conversion funnel": "The path from stranger to customer, wide at the top and narrow at the bottom.",
-      "search intent": "What someone's search shows they want or are worried about.",
-      "crm data": "Your stored records of customers and contacts and what they've done.",
-      "tofu": "Top of funnel: ads that grab attention from cold strangers.",
-      "mofu": "Middle of funnel: ads that build trust with warm, curious people.",
-      "bofu": "Bottom of funnel: ads that push hot leads to act now.",
-      "hot leads": "People who already know you and are ready to take action."
-    }
+    "gloss": {}
   },
   "super-ads": {
     "beats": [
       {
-        "h": "What it is",
-        "t": "A <b>Super Ad</b> is a top of funnel ad that also packs in middle and bottom of funnel pieces. One ad, three jobs.",
+        "h": "A small budget problem",
+        "t": "Normally, different ads serve attention, trust, and action. A small validation budget may not support three separate campaigns.",
         "fig": "superAd",
         "cite": "W11S21 p40"
       },
       {
-        "h": "The three jobs",
-        "t": "Grab attention (TOFU). Build trust, why you're the right choice (MOFU). Ask for action (BOFU). All in ONE ad.",
+        "h": "One ad, several jobs",
+        "t": "A Super Ad starts as a top-of-funnel ad and can include middle- and bottom-of-funnel elements.",
         "fig": "superAd",
         "cite": "W11S21 p40"
       },
       {
-        "h": "Why use one",
-        "t": "Validation teams have a SMALL budget. They can't fund separate campaigns for every stage, so one ad does all three.",
-        "fig": "zeroBudget",
-        "cite": "W11S21 p40"
-      },
-      {
-        "h": "Swain's example",
-        "t": "<b>Zero Breeze</b>, a portable air conditioner. Swain uses its ad to show a Super Ad that worked.",
-        "fig": "superAd",
-        "cite": "W11S21 p41"
-      },
-      {
-        "h": "The results",
-        "t": "50k leads in two weeks at under $.25 <b>CPL</b>. $100k+ on day one. The Kickstarter raised $1.6M.",
-        "fig": "adMath",
-        "cite": "W11S21 p41"
-      },
-      {
-        "h": "Top piece",
-        "t": "Top: \"Beat the heat and stay cool no matter where you go.\" Headline: \"The Coolest Portable Air Conditioner Ever.\"",
+        "h": "First: stop the scroll",
+        "t": "Top-of-funnel line: a hook that earns attention. Swain's portable-air-conditioner example starts with Beat the heat.",
         "fig": "superAd",
         "cite": "W11S21 p44"
       },
       {
-        "h": "Middle piece",
-        "t": "Middle: \"The only air conditioner that's truly portable so you can stay cool anywhere, anytime.\" That's the why us line.",
+        "h": "Next: why this product?",
+        "t": "Middle-of-funnel line: explain why yours is a good choice. Swain's example emphasizes being truly portable.",
         "fig": "superAd",
         "cite": "W11S21 p44"
       },
       {
-        "h": "Bottom piece",
-        "t": "Bottom: \"Sign up for HUGE discounts when we launch on Kickstarter!\" That's the ask, with an offer.",
+        "h": "Then: give the next step",
+        "t": "Bottom-of-funnel line: a clear action with an offer. The example asks people to sign up for Kickstarter discounts.",
         "fig": "superAd",
         "cite": "W11S21 p44"
       },
       {
-        "h": "The recipe",
-        "t": "Hook (top) + why you're different (middle) + clear ask with an offer (bottom). Then run it and track cost per lead.",
-        "fig": "superAd",
-        "cite": "W11S21 p44"
-      },
-      {
-        "h": "Class exercise, part 1",
-        "t": "Teams find two Super Ads in the <b>Meta Ad Library</b>, likely new or direct to consumer products, and label each part TOFU, MOFU, BOFU.",
-        "fig": null,
-        "cite": "W11S21 p45"
-      },
-      {
-        "h": "Class exercise, part 2",
-        "t": "Then they make three of their own: 1080 by 1080 image, Facebook Ad Mockup tool, copy with top, middle, and bottom pieces.",
-        "fig": "fbAd",
-        "cite": "W11S21 p45"
-      },
-      {
-        "h": "Kyber version",
-        "t": "Top: \"Don't pay for your friend's steak.\" Middle: Kyber splits group chat costs in iMessage. Bottom: \"Sign up for early access.\"",
+        "h": "Put the three together",
+        "t": "Practice: Tired of noisy fans? Meet a quiet desk fan. Join the launch list for a discount. Hook, reason, action.",
         "fig": "superAd",
         "cite": "W11S21 p40, p44"
       },
       {
-        "h": "On the exam",
-        "t": "Define it: a TOFU ad with MOFU and BOFU pieces. Give the WHY: small budget. Back it with Zero Breeze's numbers.",
-        "fig": null,
-        "cite": "W11S21 p40, p41"
-      }
-    ],
-    "traps": [
-      {
-        "t": "A Super Ad is a TOP of funnel ad that adds MOFU and BOFU pieces, not a bottom of funnel ad.",
+        "h": "Know why you chose it",
+        "t": "Use a Super Ad to test interest and action on a small budget. It combines stages; it is not a guarantee that the ad succeeds.",
+        "fig": "superAd",
         "cite": "W11S21 p40"
-      },
-      {
-        "t": "No CTA means no Super Ad: the bottom piece is the ask, like sign up for discounts.",
-        "cite": "W11S21 p44"
-      },
-      {
-        "t": "Zero Breeze numbers: 50k leads, two weeks, under $.25 CPL, $100k+ day one, $1.6M Kickstarter.",
-        "cite": "W11S21 p41"
       }
     ],
+    "traps": [],
     "say": {
-      "what": "A Super Ad is a top of funnel ad that also carries middle and bottom of funnel pieces.",
-      "why": "Validation budgets are small. Zero Breeze got 50k leads in two weeks at under $.25 CPL.",
-      "how": "Write one ad: a TOFU hook, a MOFU why us line, a BOFU ask with an offer. Run it, track cost per lead."
+      "what": "A Super Ad is a TOFU ad that can include MOFU and BOFU elements.",
+      "why": "It lets a small validation budget combine attention, persuasion, and action.",
+      "how": "Write a hook, a reason to choose the product, and a direct action with an offer."
     },
-    "gloss": {
-      "super ad": "One ad that grabs attention, builds trust, and asks for action all at once.",
-      "zero breeze": "Portable air conditioner brand whose ad is Swain's Super Ad example.",
-      "cpl": "Cost per lead: what you pay for each person who signs up.",
-      "meta ad library": "Meta's public collection of ads you can search to see real ads."
-    }
+    "gloss": {}
   }
 }

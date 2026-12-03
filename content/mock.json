@@ -56,7 +56,7 @@
       "media",
       "zero-budget"
     ],
-    "q": "Explain owned, earned and paid media with an example of each. A new coffee cart on campus has $0 for marketing and needs 100 real visitors to its landing page in a week. Which kinds of media and which zero budget traffic strategies would you use, and how, including the Dream 100?",
+    "q": "Explain owned, earned, and paid media with an example of each. A new campus coffee cart has no ad budget and needs real target users to visit its page. Which zero-budget strategies would you use, including Dream 100, and how would you track where visitors came from?",
     "extra": []
   },
   {
@@ -85,7 +85,7 @@
       "audiences",
       "persona"
     ],
-    "q": "What are the 3 types of audiences on Meta, and when do you use each? A brand-new app has 200 email signups and no ads yet. Which audience would you build first, how would you turn your target persona into it, and how big should it be?",
+    "q": "What are the three types of audiences on Meta, and when is each useful? A new app has 200 email subscribers. Its immediate goal is to show another ad specifically to those subscribers. Which audience fits? Then explain which audience would find new people resembling a suitable customer seed, and how a Core audience could test a separate persona hypothesis.",
     "extra": []
   },
   {
@@ -99,18 +99,18 @@
     "extra": [
       {
         "part": "how",
-        "text": "CTR = 180 / 12,000 x 100 = 1.5%, which is Average (1% to 1.9%)",
+        "text": "CTR = 180 / 12,000 x 100 = 1.5%, Average.",
         "cite": "W13S25 p11-12"
       },
       {
         "part": "how",
-        "text": "CVR = 27 / 180 x 100 = 15%, which is Medium: promising but not validated (11 to 19%)",
+        "text": "CVR = 27 / 180 x 100 = 15%, Medium, promising but not validated.",
         "cite": "W13S25 p13-14"
       },
       {
         "part": "how",
-        "text": "Next: improve the landing page and offer to push CVR past the 20% validation threshold, and test new creative to lift CTR toward 2%+",
-        "cite": "W13S25 p14, p19"
+        "text": "Improve page clarity or the offer to test whether CVR reaches 20%; test creative or audience to improve CTR.",
+        "cite": "W13S25 p14, p16"
       }
     ]
   },
@@ -132,28 +132,6 @@
         "part": "how",
         "text": "CVR above 20% with low CTR means the landing page works but the creative or targeting is off, so fix the ad and audience, not the page",
         "cite": "W13S25 p19"
-      }
-    ]
-  },
-  {
-    "id": "q-validated",
-    "title": "Is it validated? Funnel plus CVR",
-    "concepts": [
-      "funnel",
-      "cvr",
-      "zero-budget"
-    ],
-    "q": "Your team drove 67 visitors to your landing page with zero budget and collected 18 emails. Is that validated by Swain's standard? Show the math. Then name one reason to be careful with the number, and what you'd do to test it with strangers.",
-    "extra": [
-      {
-        "part": "how",
-        "text": "CVR = 18 / 67 x 100 = 26.9%, at or above the 20% threshold, so it reads as validated",
-        "cite": "W13S25 p13-14"
-      },
-      {
-        "part": "why",
-        "text": "Careful: Swain's traffic has to be real people in your target audience. If most visits came from friends' group chats, that warm traffic can inflate CVR, so test cold traffic next",
-        "cite": "W13S25 p22 (A27 spec)"
       }
     ]
   }

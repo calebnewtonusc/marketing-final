@@ -696,6 +696,17 @@
         .sayrow{font-size:15px;padding:7px 0}
         .lcard .ltext[style]{font-size:16px!important}
       }
+
+      h1 span{color:var(--acc)!important}.path-state{font-size:13px;color:var(--mut)}.path-state.now{color:var(--acc)}.path-state.done{color:var(--good)}
+      button:disabled{cursor:default;opacity:.55}.question{font-size:18px;font-weight:650;line-height:1.4}
+      .lesson-pace{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--acc);font-weight:700}.lesson-pace span{color:var(--mut);font-weight:400;text-align:right}
+      .lab-card,.picture-check{display:block!important;max-width:760px;margin:auto}.lab-intro{font-size:16px;margin:4px 0 12px}
+      .term-help{font-size:14px;color:var(--mut);grid-column:2}.term-help summary{cursor:pointer;color:var(--acc)}.term-help span{display:block;margin-top:8px}
+      .cite{display:block;margin-top:10px}.picture-check>.card{margin-bottom:0}.lcard{cursor:default}
+      .lab button{min-height:38px}.lab input{max-width:100%}.lab{min-width:0}.lfig{overflow:hidden}
+      .wrap{padding-bottom:120px}.nav{background:var(--g0)}.lcard>.term-help{margin-top:8px}
+      @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+      @media(max-width:759px){.term-help{grid-column:auto}.lesson-pace{font-size:11px}.picture-check{padding:14px}}
     </style>
   </head>
   <body>
@@ -716,6 +727,7 @@
           keyPoints: cs.flatMap((c) => c.keyPoints).concat(q.extra || []), what: join("what"), why: join("why"), how: join("how") };
       }
       /*FIGS*/
+      /*LABS*/
       const ORDER = [
         "pillars",
         "contrast-affinity",
@@ -739,21 +751,20 @@
       const C = ORDER.map((id) => DATA.find((d) => d.id === id)).filter(
         Boolean,
       );
-      const EXAM = new Date("2026-12-03T10:00:00-08:00");
-      const KEY = "acad185final.v1";
+      const KEY = "acad185final.v2";
       let S;
       try {
         S = Object.assign(
-          { lvl: {}, miss: {}, mocks: [], draft: {} },
+          { lvl: {}, miss: {}, mocks: [], draft: {}, positions: {}, labDone: {}, pictureMiss: {}, practice: {}, written: {}, completed: {} },
           JSON.parse(localStorage.getItem(KEY) || "{}"),
         );
       } catch (e) {
-        S = { lvl: {}, miss: {}, mocks: [], draft: {} };
+        S = { lvl: {}, miss: {}, mocks: [], draft: {}, positions: {}, labDone: {}, pictureMiss: {}, practice: {}, written: {}, completed: {} };
       }
       const save = () => {
         try {
           localStorage.setItem(KEY, JSON.stringify(S));
-        } catch (e) {}
+        } catch (e) { document.body.dataset.saveError = "true"; }
       };
       const $ = (h) => {
         const t = document.createElement("template");
@@ -799,130 +810,26 @@
         window.scrollTo(0, 0);
         fn();
       }
-      function countdown() {
-        const ms = EXAM - new Date();
-        if (ms < 0) return "exam day";
-        const d = Math.floor(ms / 864e5),
-          h = Math.floor((ms % 864e5) / 36e5);
-        return `${d}d ${h}h to go`;
-      }
-      const PLAN = [
-        [
-          "Thu 11/26",
-          "Learn 1 to 9: visual storytelling, funnel, persona, Hero's Journey",
-          "2026-11-26",
-        ],
-        [
-          "Mon 11/30",
-          "Learn 10 to 18: ads, audiences, traffic, CTR, CVR",
-          "2026-11-30",
-        ],
-        [
-          "Tue 12/1",
-          "Drill till everything's green, then Mock 1",
-          "2026-12-01",
-        ],
-        [
-          "Wed 12/2",
-          "Relearn the red ones from Mock 1, then Mock 2",
-          "2026-12-02",
-        ],
-        [
-          "Thu 12/3",
-          "10am SSL 301. Cheat sheet at breakfast, nothing new",
-          "2026-12-03",
-        ],
-      ];
-      const today = () =>
-        new Date().toLocaleDateString("en-CA", {
-          timeZone: "America/Los_Angeles",
-        });
-
       function home() {
-        if (!C.length) {
-          root.innerHTML = `<p class="empty">Couldn't load the concepts. Refresh the page.</p>`;
-          setNav([]);
-          return;
-        }
-        const done = C.filter((c) => lvl(c.id) >= 2).length,
-          mastered = C.filter((c) => lvl(c.id) >= 3).length;
-        const fd = S.fdone || {};
-        const nextF = FOUND.find((f) => !fd[f.id]);
-        const nextC = nextF || C.find((c) => lvl(c.id) < 2);
-        const lastMock = S.mocks[S.mocks.length - 1];
-        root.innerHTML = "";
-        root.appendChild(
-          $(
-            `<div class="top"><span class="course">ACAD 185 · Swain · Final</span><span class="pill" id="cd">${countdown()}</span></div>`,
-          ),
-        );
-        root.appendChild(
-          $(
-            `<div><h1>18 concepts.<br><span>11 questions.</span></h1><p class="sub">Thu 12/3, 10am, SSL 301 w ur extra time. Every answer is What, Why, How, then apply it to the scenario. Every line here comes off Swain's slides, cite included.</p></div>`,
-          ),
-        );
-        const cta = $(
-          `<button class="hero-cta"><span class="k">${nextF ? `Start here · ${FOUND.indexOf(nextF) + 1} of ${FOUND.length}` : nextC ? `Next up · ${C.indexOf(nextC) + 1} of ${C.length}` : "Everything learned"}</span><b>${esc(nextC ? nextC.title : "Take a mock final")}</b><small>${nextF ? "The midterm basics the final builds on, one idea per card. About 5 min." : nextC ? "One idea per card w a picture, then say it back and 3 quick checks. About 12 min." : "11 scenario questions, timed, graded on Swain's points"}</small></button>`,
-        );
-        cta.onclick = () => go(() => (nextC ? learn(nextC) : mockStart()));
-        root.appendChild(cta);
-        root.appendChild(
-          $(
-            `<div class="stats"><span>Learned <b>${done}/${C.length}</b></span><span>Locked in <b>${mastered}/${C.length}</b></span>${lastMock ? `<span>Last mock <b>${lastMock.pct}%</b></span>` : ""}</div>`,
-          ),
-        );
-        root.appendChild(
-          $(
-            `<div class="bar"><i style="transform:scaleX(${done / C.length})"></i></div>`,
-          ),
-        );
-        const links = $(`<div class="links"></div>`);
-        [
-          ["Drill", drill],
-          ["Mock final", mockStart],
-          ["Cheat sheet", sheet],
-        ].forEach(([l, f]) => {
-          const b = $(`<button class="link">${l} <span>→</span></button>`);
-          b.onclick = () => go(f);
-          links.appendChild(b);
-        });
-        root.appendChild(links);
-        root.appendChild($(`<h2 class="label">Plan</h2>`));
-        const pl = $(`<ul class="plan"></ul>`);
-        const t = today();
-        PLAN.forEach(([d, what, iso]) =>
-          pl.appendChild(
-            $(
-              `<li class="${iso === t ? "today" : ""}"><time>${d}</time><span>${what}</span></li>`,
-            ),
-          ),
-        );
-        root.appendChild(pl);
-        if (FOUND.length) {
-          root.appendChild($(`<h2 class="label">Start here: the midterm basics, rebuilt</h2>`));
-          const fl = $(`<div class="list"></div>`);
-          FOUND.forEach((f, i) => {
-            const r = $(`<button class="row startrow"><span class="num">${String.fromCharCode(65 + i)}</span><span><span class="t">${esc(f.title)}</span><br><span class="c">${esc(f.cite)}</span></span><span class="dot ${fd[f.id] ? "l3" : ""}"></span></button>`);
-            r.onclick = () => go(() => learn(f));
-            fl.appendChild(r);
-          });
-          root.appendChild(fl);
-        }
-        root.appendChild($(`<h2 class="label">The 18 on the final, in Swain's order</h2>`));
-        const list = $(`<div class="list"></div>`);
-        C.forEach((c, i) => {
-          const r = $(
-            `<button class="row"><span class="num">${String(i + 1).padStart(2, "0")}</span><span><span class="t">${esc(c.title)}</span><br><span class="c">${esc(c.cite)}</span></span><span class="dot l${lvl(c.id)}"></span></button>`,
-          );
-          r.onclick = () => go(() => learn(c));
-          list.appendChild(r);
-        });
-        root.appendChild(list);
-        root.appendChild(
-          $(
-            `<p class="sub" style="margin-top:16px;font-size:13px">Dots: brown = read it, amber = said it back, green = got every check right. Saves on this phone.</p>`,
-          ),
-        );
+        const done = C.filter(c => S.completed[c.id]).length;
+        const next = C.find(c => !S.completed[c.id]);
+        const remaining = C.length - done;
+        root.innerHTML = `<div class="top"><span class="course">ACAD 185 / FINAL PREP</span><span class="pill">18 concepts / 11 questions</span></div>
+          <h1>Make it<br><span>make sense.</span></h1>
+          <p class="sub">Start from zero. See it, change it, test it, explain it. Only Swain's 18 final concepts.</p>`;
+        const cta = $(`<button class="hero-cta"><span class="k">${next ? `Continue / concept ${C.indexOf(next)+1} of 18` : "All 18 practiced"}</span><b>${esc(next ? next.title : "Try the mock final")}</b><small>${next ? "A visual walkthrough, a hands-on example, then practice." : "11 new scenarios. Write your own answers before seeing the checks."}</small></button>`);
+        cta.onclick = () => go(() => next ? learn(next) : mockStart()); root.appendChild(cta);
+        root.appendChild($(`<div class="stats"><span>Practiced <b>${done}/18</b></span><span>Remaining <b>${remaining}</b></span></div><div class="bar"><i style="transform:scaleX(${done/18})"></i></div>`));
+        root.appendChild($(`<p class="note">About 6-10 minutes per concept. See the idea, change the picture, explain it without notes, then work through every missed check.</p>`));
+        if (document.body.dataset.saveError) root.appendChild($('<p class="mistake">This browser could not save progress. Keep this tab open.</p>'));
+        const links=$('<div class="links"></div>');
+        [["Review misses",drill],["Mock final",mockStart],["Quick reference",sheet]].forEach(([label,fn])=>links.appendChild(btn(label,"link",()=>go(fn)))); root.appendChild(links);
+        root.appendChild($('<h2 class="label">Your path / Swain\'s 18 final concepts</h2>'));
+        const list=$('<div class="list"></div>');
+        C.forEach((c,i)=>{const state=S.completed[c.id]?"Done":c===next?"Now":"Next";
+          const row=$(`<button class="row"><span class="num">${String(i+1).padStart(2,"0")}</span><span><span class="t">${esc(c.title)}</span><br><span class="c">${esc(c.cite)}</span></span><span class="path-state ${state.toLowerCase()}">${state}</span></button>`);
+          row.onclick=()=>go(()=>learn(c));list.appendChild(row);}); root.appendChild(list);
+        root.appendChild($('<p class="sub" style="font-size:13px">Scope: W14S27 revised list. Practice questions are original examples, not the actual exam. Progress stays in this browser.</p>'));
         setNav([]);
       }
 
@@ -942,62 +849,46 @@
 
       const tagsafe = (t) => esc(t).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
       function learn(c) {
-        const isF = !!c.isF, bt = isF ? c : BEATS[c.id];
-        if (!bt || !bt.beats) return legacyLearn(c);
-        if (!isF) bump(c.id, 1);
-        const cards = bt.beats.map((b) => ({ kind: "beat", ...b }));
-        (bt.traps || []).forEach((t) => cards.push({ kind: "trap", h: "Exam trap", t: t.t, cite: t.cite }));
-        if (bt.say) cards.push({ kind: "say" });
-        if (!isF && c.kyber) cards.push({ kind: "kyber" });
-        let k = 0;
-        root.innerHTML = "";
-        root.appendChild(header(c));
-        const prog = $(`<div class="lprog"><i></i></div>`);
-        const holder = $(`<div></div>`);
-        root.append(prog, holder);
-        const gloss = Object.assign({}, ...FOUND.map((f) => f.gloss || {}), ...Object.values(BEATS).map((x) => x.gloss || {}));
-        function paint() {
-          const cd = cards[k];
-          prog.firstChild.style.transform = `scaleX(${(k + 1) / cards.length})`;
-          const card = $(`<button class="lcard ${cd.kind === "trap" ? "trap" : cd.kind === "say" ? "say" : ""}"></button>`);
-          if (cd.fig && FIG[cd.fig]) {
-            const f = $(`<div class="lfig"></div>`);
-            const out = FIG[cd.fig]();
-            typeof out === "string" ? (f.innerHTML = out) : f.appendChild(out);
-            card.appendChild(f);
-          }
-          if (cd.kind === "say") {
-            card.appendChild($(`<div><div class="lkick">Memorize this answer skeleton</div><div class="sayrow"><span>What</span><div>${esc(bt.say.what)}</div></div><div class="sayrow"><span>Why</span><div>${esc(bt.say.why)}</div></div><div class="sayrow"><span>How</span><div>${esc(bt.say.how)}</div></div></div>`));
-          } else if (cd.kind === "kyber") {
-            card.appendChild($(`<div><div class="lkick">On the exam, apply it. Ur team's version</div><p class="ltext" style="font-size:18px">${esc(c.kyber)}</p></div>`));
+        const bt=BEATS[c.id];
+        if(!bt || !bt.beats) return legacyLearn(c);
+        const cards=bt.beats.map(b=>({kind:"beat",...b}));
+        cards.push({kind:"lab"},{kind:"picture"});
+        let k=Math.min(S.positions[c.id]||0,cards.length-1), ready=false;
+        root.innerHTML="";root.appendChild(header(c));
+        const prog=$('<div class="lprog"><i></i></div>'), holder=$('<div></div>');root.append(prog,holder);
+        const gloss=Object.assign({},bt.gloss||{});
+        function paint(){
+          ready=false; S.positions[c.id]=k;save();
+          const cd=cards[k]; prog.firstChild.style.transform=`scaleX(${(k+1)/cards.length})`;
+          holder.innerHTML="";
+          const phase=cd.kind==="beat"?"1 / SEE IT":cd.kind==="lab"?"2 / CHANGE IT":"3 / PICTURE TEST";
+          const stepLabel=$(`<p class="lesson-pace">${phase} <span>${k+1} of ${cards.length} steps / then explain + practice</span></p>`);holder.appendChild(stepLabel);
+          const card=$('<div class="lcard"></div>');holder.appendChild(card);
+          if(cd.kind==="lab"){
+            card.classList.add("lab-card");card.appendChild($(`<div class="lkick">Try it yourself</div><p class="lab-intro">Use a control below. Watch what changes and read why.</p>`));
+            card.appendChild(makeLab(c.id,()=>{ready=true;S.labDone[c.id]=true;save();const b=navin.querySelector('.cta');if(b)b.disabled=false;}));
+            ready=!!S.labDone[c.id];
+          } else if(cd.kind==="picture"){
+            card.classList.add("picture-check");
+            card.appendChild(makeLab(c.id,()=>{}));
+            card.appendChild(mcq(LAB_CHECKS[c.id],ok=>{ready=true;S.pictureMiss[c.id]=!ok;if(!ok)miss(c.id);save();const b=navin.querySelector('.cta');if(b)b.disabled=false;},"Use the picture to decide"));
           } else {
-            card.appendChild($(`<div><div class="lkick">${esc(cd.h || "")}</div><p class="ltext">${tagsafe(cd.t)}</p>${cd.cite ? `<span class="cite" style="margin-top:12px">${esc(cd.cite)}</span>` : ""}</div>`));
+            if(cd.fig&&FIG[cd.fig]){const f=$('<div class="lfig"></div>'),out=FIG[cd.fig]();typeof out==="string"?f.innerHTML=out:f.appendChild(out);card.appendChild(f);}
+            const words=$(`<div><div class="lkick">${esc(cd.h)}</div><p class="ltext">${tagsafe(cd.t)}</p><span class="cite">${esc(cd.cite||c.cite)}</span></div>`);card.appendChild(words);
+            const terms=[...new Set([...cd.t.matchAll(/<b>(.*?)<\/b>/g)].map(m=>m[1]))];
+            const definitions=terms.map(term=>gloss[term.toLowerCase()]?`<span><b>${esc(term)}</b>: ${esc(gloss[term.toLowerCase()])}</span>`:"").filter(Boolean);
+            if(definitions.length)card.appendChild($(`<details class="term-help"><summary>Plain words</summary>${definitions.join("")}</details>`));
+            ready=true;
           }
-          const def = $(`<div class="ldef hide"></div>`);
-          card.appendChild(def);
-          card.querySelectorAll(".ltext b").forEach((b) => {
-            const d = gloss[b.textContent.trim().toLowerCase()];
-            if (!d) return;
-            b.onclick = (e) => { e.stopPropagation(); def.innerHTML = `<b>${esc(b.textContent.trim())}</b>: ${esc(d)}`; def.classList.remove("hide"); };
-          });
-          if (k === 0) card.appendChild($(`<div class="lhint">Tap the card for next. Tap an underlined word to define it.</div>`));
-          card.onclick = () => step(1);
-          holder.innerHTML = "";
-          holder.appendChild(card);
-          setNav([
-            k ? btn("Back", "ghost", () => step(-1)) : null,
-            btn(k === cards.length - 1 ? (isF ? "Quick check" : "Say it back") : `Next · ${k + 1}/${cards.length}`, "cta", () => step(1)),
-          ]);
+          const next=btn(k===cards.length-1?"Explain it yourself":cd.kind==="lab"?"Picture test":"Next","cta",()=>step(1)); next.disabled=!ready;
+          setNav([k?btn("Back","ghost",()=>step(-1)):null,next]);
         }
-        function step(d) {
-          if (d > 0 && k === cards.length - 1) return go(() => (isF ? foundCheck(c) : sayBack(c)));
-          k = Math.max(0, Math.min(cards.length - 1, k + d));
-          window.scrollTo(0, 0);
-          paint();
-        }
-        keyFn = (e) => { if (e.target.closest && e.target.closest("textarea,input")) return; if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); step(1); } if (e.key === "ArrowLeft") step(-1); };
-        paint();
+        function step(direction){if(direction>0&&!ready)return;
+          if(direction>0&&k===cards.length-1){S.positions[c.id]=k;save();return go(()=>sayBack(c));}
+          k=Math.max(0,Math.min(cards.length-1,k+direction));window.scrollTo(0,0);paint();}
+        keyFn=e=>{if(e.target.closest?.('textarea,input,button,summary'))return;if(e.key==='ArrowRight'){e.preventDefault();step(1);}if(e.key==='ArrowLeft')step(-1);};paint();
       }
+
       let keyFn = null;
       document.addEventListener("keydown", (e) => keyFn && keyFn(e));
       function foundCheck(c) {
@@ -1077,11 +968,13 @@
           S.draft[c.id] = ta.value;
           save();
         };
-        setNav([
-          btn("Check it", "cta", () =>
-            grade(c, ta.value, () => go(() => drillsFor(c))),
-          ),
-        ]);
+        const check=btn("Compare with the slide points", "cta", () => {
+          if(!ta.value.trim()) return;
+          grade(c, ta.value, () => { S.written[c.id]=true; save(); go(() => drillsFor(c)); });
+        });
+        check.disabled=!ta.value.trim();
+        ta.addEventListener("input",()=>{check.disabled=!ta.value.trim();});
+        setNav([btn("Revisit the lesson","ghost",()=>go(()=>learn(c))),check]);
       }
 
       const STOP = new Set(
@@ -1118,17 +1011,17 @@
             ),
           );
         root.appendChild(
-          $(`<h2 class="label">Tap every point u actually hit</h2>`),
+          $(`<h2 class="label">Self-check: which points did you explain?</h2>`),
         );
         root.appendChild(
           $(
-            `<p class="sub" style="font-size:13px;margin-top:-4px">Amber outline means ur answer shares words w it. Still ur call.</p>`,
+            `<p class="sub" style="font-size:13px;margin-top:-4px">Compare meaning, not matching words. This is your self-check, not automatic grading.</p>`,
           ),
         );
         const picked = new Set();
         c.keyPoints.forEach((p, j) => {
           const b = $(
-            `<button class="kp ${hint(p.text, ans) ? "hint" : ""}" aria-pressed="false"><span class="box"></span><span><span class="tag">${esc(p.part)}</span>${esc(p.text)} <span class="cite">${esc(p.cite)}</span></span></button>`,
+            `<button class="kp " aria-pressed="false"><span class="box"></span><span><span class="tag">${esc(p.part)}</span>${esc(p.text)} <span class="cite">${esc(p.cite)}</span></span></button>`,
           );
           b.onclick = () => {
             picked.has(j) ? picked.delete(j) : picked.add(j);
@@ -1143,172 +1036,76 @@
             `<div class="www"><div><b>What</b>${esc(c.what)}</div><div><b>Why</b>${esc(c.why)}</div><div><b>How</b>${esc(c.how)}</div></div>`,
           ),
         );
-        setNav([
-          btn(label || "Next", "cta", () => {
+        const acknowledgment=$('<label class="note" style="display:flex;gap:12px;align-items:center"><input type="checkbox" class="compared" style="width:20px;height:20px;flex:none">I compared my answer with these points</label>');
+        root.appendChild(acknowledgment);
+        const continueButton=btn(label || "Continue to practice", "cta", () => {
             const frac = picked.size / c.keyPoints.length;
-            if (frac >= 0.6) bump(c.id, 2);
-            else miss(c.id);
+            if (frac < 1) miss(c.id);
             next(frac);
-          }),
-        ]);
+          });
+        continueButton.disabled=true;
+        acknowledgment.querySelector('input').onchange=e=>{continueButton.disabled=!e.target.checked;};
+        setNav([continueButton]);
       }
 
-      function mcq(d, onDone, ctx) {
-        const card = $(
-          `<div class="card"><div class="step">${esc(ctx || "")}</div><p style="font-size:18px;font-weight:650;line-height:1.35">${esc(d.q)}</p></div>`,
-        );
-        let answered = false;
-        d.o.forEach((o, j) => {
-          const b = $(`<button class="opt">${esc(o)}</button>`);
-          b.onclick = () => {
-            if (answered) return;
-            answered = true;
-            card.querySelectorAll(".opt").forEach((x, xi) => {
-              x.disabled = true;
-              if (xi === d.a) x.classList.add("right");
-            });
-            if (j !== d.a) b.classList.add("wrong");
-            card.appendChild(
-              $(
-                `<div class="exp">${j === d.a ? "Yep. " : "Nope. "}${esc(d.e)}</div>`,
-              ),
-            );
-            onDone(j === d.a);
-          };
-          card.appendChild(b);
-        });
-        return card;
+      function mcq(d,onDone,ctx){
+        const card=$(`<div class="card"><div class="step">${esc(ctx||"")}</div><p class="question">${esc(d.q)}</p></div>`);
+        const options=d.o.map((text,index)=>({text,index}));
+        for(let i=options.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[options[i],options[j]]=[options[j],options[i]];}
+        let answered=false;
+        options.forEach(option=>{const b=btn(option.text,"opt",()=>{
+          if(answered)return;answered=true;
+          card.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(+x.dataset.answer===d.a)x.classList.add('right');});
+          const ok=option.index===d.a;if(!ok)b.classList.add('wrong');
+          card.appendChild($(`<div class="exp" role="status">${ok?"Yes. ":"Let's connect it. "}${esc(d.e)}</div>`));onDone(ok);
+        });b.dataset.answer=option.index;card.appendChild(b);});return card;
       }
 
-      function drillsFor(c) {
-        let k = 0,
-          right = 0;
-        const ds = c.drills || [];
-        function show() {
-          root.innerHTML = "";
-          root.appendChild(header(c));
-          root.appendChild(
-            mcq(
-              ds[k],
-              (ok) => {
-                if (ok) right++;
-                setNav([
-                  btn(k + 1 < ds.length ? "Next check" : "Done", "cta", () => {
-                    k++;
-                    k < ds.length ? go(show) : go(finish);
-                  }),
-                ]);
-              },
-              `CHECK ${k + 1} OF ${ds.length}`,
-            ),
-          );
-          setNav([]);
+
+      function practiceQuestions(c){return [...c.drills,...(S.pictureMiss[c.id]?[LAB_CHECKS[c.id]]:[])];}
+      function drillsFor(c){
+        const ds=practiceQuestions(c);
+        let run=S.practice[c.id];
+        if(!run||!run.queue.length)run=S.practice[c.id]={queue:ds.map((_,i)=>i),attempts:0,correct:0,total:ds.length};
+        function show(){
+          if(!run.queue.length)return finish();
+          root.innerHTML="";root.appendChild(header(c));
+          const index=run.queue[0],q=ds[index];
+          if(!q){run.queue.shift();save();return show();}
+          root.appendChild(mcq(q,ok=>{
+            run.queue.shift();run.attempts++;if(ok)run.correct++;else {run.queue.push(index);miss(c.id);}
+            if(!run.queue.length && S.written[c.id]){S.completed[c.id]=true;S.pictureMiss[c.id]=false;S.positions[c.id]=0;}
+            save();setNav([btn(run.queue.length?"Continue practice":"Finish concept","cta",()=>go(show))]);
+          },`${run.queue.length} checks left / misses return at the end`));setNav([]);
         }
-        function finish() {
-          const all = right === ds.length;
-          if (all && lvl(c.id) >= 2) bump(c.id, 3);
-          if (!all) miss(c.id);
-          const nx = C[C.indexOf(c) + 1];
-          root.innerHTML = "";
-          root.appendChild(header(c));
-          root.appendChild(
-            $(
-              `<div class="card" style="text-align:center;padding:30px 20px"><p class="big">${right}/${ds.length}</p><p class="sub" style="margin:10px 0 0">${all ? (lvl(c.id) >= 3 ? "Locked in." : "Checks clean. Hit more of Swain's points on the say-back to lock it in.") : "It'll come back in Drill till it sticks."}</p></div>`,
-            ),
-          );
-          setNav([
-            btn("Home", "ghost", () => go(home)),
-            nx
-              ? btn(`Next concept`, "cta", () => go(() => learn(nx)))
-              : btn("Mock final", "cta", () => go(mockStart)),
-          ]);
-        }
-        ds.length ? show() : finish();
+        function finish(){
+          S.completed[c.id]=!!S.written[c.id];S.pictureMiss[c.id]=false;S.positions[c.id]=0;save();
+          root.innerHTML="";root.appendChild(header(c));const nx=C.find(x=>!S.completed[x.id]);
+          root.appendChild($(`<div class="card"><p class="big">${run.total}/${run.total}</p><p>Every check answered correctly. ${run.attempts>run.total?`${run.attempts-run.total} misses revisited.`:""}</p><p class="sub">Now explain the idea without looking. Completion means practiced, not proven mastery.</p></div>`));
+          setNav([btn("All concepts","ghost",()=>go(home)),btn(nx?"Next concept":"Mock final","cta",()=>go(()=>nx?learn(nx):mockStart()))]);
+        }show();
+      }
+      function drill(){
+        const taught=C.filter(c=>S.completed[c.id]);
+        if(!taught.length){root.innerHTML='<h2>Learn one concept first</h2><p class="sub">Practice only tests material you have already learned.</p>';setNav([btn("Start learning","cta",()=>go(()=>learn(C[0])))]);return;}
+        const missed=taught.filter(c=>S.miss[c.id]);
+        const concepts=missed.length?missed:taught;
+        if(!S.review || !S.review.queue.length) S.review={queue:concepts.flatMap(c=>c.drills.map((_,index)=>({id:c.id,index}))),attempts:0};
+        const review=S.review;save();
+        function show(){
+          root.innerHTML="";
+          if(!review.queue.length){root.innerHTML=`<h2>Review complete</h2><p class="sub">Every question answered correctly. ${review.attempts} attempts.</p>`;setNav([btn("All concepts","cta",()=>go(home))]);return;}
+          const current=review.queue[0],c=C.find(x=>x.id===current.id),d=c.drills[current.index];root.appendChild(header(c));
+          root.appendChild(mcq(d,ok=>{const item=review.queue.shift();review.attempts++;if(!ok){review.queue.push(item);miss(c.id);}save();setNav([btn("Continue","cta",()=>go(show))]);},`${review.queue.length} left / misses repeat`));setNav([]);
+        }show();
       }
 
-      function drill() {
-        const pool = [];
-        C.forEach((c) => {
-          const w = 1 + (S.miss[c.id] || 0) * 2 + (3 - lvl(c.id));
-          (c.drills || []).forEach((d) =>
-            pool.push({ c, d, kind: "q", r: Math.random() * w }),
-          );
-          (c.cards || []).forEach((d) =>
-            pool.push({ c, d, kind: "card", r: Math.random() * w }),
-          );
-        });
-        pool.sort((a, b) => b.r - a.r);
-        const set = pool.slice(0, 15);
-        let k = 0,
-          right = 0,
-          qs = 0;
-        const adv = () => {
-          k++;
-          k < set.length ? go(show) : go(done);
-        };
-        function show() {
-          const it = set[k];
-          root.innerHTML = "";
-          const h = $(
-            `<div><button class="back">← Home</button><div class="step" style="margin-top:14px">DRILL ${k + 1} OF ${set.length} · ${esc(it.c.title)}</div></div>`,
-          );
-          h.querySelector(".back").onclick = () => go(home);
-          root.appendChild(h);
-          if (it.kind === "q") {
-            qs++;
-            root.appendChild(
-              mcq(
-                it.d,
-                (ok) => {
-                  ok ? right++ : miss(it.c.id);
-                  setNav([
-                    btn(k + 1 < set.length ? "Next" : "Done", "cta", adv),
-                  ]);
-                },
-                it.c.cite,
-              ),
-            );
-            setNav([]);
-          } else {
-            const f = $(
-              `<button class="card flip"><span>${esc(it.d.front)}</span><span class="back-side hide">${esc(it.d.back)}</span><span class="step" style="margin-top:16px">tap to flip</span></button>`,
-            );
-            f.onclick = () => {
-              f.querySelector(".back-side").classList.remove("hide");
-              f.querySelector(".step").classList.add("hide");
-              setNav([
-                btn("Missed it", "ghost", () => {
-                  miss(it.c.id);
-                  adv();
-                }),
-                btn("Got it", "cta", adv),
-              ]);
-            };
-            f.style.width = "100%";
-            root.appendChild(f);
-            setNav([]);
-          }
-        }
-        function done() {
-          root.innerHTML = "";
-          root.appendChild(
-            $(
-              `<div class="card" style="text-align:center;margin-top:30px;padding:30px 20px"><p class="big">${right}/${qs}</p><p class="sub" style="margin:10px 0 0">on the questions. Whatever u missed shows up more next round.</p></div>`,
-            ),
-          );
-          setNav([
-            btn("Home", "ghost", () => go(home)),
-            btn("Another round", "cta", () => go(drill)),
-          ]);
-        }
-        set.length ? show() : home();
-      }
 
       let MOCK = null;
       function mockStart() {
         root.innerHTML = "";
         const h = $(
-          `<div><button class="back">← Home</button><h2 style="margin-top:14px">Mock final</h2><p class="sub">11 Swain-style questions, most mixing 2 concepts like the midterm did, weak ones more likely. Type real answers: What, Why, How, then apply it. Then u grade each one against Swain's points.</p></div>`,
+          `<div><button class="back">← Home</button><h2 style="margin-top:14px">Mock final</h2><p class="sub">11 practice scenarios cover all 18 concepts. Write What, Why, How and apply the idea. Only after submitting do you compare your answers with the slide points.</p></div>`,
         );
         h.querySelector(".back").onclick = () => go(home);
         root.appendChild(h);
@@ -1335,7 +1132,7 @@
         root.appendChild(chips);
         root.appendChild(
           $(
-            `<div class="note">The final's length isn't on the slides. The midterm was 110 min, and OSAS has u 10:00 to 12:45. Practice at 110 so the real one feels roomy.</div>`,
+            `<div class="note">Choose a practice timer. This is not a confirmed exam duration or accommodation booking. Your actual arrangements come from your latest confirmation.</div>`,
           ),
         );
         if (S.mocks.length) {
@@ -1359,19 +1156,19 @@
               })
             : null,
           btn(S.mockLive ? "Start over" : "Start", "cta", () => {
-            const weak = (cid) => 1 + (S.miss[cid] || 0) + (3 - lvl(cid));
-            const pool = MOCKQ.length ? MOCKQ.map((q) => ({ id: q.id, w: q.concepts.reduce((a, cid) => a + weak(cid), 0) })) : C.map((c) => ({ id: c.id, w: weak(c.id) }));
-            const ids = pool.map((x) => ({ id: x.id, r: Math.random() * x.w })).sort((a, b) => b.r - a.r).slice(0, 11).map((x) => x.id);
+            const ids = MOCKQ.map(q=>q.id);
             const order = MOCKQ.length ? MOCKQ.map((q) => q.id) : ORDER;
             ids.sort((a, b) => order.indexOf(a) - order.indexOf(b));
             MOCK = { ids, ans: {}, k: 0, end: Date.now() + mins * 60000 };
             S.mockLive = MOCK;
+            S.mockReview = null;
             save();
             go(mockQ);
           }),
         ]);
       }
       function mockQ() {
+        if (MOCK.k >= MOCK.ids.length) { const review=S.mockReview || {i:0,fr:[]}; return mockGrade(review.i,review.fr); }
         const c = qobj(MOCK.ids[MOCK.k]);
         root.innerHTML = "";
         root.appendChild(
@@ -1424,6 +1221,7 @@
         ]);
       }
       function mockGrade(i, fr) {
+        S.mockReview={i,fr}; save();
         if (i >= MOCK.ids.length) {
           const pct = Math.round(
             (fr.reduce((a, b) => a + b, 0) / fr.length) * 100,
@@ -1439,11 +1237,12 @@
             pct,
           });
           S.mockLive = null;
+          S.mockReview = null;
           save();
           root.innerHTML = "";
           root.appendChild(
             $(
-              `<div class="card" style="text-align:center;margin-top:30px;padding:30px 20px"><p class="big">${pct}%</p><p class="sub" style="margin:10px 0 0">of Swain's points hit across ${fr.length} questions</p></div>`,
+              `<div class="card" style="text-align:center;margin-top:30px;padding:30px 20px"><p class="big">${pct}%</p><p class="sub" style="margin:10px 0 0">Self-check estimate across ${fr.length} questions. Not a predicted exam grade.</p></div>`,
             ),
           );
           MOCK.ids.forEach((id, j) => {
@@ -1483,7 +1282,7 @@
       function sheet() {
         root.innerHTML = "";
         const h = $(
-          `<div class="sheet"><button class="back">← Home</button><h2 style="margin-top:14px">Cheat sheet</h2><p class="sub">All 18 What/Why/How, top to bottom. For exam morning.</p></div>`,
+          `<div class="sheet"><button class="back">← Home</button><h2 style="margin-top:14px">Quick reference</h2><p class="sub">All 18 What/Why/How, top to bottom. For exam morning.</p></div>`,
         );
         h.querySelector(".back").onclick = () => go(home);
         root.appendChild(h);
@@ -1497,10 +1296,6 @@
         setNav([]);
       }
       home();
-      setInterval(() => {
-        const p = document.getElementById("cd");
-        if (p) p.textContent = countdown();
-      }, 60000);
     </script>
   </body>
 </html>

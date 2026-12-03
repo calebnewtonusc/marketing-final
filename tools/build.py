@@ -37,17 +37,22 @@ for k, v in list(beats.items()) + [(f["id"], f) for f in found]:
         assert not b.get("fig") or b["fig"] in FIGIDS, (k, b.get("fig"))
         n = len(re.sub(r"<[^>]+>", "", b["t"]).split())
         assert n <= 32, (k, n, b["t"])
+assert len(data) == 18, "final scope must have exactly 18 concepts"
 missing = [d["id"] for d in data if d["id"] not in beats]
+assert not missing, missing
 print("beats for", len(beats), "of", len(data), "concepts; missing:", missing, "| foundations:", len(found))
 src = (root / "src/app.html").read_text()
 dump = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
 src = re.sub(r"/\*BEATS\*/\s*\{\}", lambda m: dump(beats), src, count=1)
 mock = json.loads((root / "content/mock.json").read_text())
+assert len(mock) == 11, "mock must have 11 questions"
+assert {cid for q in mock for cid in q["concepts"]} == set(ids), "mock must cover all 18 concepts"
 for q in mock:
     assert all(c in ids for c in q["concepts"]), q["id"]
 src = re.sub(r"/\*MOCKQ\*/\s*\[\]", lambda m: dump(mock), src, count=1)
-src = re.sub(r"/\*FOUND\*/\s*\[\]", lambda m: dump(found), src, count=1)
+src = re.sub(r"/\*FOUND\*/\s*\[\]", lambda m: "[]", src, count=1)
 src = src.replace("/*FIGS*/", (root / "src/figs.js").read_text(), 1)
+src = src.replace("/*LABS*/", (root / "src/labs.js").read_text(), 1)
 html, n = re.subn(r"/\*DATA\*/\s*\[\]", lambda m: blob, src, count=1)
 assert n == 1, "DATA placeholder not found"
 bad = [c for c in ("—", "–") if c in html]

@@ -233,19 +233,16 @@ const FIG = {
     return sv(s);
   },
   landingPage: () => {
+    // W9S18 p58 composition, including both calls to action.
     const rows = [
-      ["Hero: headline + picture + CTA", A, 34],
-      ["Problem", R, 22],
-      ["Solution / how it works", T, 22],
-      ["Proof: testimonials, numbers", L, 22],
-      ["Offer + email form (CTA)", G, 28],
+      ["Hero title + image", A], ["CTA 1", G], ["Benefits 1 and 2", T],
+      ["Surprising benefit 3", R], ["Use case / testimonials", L],
+      ["Mission / brand story", B], ["CTA 2 / reservation", G],
     ];
-    let s = `<rect x="70" y="8" width="180" height="186" rx="12" fill="none" stroke="${SOFT}"/>`,
-      y = 18;
-    rows.forEach(([n, c, h]) => {
-      s +=
-        box(80, y, 160, h, c, { r: 5 }) + tx(160, y + h / 2 + 4, n, { s: 9.5 });
-      y += h + 8;
+    let s = `<rect x="48" y="2" width="224" height="196" rx="12" fill="none" stroke="${SOFT}"/>`;
+    rows.forEach(([label,color],i)=>{
+      const y=10+i*26;
+      s+=box(60,y,200,22,color,{r:5})+tx(160,y+15,label,{s:10});
     });
     return sv(s);
   },
@@ -299,40 +296,15 @@ const FIG = {
         }),
     ),
   heroJourney: () => {
-    const st = [
-      "Ordinary world",
-      "Call to adventure",
-      "Refuses call",
-      "Meets mentor",
-      "Crosses threshold",
-      "Tests, allies",
-      "Inmost cave",
-      "Ordeal",
-      "Reward",
-      "Road back",
-      "Resurrection",
-      "Return w elixir",
-    ];
-    let s =
-      `<circle cx="160" cy="100" r="66" fill="none" stroke="${DIMI}" stroke-width="2"/><line x1="96" y1="100" x2="224" y2="100" stroke="${DIMI}" stroke-dasharray="3 3"/>` +
-      tx(160, 92, "Known world", { c: SOFT, s: 9 }) +
-      tx(160, 114, "Unknown world", { c: SOFT, s: 9 });
-    st.forEach((n, i) => {
-      const a = ((-90 + i * 30) * Math.PI) / 180,
-        x = 160 + 66 * Math.cos(a),
-        y = 100 + 66 * Math.sin(a),
-        lx = 160 + 76 * Math.cos(a),
-        ly = 100 + 80 * Math.sin(a);
-      s +=
-        `<circle cx="${x}" cy="${y}" r="4.5" fill="${i < 5 ? A : i < 9 ? R : G}"/>` +
-        tx(lx, ly + 3, `${i + 1} ${n}`, {
-          s: 8,
-          w: 500,
-          a:
-            Math.cos(a) > 0.3 ? "start" : Math.cos(a) < -0.3 ? "end" : "middle",
-        });
+    // W10S20 p31-32: Campbell's three broad stages; no extra stage memorization.
+    const stages = [["Departure", "Leave the familiar", A], ["Initiation", "Face challenges", R], ["Return", "Come back changed", G]];
+    let drawing=arrowDef;
+    stages.forEach(([label,meaning,color],i)=>{
+      const y=12+i*62;
+      drawing+=box(56,y,208,48,color)+tx(160,y+20,label,{s:13})+tx(160,y+37,meaning,{s:10,w:500});
+      if(i<2)drawing+=arr(160,y+49,160,y+60);
     });
-    return sv(s);
+    return sv(drawing,200);
   },
   storybrand: () => {
     const p = [
@@ -396,7 +368,7 @@ const FIG = {
       tx(205, 84, "1. Image", { a: "start", c: A }) +
       tx(205, 102, "2. Headline", { a: "start", c: R }) +
       tx(205, 120, "3. Primary text", { a: "start", c: T }) +
-      tx(205, 138, "4. CTA button", { a: "start", c: G });
+      tx(205, 138, "4. Description", { a: "start", c: G });
     return sv(s);
   },
   tofu: () => {

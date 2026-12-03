@@ -1,17 +1,22 @@
 # Marketing final prep
 
-Study app for the ACAD 185 (Analytics and Marketing, Prof Swain) final, Thu Dec 3. It teaches the 18 concepts on Swain's locked final list (W13S25 slide 9), one at a time: a short lesson, a say-it-back in What/Why/How form graded against Swain's points, quick checks, a drill mode that brings back misses, and a timed 11-question mock final. Every teach line and grading point cites the deck and page it came from.
+Study app for Swain's revised 18-concept ACAD 185 final list (W14S27). The course assumes no prior knowledge and stays within that list.
 
-- `content/*.json`: lessons, written from the slide PDFs page by page
-- `src/app.html`: the app; `python3 tools/build.py` inlines the content into `public/index.html`
-- `tools/verify_cites.py`: pulls each cited page and flags lines whose words don't appear there (image slides, checked by eye)
-- `test/flow.mjs`: walks every flow in Chromium and WebKit at 390 and 1440
+Each concept has a short visual walkthrough, a hands-on diagram, a picture question, an unaided What/Why/How response, and scenario practice. Missed questions repeat until answered correctly. Written responses use an explicitly labeled self-check against cited slide points. The 11-question mock covers all 18 concepts and withholds the comparison until submission.
 
+Progress, lesson position, drafts, practice queues, and mock answers save in this browser. This version uses a fresh progress key and preserves the prior version's saved state.
 
-Checks to run before every push (all must pass):
-- `node test/figaudit.mjs $PWD/public/index.html /tmp`: every label inside its box and canvas, no stroke or other label crossing it
-- `node test/fit.mjs $PWD/public/index.html`: every lesson card fits above the bottom button at 390x844, 375x667, 1280x720, 1440x900
-- `node test/flow.mjs $PWD/public/index.html /tmp`: every flow in Chromium and WebKit
-Then look at `figsheet.png` yourself. On 2026-11-25 the scripts that existed passed while labels spilled out of boxes and the button covered cards on a laptop.
+- `content/*.json`: source-cited teaching and practice
+- `content/beats/*.json`: short teaching steps
+- `src/figs.js`: teaching diagrams
+- `src/labs.js`: 18 interactive examples and picture checks
+- `src/app.html`: study flow
+- `python3 tools/build.py`: creates `public/index.html`
+- `node test/teaching.mjs`: Chromium and WebKit learning, retry, persistence, layout, and mock checks at phone and laptop sizes
+- `node test/figaudit.mjs /absolute/path/public/index.html /output/directory`: figure-label geometry
+
+The older `test/flow.mjs` and `test/fit.mjs` target the replaced foundation/flashcard flow; `test/teaching.mjs` verifies the current flow. Tests verify the software, not learning outcomes.
+
+The existing Railway service deploys on pushes to main. Caddy revalidates the HTML so a refresh picks up new lessons.
 
 All glory to God! ✝️❤️

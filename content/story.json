@@ -3,90 +3,80 @@
     "id": "funnel",
     "title": "Building a Funnel and Landing Page Composition",
     "cite": "W9S18",
-    "oneLiner": "A funnel is a short path that takes a stranger from seeing your ad, to reading your landing page, to signing up or reserving, so you can tell whether people really want your product.",
+    "oneLiner": "A funnel connects an ad to a landing page and a requested action.",
     "teach": [
       {
-        "h": "Why build a funnel at all",
-        "body": "By this point each team has built skills and materials that let it test whether the market wants its semester project. Swain says the next step is to create a simple funnel. The funnel is the test: real people either click and sign up or they don't.",
-        "cite": "W9S18 p57"
+        "h": "Start with a stranger",
+        "body": "A funnel is the path from seeing an ad to visiting your product page and taking an action.",
+        "cite": "W9S18 p57-58"
       },
       {
-        "h": "The two parts: ad and landing page",
-        "body": "Swain's practice funnel is a functional, guerrilla marketing funnel made of two pieces: a) a Facebook ad and b) a landing page. The class starts by learning to build the landing page in one exact format, laid out as a stack of sections.",
+        "h": "Two pieces",
+        "body": "Swain builds this funnel from a Facebook ad and a landing page: the page someone reaches after clicking.",
         "cite": "W9S18 p58"
       },
       {
-        "h": "Step 1: the ad creates curiosity and captures intent",
-        "body": "The ad's image or video should be intriguing, fascinating, satisfying, exciting or surprising. Its job is to generate interest or curiosity. The Learn More button under the headline captures the user's intent and sends them to the landing page.",
+        "h": "Give the ad one job",
+        "body": "The ad creates curiosity. Its Learn More button takes the interested person to the landing page.",
         "cite": "W9S18 p58"
       },
       {
-        "h": "Top of the page: hero title, hero image, CTA 1",
-        "body": "The hero title and hero image set expectations and build hype. Swain's example is Lomi: 'The World's First Composter To Break Down Bioplastics & Turn Your Kitchen Waste Into Fertilizer' next to a photo of the product. Right after comes CTA 1 (call to action), in Lomi's case 'Get an exclusive discount' with an email field.",
-        "cite": "W9S18 p58, p60, p61"
+        "h": "Top of the page",
+        "body": "The hero is the big opening title and image. It sets expectations. CTA means call to action: ask the visitor to act.",
+        "cite": "W9S18 p58, p60-61"
       },
       {
-        "h": "Benefits 1 and 2 fulfill expectations, Benefit 3 breaks them",
-        "body": "The 'Exciting' band holds Benefit #1 and Benefit #2, each paired with a GIF or image, and they fulfill the expectations the hero set. Benefit #3 sits in the 'Surprising' band with an image or tech diagram, and it breaks expectations. Lomi's Benefit 3 shows 3 Convenient Modes (Express, Eco, Bioplastic). A Benefit 4 is optional.",
-        "cite": "W9S18 p58, p62-65"
+        "h": "First ask, then benefits",
+        "body": "Put CTA 1 after the hero. Then show benefits 1 and 2: what improves for the customer. These fulfill the opening promise.",
+        "cite": "W9S18 p58"
       },
       {
-        "h": "Use case and testimonials: imagine life using it",
-        "body": "Next is a section for a use case, how to use it, reaction videos or testimonials. Its job is to help the visitor imagine life using the product.",
-        "cite": "W9S18 p58, p66"
+        "h": "Give them a surprise",
+        "body": "Benefit 3 breaks expectations. Lomi, a kitchen composter, shows its three modes. A picture makes the extra capability believable.",
+        "cite": "W9S18 p58, p64-65"
       },
       {
-        "h": "Mission or brand story: resonance and belonging",
-        "body": "Near the bottom is the Mission or Brand Story, where you talk about what you care about. Swain labels this band 'Resonance & belonging': it gives the reason that brings people together. Lomi's version is 'Lomi Helps You Save The World', about cutting methane and capturing carbon.",
-        "cite": "W9S18 p58, p67"
+        "h": "Help them picture life",
+        "body": "Next: a use case or customer testimony. Then the mission or brand story: the shared reason to care.",
+        "cite": "W9S18 p58, p66-67"
       },
       {
-        "h": "CTA 2 and the reservation, then break the rules later",
-        "body": "The page ends with CTA 2 and a Reservation section that includes a button. Lomi's offers a discount for reserving now, plus refund, transparency and secure payment guarantees. Swain closes with Picasso: 'Learn the rules like a pro, so you can break them like an artist.' The A21 mockup then asks teams to lock layout, copy and images in this format.",
-        "cite": "W9S18 p59, p68-69; W10S19 p11"
+        "h": "Finish with an action",
+        "body": "End with CTA 2 and a reservation button. Count the actions: the funnel tests whether people want the product.",
+        "cite": "W9S18 p57-58, p68-69"
       }
     ],
-    "what": "A funnel is a simple guerrilla marketing path made of a Facebook ad and a landing page. The ad sparks curiosity and captures intent with a Learn More click. The landing page follows a set order: hero title and image, CTA 1, benefits, a surprising benefit, use cases or testimonials, mission or brand story, then CTA 2 and a reservation button.",
-    "why": "It's how a team finds out if the market actually wants its product, using the materials it already built. Each section of the page has an emotional job (build hype, fulfill expectations, break expectations, help them imagine life with it, create belonging), so the visitor is moved step by step toward reserving instead of bouncing.",
-    "how": "A product lead writes an ad whose image is intriguing or surprising, then builds the landing page section by section in Swain's order. For example, Lomi leads with 'World's First Composter To Break Down Bioplastics', offers an exclusive discount signup, shows its benefits and 3 modes, tells the 'save the world' story, and ends with a reservation button. Once the rules are learned, the team can break them on purpose.",
+    "what": "A funnel connects an ad to a landing page and a requested action.",
+    "why": "It tests demand by moving curiosity toward a measurable action.",
+    "how": "Build hero, CTA 1, benefits, surprise, use case, mission, then CTA 2 and reservation.",
     "keyPoints": [
       {
         "part": "what",
-        "text": "The funnel has two parts: a Facebook ad and a landing page.",
-        "cite": "W9S18 p58"
-      },
-      {
-        "part": "what",
-        "text": "The ad generates interest or curiosity; the Learn More click captures the user's intent.",
-        "cite": "W9S18 p58"
-      },
-      {
-        "part": "what",
-        "text": "Landing page order: hero title and image, CTA 1, benefits 1 and 2, surprising benefit 3, use case or testimonials, mission or brand story, CTA 2 and reservation with a button.",
+        "text": "The practice funnel has two pieces: Facebook ad and landing page.",
         "cite": "W9S18 p58"
       },
       {
         "part": "why",
-        "text": "A funnel tests whether the market wants the project, building on materials the team already made.",
+        "text": "Real visitor actions test whether the market wants the product.",
         "cite": "W9S18 p57"
       },
       {
-        "part": "why",
-        "text": "Each section has a job: set expectations and build hype, fulfill expectations, break expectations, imagine life using it, give a reason that brings people together.",
+        "part": "how",
+        "text": "Hero sets expectations; benefits 1 and 2 fulfill them; benefit 3 surprises.",
         "cite": "W9S18 p58"
       },
       {
         "part": "how",
-        "text": "Use a concrete example such as Lomi: bold 'world's first' hero, discount email signup as CTA 1, 3 modes as the surprising benefit, 'Lomi Helps You Save The World' as the mission, a reserve button at the end.",
-        "cite": "W9S18 p60-69"
+        "text": "Order: hero, CTA 1, benefits, use case, mission, CTA 2 and reservation.",
+        "cite": "W9S18 p58"
       },
       {
         "part": "how",
-        "text": "Learn the format like a pro, then break it like an artist (Picasso).",
-        "cite": "W9S18 p59"
+        "text": "Explain an action and page section for the company in the question.",
+        "cite": "W9S18 p58"
       }
     ],
-    "kyber": "Kyber's ad would open on something surprising, like the 'don't pay for your friend's steak' line over a photo of a big group dinner check, and a Learn More button. The landing page hero would promise splitting group costs without leaving iMessage, CTA 1 would collect emails for early access, Benefits 1 and 2 would show the split and the reminders, and Benefit 3 would surprise (for example a tech diagram of how it works inside the chat). The page would close on a belonging story about friend groups that don't fight over money, then a reservation or waitlist button.",
+    "kyber": "Practice: group-bill ad, Learn More click, opening product promise and image, signup ask, benefits, surprising capability, use case, friendship mission, then the final reservation ask.",
     "mistakes": [
       "Listing the sections without saying the emotional job each one does (set expectations, fulfill, break, imagine, belong).",
       "Forgetting the ad half of the funnel, or forgetting that the page has two CTAs, one near the top and one at the bottom.",
@@ -94,157 +84,120 @@
     ],
     "drills": [
       {
-        "q": "In Swain's landing page format, what is the job of Benefit #3?",
+        "q": "A refillable-bottle page opens with its hero image. What comes next in Swain's format?",
         "o": [
-          "Set expectations and build hype",
-          "Break expectations with something surprising, like an image or tech diagram",
-          "Collect the visitor's email",
-          "Give the reason that brings people together"
-        ],
-        "a": 1,
-        "e": "Benefit #3 sits in the 'Surprising' band and is labeled 'Break expectations' (W9S18 p58). Lomi used its 3 modes here (p64)."
-      },
-      {
-        "q": "What does the 'Learn More' button on the Facebook ad capture?",
-        "o": [
-          "The user's intent",
-          "The user's payment details",
-          "Brand resonance",
-          "The user's persona data"
+          "CTA 1",
+          "Mission",
+          "Reservation guarantees",
+          "Customer testimonials"
         ],
         "a": 0,
-        "e": "The diagram labels the ad's Learn More button 'User's intent' (W9S18 p58)."
+        "e": "CTA 1 follows the hero; the first benefits come after that (W9S18 p58)."
       },
       {
-        "q": "Which section does Swain label 'Resonance & belonging'?",
+        "q": "A product page promises easy cooking. Which section should reveal an unexpected extra capability?",
         "o": [
-          "Hero title and image",
-          "Benefits 1 and 2",
-          "Mission or Brand Story",
-          "CTA 1"
+          "Benefit 3",
+          "Mission",
+          "Hero title only",
+          "CTA 2"
         ],
-        "a": 2,
-        "e": "The Mission or Brand Story is the 'Reason that brings people together' in the Resonance & belonging band (W9S18 p58, p67)."
+        "a": 0,
+        "e": "Benefits 1 and 2 fulfill expectations. Benefit 3 breaks expectations with a surprise (W9S18 p58)."
       },
       {
-        "q": "Why does Swain have teams build a funnel at this point in the course?",
+        "q": "Why show a real use case before the closing ask?",
         "o": [
-          "To raise a seed round",
-          "To replace the Mom Test",
-          "To pick a brand color",
-          "To see if the market wants their semester project"
+          "Help visitors imagine life using it",
+          "Replace all benefits",
+          "Hide the reservation button",
+          "Make the page longer"
         ],
-        "a": 3,
-        "e": "Teams have built materials that let them see if the market wants their project; the next step is a simple funnel (W9S18 p57)."
+        "a": 0,
+        "e": "The use-case/testimonial section lets visitors imagine life using the product (W9S18 p58)."
       }
     ],
-    "cards": [
-      {
-        "front": "Two parts of Swain's guerrilla funnel",
-        "back": "a) Facebook ad, b) landing page (W9S18 p58)"
-      },
-      {
-        "front": "Job of the hero title and hero image",
-        "back": "Set expectations, build hype (W9S18 p58)"
-      },
-      {
-        "front": "Job of the use case / how-to / testimonials section",
-        "back": "Help the visitor imagine life using it (W9S18 p58)"
-      },
-      {
-        "front": "What ends the landing page",
-        "back": "CTA 2 and a Reservation section with a button (W9S18 p58, p68-69)"
-      },
-      {
-        "front": "Picasso quote Swain uses on the format",
-        "back": "Learn the rules like a pro, so you can break them like an artist (W9S18 p59)"
-      }
-    ],
-    "scenario": "What does it mean to build a funnel and compose a landing page the way we learned in class? Why does it matter? How would a product lead at a startup launching a new smart water bottle use it?"
+    "cards": [],
+    "scenario": "A student launches a quiet study booth. Explain the funnel, why it tests demand, and the page sections you would build in order."
   },
   {
     "id": "persona",
     "title": "Target Persona",
     "cite": "W10S19 (taught in W8S15)",
-    "oneLiner": "A target persona is a made-up but realistic person, with a name and a face, who stands for the real users you're building for.",
+    "oneLiner": "A persona models a type of real user with shared behavior, needs, and goals.",
     "teach": [
       {
-        "h": "What a persona is",
-        "body": "Swain defines a persona as a model that represents an archetype of real users who have similar attributes. It captures the most critical data about users in a way team members can understand, remember and relate to. Each team completes a Target Persona Worksheet for A15.",
+        "h": "Who is this for?",
+        "body": "A target persona is a memorable model of a type of real user. It represents people with similar needs and behavior.",
         "cite": "W8S15 p17"
       },
       {
-        "h": "Give it a name and a face",
-        "body": "Swain's example shows three phone users: Pete the Casual User, Jennifer the Business User and Brad the Power User, each with different behaviors listed underneath. A name and face make the persona more human and relatable to the team, even though it's an archetype. The listed behaviors are the distinctions between them.",
-        "cite": "W8S15 p18"
-      },
-      {
-        "h": "The key takeaway: build for someone specific",
-        "body": "Wrong: build a broad set of features that accommodates the most users, because that serves the lowest common denominator. Right: build sets of features for specific types of people with specific needs, which serves specific personas.",
-        "cite": "W8S15 p19"
-      },
-      {
-        "h": "Why personas help the team",
-        "body": "You know who you're creating the product for, a real person who will use it. You better understand the audience's basic problems and needs, you focus the team on a usable product, you don't get stuck debating unusable features, and the team understands the user's motives and how they interact with the product.",
-        "cite": "W8S15 p21"
-      },
-      {
-        "h": "Steps 1 to 3: patterns, personas, check them",
-        "body": "Step 1, identify patterns in Activities (what the user does, how often), Motivations (why they engage), Aptitudes (education, capability to learn) and Skills (capabilities with the product and tech). Step 2, group the patterns into personas with descriptive names; there may be as few as 1. Step 3, if there's more than one, make sure each is distinct and that together they cover your key users.",
-        "cite": "W8S15 p24-26"
-      },
-      {
-        "h": "Step 4: primary vs secondary personas",
-        "body": "The primary persona is the main design target and won't be satisfied by a design aimed at any other persona. A secondary persona is mostly satisfied by the primary's product but has extra needs you can add without hurting the product for the primary.",
-        "cite": "W8S15 p29"
-      },
-      {
-        "h": "Anatomy of a strong persona card",
-        "body": "Swain's Netflix example is Ian Kennedy, 'The Discerning Hipster', with his own quote: 'An algorithm can't understand my taste.' Demographics, environment and behaviors give context, goals are the drivers behind the behaviors, and the card ends with needs, pain points and opportunities ('How We Can Serve').",
-        "cite": "W8S15 p31"
-      },
-      {
-        "h": "Where the persona gets used next",
-        "body": "Target Persona is the first core component of a messaging framework: who are we talking to, with their demographics, psychographics and daily challenges. A15 is built from the team's Mom Test and Market Validation Prep results. Later, in StoryBrand the Hero is your Target Persona, and A20 shows that persona following the Hero's Journey.",
-        "cite": "W8S15 p36; W9S18 p55; W10S20 p38, p41"
-      }
-    ],
-    "what": "A target persona is a model of an archetype of real users with similar attributes, given a name, a face and a quote so the team can remember and relate to it. A good one shows demographics, environment and behaviors for context, goals that drive those behaviors, and needs, pain points and opportunities.",
-    "why": "Building for everyone serves the lowest common denominator, so Swain says to build specific features for specific people with specific needs. Personas keep the team focused on a usable product, stop debates over unusable features, and feed the messaging framework, the landing page and the Hero's Journey story.",
-    "how": "A product lead finds patterns in Mom Test and validation research (activities, motivations, aptitudes, skills), groups them into one or more named personas, checks they're distinct, and picks a primary and secondary. For example, Netflix's Ian Kennedy persona ('An algorithm can't understand my taste') led to ideas like recommendations from people he trusts and virtual co-watching.",
-    "keyPoints": [
-      {
-        "part": "what",
-        "text": "A persona is a model representing an archetype of real users with similar attributes, made so the team can understand, remember and relate to it.",
-        "cite": "W8S15 p17"
-      },
-      {
-        "part": "what",
-        "text": "A name and face make it human even though it's an archetype; context (demographics, environment, behaviors), goals, needs, pain points, opportunities.",
+        "h": "More than an age range",
+        "body": "Give the model a name and face. Add context, behavior, goals, needs, and pain points: the problems they want solved.",
         "cite": "W8S15 p18, p31"
       },
       {
-        "part": "why",
-        "text": "Building broad features for the most users serves the lowest common denominator; build specific features for specific people.",
-        "cite": "W8S15 p19"
+        "h": "Find real patterns first",
+        "body": "Group what you learn about users: what they do, why they do it, what they know, and what they can do.",
+        "cite": "W8S15 p24-25"
       },
       {
-        "part": "why",
-        "text": "Personas focus the team on a usable product and keep it from getting stuck on unusable features.",
-        "cite": "W8S15 p21"
+        "h": "Why a specific person?",
+        "body": "Trying to satisfy everyone leads to broad, weak features. A specific persona helps the team choose features for specific needs.",
+        "cite": "W8S15 p19, p21"
       },
       {
-        "part": "how",
-        "text": "Steps: identify patterns (activities, motivations, aptitudes, skills), create personas, check they're distinct, designate primary and secondary.",
-        "cite": "W8S15 p24-29"
+        "h": "Keep models distinct",
+        "body": "If you have several personas, check that they represent meaningfully different user types rather than copies with different names.",
+        "cite": "W8S15 p26"
       },
       {
-        "part": "how",
-        "text": "The persona is the first component of the messaging framework and the Hero in StoryBrand.",
-        "cite": "W8S15 p36; W10S20 p38"
+        "h": "Primary and secondary",
+        "body": "The primary persona is the main design target. Secondary personas have extra needs you can meet without hurting the primary user.",
+        "cite": "W8S15 p29"
+      },
+      {
+        "h": "Apply it to a decision",
+        "body": "Practice example: Maya organizes shared trips and hates chasing payments. Lead with organizing the group, rather than features for every possible traveler.",
+        "cite": "W8S15 p19, p31"
+      },
+      {
+        "h": "Use the same person throughout",
+        "body": "The persona guides your product and message. In a product story, this customer becomes the hero.",
+        "cite": "W8S15 p21; W10S20 p38"
       }
     ],
-    "kyber": "Kyber's primary persona could be a named college student (say, the friend who always ends up booking the group dinner or the trip) whose behavior is fronting the bill and chasing friends for money, whose goal is to keep friendships easy, and whose pain point is paying for someone else's steak. A secondary persona could be the friend who just wants to pay their share fast. Every feature and the 'don't pay for your friend's steak' message would be written for that primary persona first.",
+    "what": "A persona models a type of real user with shared behavior, needs, and goals.",
+    "why": "It keeps product and message decisions focused on a specific person.",
+    "how": "Find user patterns, name distinct personas, choose a primary, then design for that person.",
+    "keyPoints": [
+      {
+        "part": "what",
+        "text": "Model a type of real user, not merely an age range or an invented wish list.",
+        "cite": "W8S15 p17, p31"
+      },
+      {
+        "part": "why",
+        "text": "Specific needs focus the team and prevent broad unusable features.",
+        "cite": "W8S15 p19, p21"
+      },
+      {
+        "part": "how",
+        "text": "Use patterns in activities, motivations, aptitudes, and skills.",
+        "cite": "W8S15 p24-25"
+      },
+      {
+        "part": "how",
+        "text": "Name distinct personas and designate primary and secondary.",
+        "cite": "W8S15 p26, p29"
+      },
+      {
+        "part": "how",
+        "text": "Connect a concrete feature or message to the scenario user's need.",
+        "cite": "W8S15 p19, p31"
+      }
+    ],
+    "kyber": "Practice: Maya organizes dinners, fronts the bill, and dislikes chasing repayments. Design the message and features around her need. A fast-paying friend can be a secondary persona.",
     "mistakes": [
       "Describing a broad demographic ('college students') instead of one named archetype with goals and pain points.",
       "Skipping the why: forgetting that building for everyone serves the lowest common denominator.",
@@ -252,162 +205,120 @@
     ],
     "drills": [
       {
-        "q": "According to Swain, what is wrong with building a broad set of features that accommodates the most users?",
+        "q": "Which description is the stronger persona for a group travel app?",
         "o": [
-          "It serves the lowest common denominator",
-          "It costs too much to build",
-          "It confuses investors",
-          "It breaks the network effect"
+          "Maya, trip organizer who repeatedly chases shared payments",
+          "Everyone age 18 to 65",
+          "Anyone who owns a phone",
+          "All people who like travel"
         ],
         "a": 0,
-        "e": "The Key Takeaway slide says it's wrong because it serves the lowest common denominator (W8S15 p19)."
+        "e": "Maya has behavior and a pain point the team can design for (W8S15 p17, p31)."
       },
       {
-        "q": "Which is a secondary persona?",
+        "q": "Two personas differ only in their names. What should the team revisit?",
         "o": [
-          "The main design target who won't be satisfied by any other design",
-          "A competitor's customer",
-          "The investor reading the deck",
-          "A user mostly satisfied by the primary persona's product but with extra needs that can be added without hurting it"
+          "Whether the user patterns are meaningfully distinct",
+          "Whether the names sound professional",
+          "Whether both need the same photo",
+          "Whether to add more ages"
         ],
-        "a": 3,
-        "e": "That's Swain's definition of a secondary persona (W8S15 p29)."
+        "a": 0,
+        "e": "Check that personas are distinct rather than heavily overlapping (W8S15 p26)."
       },
       {
-        "q": "In Step 1 of creating personas, which four categories reveal patterns?",
+        "q": "A secondary persona wants an option that ruins the primary user's flow. What fits Swain's framework?",
         "o": [
-          "Price, product, place, promotion",
-          "Awareness, interest, desire, action",
-          "Activities, motivations, aptitudes, skills",
-          "Hue, saturation, brightness, movement"
+          "Protect the primary experience",
+          "Add it because more features are better",
+          "Make all personas primary",
+          "Remove all specific features"
         ],
-        "a": 2,
-        "e": "Step 1 lists Activities, Motivations, Aptitudes and Skills (W8S15 p24)."
-      },
-      {
-        "q": "On the Ian Kennedy persona, what does Swain say goals provide?",
-        "o": [
-          "Context",
-          "The drivers behind behaviors",
-          "Proof points",
-          "The brand story"
-        ],
-        "a": 1,
-        "e": "Demographics, environment and behaviors give context; goals are the drivers behind behaviors (W8S15 p31)."
+        "a": 0,
+        "e": "Secondary needs should be accommodated without upsetting the primary persona's product (W8S15 p29)."
       }
     ],
-    "cards": [
-      {
-        "front": "Swain's definition of a persona",
-        "back": "A model representing an archetype of real users with similar attributes, made so the team can understand, remember and relate to it (W8S15 p17)"
-      },
-      {
-        "front": "Why give a persona a name and face?",
-        "back": "Makes it more human and relatable to the team even though it's an archetype (W8S15 p18)"
-      },
-      {
-        "front": "4 steps for creating personas",
-        "back": "1 Identify patterns, 2 Create personas, 3 Check persona interaction, 4 Designate primary and secondary (W8S15 p22-29)"
-      },
-      {
-        "front": "Primary persona",
-        "back": "Main design target; won't be satisfied by a design aimed at any other persona (W8S15 p29)"
-      },
-      {
-        "front": "Where else the persona shows up",
-        "back": "First component of the messaging framework (W8S15 p36) and the Hero in StoryBrand (W10S20 p38)"
-      }
-    ],
-    "scenario": "What is a target persona? Why does it matter? How would a product lead at Spotify use target personas when designing a new feature?"
+    "cards": [],
+    "scenario": "A tutoring app targets students who panic before exams. Define a useful persona, explain why it helps, and show one product decision it changes."
   },
   {
     "id": "hero",
     "title": "Hero's Journey",
     "cite": "W10S20",
-    "oneLiner": "The Hero's Journey is the story pattern where someone leaves their normal life, faces challenges, wins, and comes home changed, and in marketing your customer is the hero and your product is the guide.",
+    "oneLiner": "The Hero's Journey is departure, initiation, return; StoryBrand turns it into seven marketing steps.",
     "teach": [
       {
-        "h": "Why stories work",
-        "body": "Stories activate multiple brain regions (visual, auditory, emotional). People recall up to 70% more of a story than isolated facts, narratives create empathy that drives understanding and action, and stories combine analytical and emotional processing. Swain quotes Steve Jobs: the storyteller sets the vision, values and agenda of a generation.",
-        "cite": "W10S20 p9, p11"
+        "h": "A story about change",
+        "body": "The Hero's Journey is a pattern: someone leaves the familiar, faces challenges, and returns changed. Joseph Campbell described it across cultures.",
+        "cite": "W10S20 p31-32"
       },
       {
-        "h": "Campbell's monomyth",
-        "body": "In The Hero with a Thousand Faces (1949), Joseph Campbell shows a pattern that appears in stories across cultures, the 'monomyth' or Hero's Journey. A character ventures into unknown territory to retrieve something they need, faces conflict and adversity, triumphs, and returns home transformed.",
-        "cite": "W10S20 p31"
+        "h": "Three large stages",
+        "body": "Departure: leave the familiar. Initiation: navigate the unfamiliar and face challenges. Return: come back transformed.",
+        "cite": "W10S20 p31-32"
       },
       {
-        "h": "Campbell's three stages",
-        "body": "1) Departure: the Hero leaves the familiar world behind. 2) Initiation: the Hero learns to navigate the unfamiliar world of adventure. 3) Return: the Hero returns to the familiar world. Swain shows myths from different cultures (Celtic, Chinese, Japanese) that all follow it.",
-        "cite": "W10S20 p32-33"
-      },
-      {
-        "h": "Vogler's 12 stages",
-        "body": "Christopher Vogler adapted Campbell into twelve stages for writers in The Writer's Journey (2007): 1 Ordinary world, 2 Call to adventure, 3 Refusal of the call, 4 Meeting the mentor, 5 Crossing the threshold, 6 Tests, allies, enemies, 7 Approach to the inmost cave, 8 The ordeal, 9 The reward, 10 The road back, 11 Resurrection, 12 Return with the elixir. It gives writers plot points and character development, with the hero transforming inside and out at each stage. Swain notes it works across every genre.",
-        "cite": "W10S20 p34-36"
-      },
-      {
-        "h": "StoryBrand: the Hero's Journey for products",
-        "body": "Donald Miller's StoryBrand turns the journey into 7 parts marketers can use. 1 The Hero (your Target Persona) has a clear desire. 2 Has a Problem (Call to Adventure): the problem is the villain. 3 Meets a Guide (the Mentor): the brand, with authority and empathy. 4 Who Gives Them a Plan (Road of Trials): simple, clear solution. 5 Calls Them to Action (Crossing the Threshold): we see the features step by step. 6 Overcomes the Problem (Ordeal): hero plus brand beat hard challenges. 7 Ends in Success (Return with the Elixir): the transformed life.",
+        "h": "Make it useful for marketing",
+        "body": "StoryBrand is Donald Miller's seven-part version. The customer is the hero. The problem is the villain. Your brand is the guide.",
         "cite": "W10S20 p37-38"
       },
       {
-        "h": "The customer is the hero, the brand is the guide",
-        "body": "The customer is always the hero of the story, never the brand. Swain says steps 5 and 6 matter most: most storyboard frames go there, showing with pictures how the brand answers key questions and overcomes challenges, and you may blend the two.",
+        "h": "Start with the customer",
+        "body": "Parts 1 to 3: a hero wants something, has a problem, and meets a guide who understands and can help.",
+        "cite": "W10S20 p38"
+      },
+      {
+        "h": "Show the solution working",
+        "body": "Parts 4 to 6: the guide gives a plan, calls the hero to action, and helps the hero overcome the problem.",
         "cite": "W10S20 p38-39"
       },
       {
-        "h": "Telling it as a UX storyboard",
-        "body": "Make the superfan the main character, and show don't tell, because words are generic and pictures are specific; show the user overcoming their problem with the product. Mix left brain (performance and judgments: quantify the pain, show tangible benefit, show why they trust it) with right brain (imagery and feelings: identity, stakes, transformation). Only function feels flat, only feeling without proof feels fluffy, and the goal is synthesis.",
-        "cite": "W10S20 p58, p154-157"
+        "h": "End with a changed life",
+        "body": "Part 7 is success: show how life improves. Practice example: a student finishes splitting the bill and enjoys dinner with friends.",
+        "cite": "W10S20 p38"
       },
       {
-        "h": "Swain's example and the assignment",
-        "body": "The Magic Forest storyboard follows 8-year-old Thilo: an AR pig follows pancakes, 'It looks easy but...' it takes skill, he wins a friend, then collects, trades and unlocks parties, ending 'So come play Magic Forest.' A20 asks each team for a problem statement, a solution statement, and a 15-45 slide storyboard of its Target Persona following the Hero's Journey / StoryBrand structure.",
-        "cite": "W10S20 p41, p60-75, p142"
+        "h": "Where the pictures go",
+        "body": "Spend most frames on action and overcoming challenges. Show the product working step by step, including the hard parts.",
+        "cite": "W10S20 p39"
+      },
+      {
+        "h": "Why this persuades",
+        "body": "Stories connect understanding and emotion. Features alone feel flat; good feelings without proof feel fluffy. Show both working together.",
+        "cite": "W10S20 p11, p157"
       }
     ],
-    "what": "The Hero's Journey is Campbell's monomyth: a hero leaves the familiar world (Departure), learns to navigate an unfamiliar one (Initiation), and comes back transformed (Return). Vogler split it into 12 stages, and Donald Miller's StoryBrand turns it into 7 parts for product marketers, where the customer is the hero and the brand is the guide.",
-    "why": "Stories activate multiple brain regions, are recalled up to 70% better than isolated facts, and create empathy that drives action. The structure works across cultures and genres, so a product told as the customer's journey is easier to remember and feel. Making the customer the hero shows the brand understands their pain.",
-    "how": "A product lead casts the target persona as the hero, names the problem as the villain, positions the product as the guide with a simple plan, and spends most frames on the call to action and the ordeal, showing step by step how the product beats the challenge before ending on the transformed life. Swain's Magic Forest storyboard does this with 8-year-old Thilo befriending an AR pig, and A20 asks teams to build a 15-45 slide storyboard the same way.",
+    "what": "The Hero's Journey is departure, initiation, return; StoryBrand turns it into seven marketing steps.",
+    "why": "A customer story connects the product's proof with the feeling of a better life.",
+    "how": "Customer, problem, guide, plan, action, overcome the problem, success. Show the product working.",
     "keyPoints": [
       {
         "part": "what",
-        "text": "Campbell's monomyth: hero ventures into the unknown, faces adversity, triumphs, returns transformed; three stages Departure, Initiation, Return.",
+        "text": "Hero's Journey: Departure, Initiation, Return; the hero returns transformed.",
         "cite": "W10S20 p31-32"
       },
       {
         "part": "what",
-        "text": "Vogler's 12 stages from Ordinary world to Return with the elixir, giving plot points and character development.",
-        "cite": "W10S20 p34-35"
-      },
-      {
-        "part": "what",
-        "text": "StoryBrand's 7 parts: Hero, Problem, Guide, Plan, Call to Action, Overcomes the Problem, Success.",
+        "text": "StoryBrand: Hero, Problem, Guide, Plan, Call to Action, Overcome Problem, Success.",
         "cite": "W10S20 p37-38"
       },
       {
         "part": "why",
-        "text": "Stories activate multiple brain regions and are recalled up to 70% more than isolated facts; they build empathy that drives action.",
-        "cite": "W10S20 p11"
+        "text": "A story builds empathy; combine functionality with emotional proof.",
+        "cite": "W10S20 p11, p157"
       },
       {
-        "part": "why",
-        "text": "The customer (target persona) is always the hero; the problem is the villain; the brand is the guide with authority and empathy.",
+        "part": "how",
+        "text": "Customer is hero, problem is villain, brand is guide.",
         "cite": "W10S20 p38"
       },
       {
         "part": "how",
-        "text": "Put most frames in the call to action and ordeal steps, showing how the product overcomes challenges.",
-        "cite": "W10S20 p39"
-      },
-      {
-        "part": "how",
-        "text": "Show don't tell, and mix left brain proof with right brain feeling; function alone is flat, feeling alone is fluffy.",
-        "cite": "W10S20 p58, p157"
+        "text": "Show action and overcoming challenges step by step, then the transformed outcome.",
+        "cite": "W10S20 p38-39"
       }
     ],
-    "kyber": "In Kyber's story the hero is the college student who planned the group dinner, and the villain is the problem of fronting the bill and ending up paying for a friend's steak. Kyber is the guide that steps in right inside iMessage with a simple plan, and most frames show the split happening step by step in the group chat while the friends pay up. It ends on the transformed life: the student enjoys the next trip without chasing anyone for money.",
+    "kyber": "Practice: a student wants an easy dinner, faces a messy bill, meets Kyber, follows a plan, splits the bill, handles a complication, then returns to enjoying friends.",
     "mistakes": [
       "Making the brand or product the hero; in StoryBrand the customer is always the hero and the brand is the guide.",
       "Listing the stages with no product application, or skipping the why (memory, empathy, emotional plus analytical).",
@@ -415,72 +326,40 @@
     ],
     "drills": [
       {
-        "q": "In StoryBrand, what role does the brand play?",
+        "q": "An ad says, \"Our company is the hero that saves everyone.\" What role should the company play instead?",
         "o": [
-          "The hero",
-          "The villain",
-          "The guide, matching the mentor in the monomyth",
-          "The reward"
-        ],
-        "a": 2,
-        "e": "Step 3, 'And Meets a Guide', maps to the Mentor; the brand steps in as the guide with authority and empathy (W10S20 p38)."
-      },
-      {
-        "q": "What are Campbell's three stages of the Hero's Journey?",
-        "o": [
-          "Awareness, consideration, purchase",
-          "Departure, initiation, return",
-          "Problem, plan, success",
-          "Ordinary world, ordeal, resurrection"
-        ],
-        "a": 1,
-        "e": "Campbell identifies Departure, Initiation and Return (W10S20 p32)."
-      },
-      {
-        "q": "Swain says most storyboard frames should go to which StoryBrand steps?",
-        "o": [
-          "The Hero and Has a Problem",
-          "Meets a Guide and Gives Them a Plan",
-          "Ends in Success only",
-          "Calls Them to Action and Overcomes the Problem"
-        ],
-        "a": 3,
-        "e": "Steps 5 and 6 are 'most important. Most of your frames will be here' (W10S20 p39)."
-      },
-      {
-        "q": "According to Swain, what happens if a UX storyboard only explains functionality?",
-        "o": [
-          "It feels flat",
-          "It feels fluffy",
-          "It feels too emotional",
-          "It works best"
+          "Guide",
+          "Customer",
+          "Villain",
+          "Audience"
         ],
         "a": 0,
-        "e": "Only functionality feels flat; only good feeling without proof feels fluffy; the goal is synthesis (W10S20 p157)."
+        "e": "The customer is the hero; the brand is the guide (W10S20 p38)."
+      },
+      {
+        "q": "Which storyboard moment deserves substantial screen time?",
+        "o": [
+          "Customer using the product to overcome a real obstacle",
+          "Founder posing beside the logo",
+          "A long list of awards",
+          "A brand slogan repeated five times"
+        ],
+        "a": 0,
+        "e": "Swain puts most frames in the action and overcoming-challenges steps (W10S20 p39)."
+      },
+      {
+        "q": "An ad only shows happy faces, never how the product works. What is missing?",
+        "o": [
+          "Functional proof supporting the feeling",
+          "More slogans",
+          "More founder history",
+          "A different hero"
+        ],
+        "a": 0,
+        "e": "Feeling without proof is fluffy; function alone is flat. Combine them (W10S20 p157)."
       }
     ],
-    "cards": [
-      {
-        "front": "Who wrote The Hero with a Thousand Faces, and what's the monomyth?",
-        "back": "Joseph Campbell (1949); a pattern across cultures where a hero ventures into the unknown, triumphs and returns transformed (W10S20 p31)"
-      },
-      {
-        "front": "Vogler's 12 stages",
-        "back": "Ordinary world, Call to adventure, Refusal of the call, Meeting the mentor, Crossing the threshold, Tests/allies/enemies, Approach to the inmost cave, The ordeal, The reward, The road back, Resurrection, Return with the elixir (W10S20 p35)"
-      },
-      {
-        "front": "StoryBrand's 7 parts",
-        "back": "Hero, Has a Problem, Meets a Guide, Gives Them a Plan, Calls Them to Action, Overcomes the Problem, Ends in Success (W10S20 p38)"
-      },
-      {
-        "front": "Who is the hero in StoryBrand?",
-        "back": "The customer, your Target Persona; the brand is the guide (W10S20 p38)"
-      },
-      {
-        "front": "Recall stat for stories",
-        "back": "People recall up to 70% more of a story than isolated facts (W10S20 p11)"
-      }
-    ],
-    "scenario": "What is the Hero's Journey? Why does it matter for product leaders? How would a product lead at Duolingo use the Hero's Journey / StoryBrand structure to tell the story of their app?"
+    "cards": [],
+    "scenario": "A budgeting app helps a student stop overdrawing. Explain the Hero's Journey and sketch StoryBrand's seven parts for that student."
   }
 ]
