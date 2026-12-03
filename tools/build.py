@@ -1,9 +1,9 @@
 """Inline content/*.json into src/app.html -> public/index.html."""
-import json, pathlib, re, sys
+import json, math, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 data = []
 for f in sorted((root / "content").glob("*.json")):
-    if f.stem == "mock" or f.stem.startswith("exercises-"):
+    if f.stem == "mock" or f.stem.startswith(("exercises-", "transfer-")):
         continue
     data += json.loads(f.read_text())
 ids = [d["id"] for d in data]
@@ -62,6 +62,28 @@ for task in exercises:
     assert task['type'] in {'tap','match','order','number','choice'}, task['id']
     assert task.get('cite') and task.get('why') and task.get('hint'), task['id']
 src = re.sub(r"/\*EXERCISES\*/\s*\[\]", lambda m: dump(exercises), src, count=1)
+transfer = []
+for f in sorted((root / "content").glob("transfer-*.json")):
+    transfer += json.loads(f.read_text())
+assert len(transfer) == 36, "two reserved case forms per final concept"
+assert len({task['id'] for task in transfer}) == len(transfer), "duplicate transfer ids"
+practice_ids = {task['id'] for task in exercises} | {f"{concept['id']}-scenario-{index}" for concept in data for index in range(len(concept['drills']))}
+assert not {task['id'] for task in transfer} & practice_ids, "transfer overlaps practice"
+for cid in ids:
+    assert {task['form'] for task in transfer if task['concept'] == cid} == {'a', 'b'}, cid
+for task in transfer:
+    assert task['type'] == 'bundle' and task.get('parts') and task.get('cite') and task.get('why') and task.get('hint'), task['id']
+    assert 2 <= len(task['parts']) <= 5, task['id']
+    assert len({part['id'] for part in task['parts']}) == len(task['parts']), task['id']
+    for part in task['parts']:
+        assert part.get('skill') and part.get('label'), (task['id'], part)
+        assert part['type'] in {'choice', 'number', 'set', 'order'}, task['id']
+        if part['type'] == 'choice': assert type(part['a']) is int and 0 <= part['a'] < len(part['o']), task['id']
+        elif part['type'] == 'set': assert part['answers'] and len(set(part['answers'])) == len(part['answers']) and all(type(index) is int and 0 <= index < len(part['o']) for index in part['answers']), task['id']
+        elif part['type'] == 'order': assert len(part['items']) >= 2 and len(set(part['items'])) == len(part['items']), task['id']
+        else: assert type(part['answer']) in (int, float) and math.isfinite(part['answer']) and type(part.get('tolerance', .01)) in (int, float) and math.isfinite(part.get('tolerance', .01)) and part.get('tolerance', .01) >= 0, task['id']
+src, transferred = re.subn(r"/\*TRANSFER\*/\s*\[\]", lambda m: dump(transfer), src, count=1)
+assert transferred == 1, "TRANSFER placeholder not found"
 src = src.replace("/*EXERCISE_RENDERER*/", (root / "src/exercises.js").read_text(), 1)
 src = src.replace("/*GUIDED*/", (root / "src/guided.js").read_text(), 1)
 src = src.replace("/*STUDIOS*/", "\n".join((root / "src" / name).read_text() for name in ["studio-visual.js", "studio-strategy.js", "studio-ads.js", "studio-metrics.js"]), 1)

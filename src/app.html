@@ -1171,6 +1171,7 @@
       /*FIGS*/
       /*LABS*/
       const EXERCISES = /*EXERCISES*/ [];
+      const TRANSFER = /*TRANSFER*/ [];
       /*EXERCISE_RENDERER*/
       /*GUIDED*/
       const STUDIOS = {};
@@ -1251,6 +1252,36 @@
         S.missbank = S.missbank || {};
         S.flowChecks = S.flowChecks || {};
       }
+      S.responseLog = S.responseLog || [];
+      S.responseSeq = S.responseSeq || S.responseLog.reduce((max,event)=>Math.max(max,event.seq||0),0);
+      S.reviewSchedule = S.reviewSchedule || {};
+      S.needsReview = S.needsReview || {};
+      S.independentChecks = S.independentChecks || {};
+      S.taskEvidence = S.taskEvidence || {};
+      S.partialAnswers = S.partialAnswers || {};
+      S.studioHistory = S.studioHistory || {};
+      S.practiceStatus = S.practiceStatus || {};
+      if(S.learningRevision!==2){
+        S.learningHistory = S.learningHistory || [];
+        S.learningHistory.push({revision:S.learningRevision||1,rounds:JSON.parse(JSON.stringify(S.rounds||{})),mixed:S.mixed||null,missQueue:[...(S.missQueue||[])],missbank:{...(S.missbank||{})},atSeq:S.responseSeq});
+        const validPractice=new Set(C.flatMap(c=>practicePool(c).map(task=>task.id)));
+        Object.entries(S.rounds||{}).forEach(([concept,run])=>{
+          const tasks=practicePool(C.find(c=>c.id===concept)||{id:concept,drills:[]});
+          const valid=new Set(tasks.map(task=>task.id));
+          const queue=[...new Set((run.queue||[]).filter(id=>valid.has(id)))];
+          S.rounds[concept]={queue,total:tasks.length,cleared:tasks.length-queue.length,attempts:run.attempts||0,correct:run.correct||0,assisted:!!run.assisted,revision:2};
+        });
+        S.mixed=null;S.reviewActive=null;S.missQueue=[];
+        Object.keys(S.missbank||{}).forEach(id=>{
+          if(validPractice.has(id)){
+            const task=C.flatMap(c=>practicePool(c)).find(task=>task.id===id);
+            S.reviewSchedule[id]={id,concept:task.concept,fromSeq:S.responseSeq,provenance:[id]};
+            S.needsReview[task.concept]={sinceSeq:S.responseSeq,reasons:[id]};
+          }
+        });
+        Object.entries(S.manualMarks||{}).forEach(([id,done])=>{S.completed[id]=done;});
+        S.learningRevision=2;
+      }
       const save = () => {
         try {
           localStorage.setItem(KEY, JSON.stringify(S));
@@ -1325,7 +1356,7 @@
           <h1>Make it<br><span>make sense.</span></h1>
           <p class="sub">Start from zero. See it, try it, practice until it sticks. Only Swain's 18 final concepts.</p>`;
         const cta = $(
-          `<button class="hero-cta"><span class="k">${next ? `Continue / concept ${C.indexOf(next) + 1} of 18` : "All 18 practiced"}</span><b>${esc(next ? next.title : "Try the mock final")}</b><small>${next ? "A changing picture, checks along the way, then practice each skill twice." : "Mix pictures, matching, ordering and calculations across all 18 concepts."}</small></button>`,
+          `<button class="hero-cta"><span class="k">${next ? `Continue / concept ${C.indexOf(next) + 1} of 18` : "All 18 practiced"}</span><b>${esc(next ? next.title : "Try an independent case check")}</b><small>${next ? "A changing picture, checks along the way, then apply it to separate examples." : "Mix pictures, matching, ordering and calculations across all 18 concepts."}</small></button>`,
         );
         cta.onclick = () =>
           go(() => (next ? resumeConcept(next) : mixedStart()));
@@ -1337,7 +1368,7 @@
         );
         root.appendChild(
           $(
-            `<p class="note">One path: learn with the picture, answer small checks, then clear the practice round. Every skill needs two correct answers without help.</p>`,
+            `<p class="note">One path: learn with the picture, answer small checks, then clear the practice round. Each practice task appears once per base pass. Misses return after other work; independent cases use different examples.</p>`,
           ),
         );
         if (document.body.dataset.saveError)
@@ -1349,7 +1380,7 @@
         const links = $('<div class="links"></div>');
         [
           ["Review misses", drill],
-          ["Mixed test", mixedStart],
+          ["Independent check", mixedStart],
           ["Quick reference", sheet],
         ].forEach(([label, fn]) =>
           links.appendChild(btn(label, "link", () => go(fn))),
@@ -1366,7 +1397,7 @@
               ? "Now"
               : "Next";
           const row = $(
-            `<button class="row"><span class="num">${String(i + 1).padStart(2, "0")}</span><span><span class="t">${esc(c.title)}</span><br><span class="c">${esc(c.cite)}</span></span><span class="path-state ${state.toLowerCase()}">${state}</span></button>`,
+            `<button class="row"><span class="num">${String(i + 1).padStart(2, "0")}</span><span><span class="t">${esc(c.title)}</span><br><span class="c">${esc(c.cite)}</span><br><span class="c">${S.needsReview[c.id]?"Needs review":S.independentChecks[c.id]?.status==="passed"?"Independent case passed":"Independent check needed"}</span></span><span class="path-state ${state.toLowerCase()}">${state}</span></button>`,
           );
           row.onclick = () => go(() => resumeConcept(c));
           const entry = $('<div class="path-entry"></div>');
@@ -1438,50 +1469,106 @@
           return readLesson(c);
         return learn(c);
       }
-      function recordMiss(task) {
-        S.missbank[task.id] = true;
-        miss(task.concept);
-        save();
+      function taskRegistry(){return C.flatMap(c=>practicePool(c)).concat(TRANSFER);}
+      function findTask(id){return taskRegistry().find(task=>task.id===id);}
+      function archiveUnknown(id,context){
+        S.skippedTasks=S.skippedTasks||[];S.skippedTasks.push({id,context,seq:S.responseSeq});
       }
+      function needsReview(concept,reason){
+        const need=S.needsReview[concept]||(S.needsReview[concept]={sinceSeq:S.responseSeq,reasons:[]});
+        need.independentRequired=true;
+        if(!need.reasons.includes(reason))need.reasons.push(reason);
+      }
+      function refreshReviewStatus(concept){
+        const pending=Object.values(S.reviewSchedule).filter(entry=>entry.concept===concept);
+        let need=S.needsReview[concept];
+        if(pending.length&&!need)need=S.needsReview[concept]={sinceSeq:S.responseSeq,reasons:pending.flatMap(entry=>entry.provenance||[entry.id]),independentRequired:false};
+        if(need){
+          need.pendingRetries=pending.map(entry=>entry.id);
+          if(!pending.length&&need.independentRequired===false)delete S.needsReview[concept];
+        }
+      }
+      function reservedFor(concept){return TRANSFER.filter(task=>task.concept===concept);}
+      function chooseReserved(concept){
+        const forms=reservedFor(concept);
+        const unexposed=forms.filter(task=>!(S.taskEvidence[task.id]?.exposures));
+        return shuffled(unexposed.length?unexposed:forms).sort((a,b)=>(S.taskEvidence[a.id]?.exposures||0)-(S.taskEvidence[b.id]?.exposures||0))[0];
+      }
+      function scheduleReview(task,provenance=task.id){
+        if(!task)return;
+        const prior=S.reviewSchedule[task.id];
+        S.reviewSchedule[task.id]={id:task.id,concept:task.concept,fromSeq:S.responseSeq,provenance:[...new Set([...(prior?.provenance||[]),provenance])]};
+        S.missbank[task.id]=true;needsReview(task.concept,provenance);
+      }
+      function recordMiss(task){scheduleReview(task);miss(task.concept);save();}
+      function recordResponse(task,ok,assisted,kind,detail={},exposure=null){
+        // Eligibility is measured before this response; another context cannot clear an early retry.
+        const pendingBefore=S.reviewSchedule[task.id];
+        const eligibleBefore=!!pendingBefore&&reviewDue(pendingBefore);
+        const event={seq:++S.responseSeq,taskId:task.id,concept:task.concept,ok:!!ok,assisted:!!assisted,kind,components:Array.isArray(detail.components)?detail.components:[],responses:JSON.parse(JSON.stringify(detail.responses||{}))};
+        if(exposure)event.firstExposure=exposure.firstExposure;
+        S.responseLog.push(event);
+        const evidence=S.taskEvidence[task.id]||(S.taskEvidence[task.id]={exposures:0,attempts:0});
+        evidence.attempts++;evidence.lastResponse=event;
+        if(!ok||assisted)scheduleReview(task);
+        else {
+          if(!pendingBefore||eligibleBefore){delete S.reviewSchedule[task.id];delete S.missbank[task.id];}
+          if(exposure?.firstExposure && TRANSFER.some(form=>form.id===task.id)){
+            const components=event.components;
+            const allPassed=!components.length||components.every(component=>component.ok);
+            if(allPassed){
+              S.independentChecks[task.concept]={status:'passed',formId:task.id,seq:event.seq,components};
+              if(S.needsReview[task.concept])S.needsReview[task.concept].independentRequired=false;
+            }
+          }
+        }
+        refreshReviewStatus(task.concept);save();return event;
+      }
+      function reviewDue(entry){
+        return S.responseLog.filter(event=>event.seq>entry.fromSeq&&event.taskId!==entry.id&&!entry.provenance.includes(event.taskId)).length>=3;
+      }
+      function exposureFor(task,holder){
+        if(holder.activeCase?.id===task.id)return holder.activeCase;
+        const evidence=S.taskEvidence[task.id]||(S.taskEvidence[task.id]={exposures:0,attempts:0});
+        const firstExposure=evidence.exposures===0;evidence.exposures++;
+        holder.activeCase={id:task.id,firstExposure,exposure:evidence.exposures,assisted:false};save();return holder.activeCase;
+      }
+      function responseOptions(key){return {responses:S.partialAnswers[key]||{},onChange:responses=>{S.partialAnswers[key]=responses;save();}};}
+      function practiced(c){
+        S.practiceStatus[c.id]={complete:true,seq:S.responseSeq};
+        if(Object.hasOwn(S.manualMarks||{},c.id))S.completed[c.id]=S.manualMarks[c.id];else S.completed[c.id]=true;
+        S.positions[c.id]=0;S.session=null;save();
+      }
+
       function learn(c) {
         if (STUDIOS[c.id]) return studioFor(c);
         return readLesson(c);
       }
-      function studioFor(c) {
-        keyFn = null;
-        S.studios = S.studios || {};
-        const memory = S.studios[c.id] || (S.studios[c.id] = { step: 0 });
-        let visibleStep = memory.step;
-        S.session = { id: c.id, stage: "studio" };
-        save();
-        root.innerHTML = "";
-        root.appendChild(header(c));
-        setNav([]);
-        const workshop = STUDIOS[c.id](
-          c,
-          memory,
-          (patch) => {
-            Object.assign(memory, patch);
+      function studioFor(c){
+        keyFn=null;S.studios=S.studios||{};
+        let memory=S.studios[c.id];let updated=false;
+        if(memory&&memory.schemaRevision!==2){
+          const history=S.studioHistory[c.id]||(S.studioHistory[c.id]=[]);
+          history.push(JSON.parse(JSON.stringify(memory)));
+          memory={step:0,answers:{},schemaRevision:2,revision:2,...(typeof memory.stageKey==='string'?{stageKey:memory.stageKey}:{})};
+          S.studios[c.id]=memory;updated=true;
+        }
+        if(!memory)memory=S.studios[c.id]={step:0,answers:{},schemaRevision:2,revision:2};
+        S.session={id:c.id,stage:'studio'};save();root.innerHTML='';root.appendChild(header(c));setNav([]);
+        if(updated)root.appendChild($('<p class="note">This lesson was updated. Your previous answers are preserved in history; the revised workshop resumes a matching named stage when available.</p>'));
+        root.appendChild(STUDIOS[c.id](c,memory,patch=>{
+          const {__attempt,...changes}=patch;Object.assign(memory,changes);save();
+          if(__attempt){
+            const key=String(__attempt.key||memory.stageKey||'action');
+            const task={id:`studio:${c.id}:${key}`,concept:c.id};
+            const event={seq:++S.responseSeq,taskId:task.id,concept:c.id,ok:!!__attempt.ok,assisted:false,kind:'studio',components:__attempt.components||[]};S.responseLog.push(event);
+            if(!__attempt.ok){needsReview(c.id,task.id);const proxy=chooseReserved(c.id);if(proxy)scheduleReview(proxy,task.id);}
             save();
-            if (Number.isInteger(patch.step) && patch.step !== visibleStep) {
-              visibleStep = patch.step;
-              window.scrollTo(0, 0);
-            }
-          },
-          () => {
-            memory.completed = true;
-            S.session = { id: c.id, stage: "practice" };
-            save();
-            go(() => drillsFor(c));
-          },
-        );
-        root.appendChild(workshop);
-        const reference = btn("Open lecture explanations", "ghost", () =>
-          go(() => readLesson(c)),
-        );
-        reference.style.marginTop = "24px";
-        root.appendChild(reference);
+          }
+        },()=>{memory.completed=true;S.session={id:c.id,stage:'practice'};save();go(()=>drillsFor(c));}));
+        const reference=btn('Open lecture explanations','ghost',()=>go(()=>readLesson(c)));reference.style.marginTop='24px';root.appendChild(reference);
       }
+
       function readLesson(c) {
         const bt = BEATS[c.id],
           tasks = exercisesFor(c),
@@ -1544,15 +1631,18 @@
           } else {
             const block = $('<div class="flow-check"></div>');
             holder.appendChild(block);
-            let assisted = false;
+            let assisted = !!S.guidedAssisted?.[cd.task.id];
             function attempt() {
               block.innerHTML = "";
               block.appendChild(
                 renderExercise(
                   cd.task,
-                  (ok) => {
+                  (ok, detail = {}) => {
+                    recordResponse(cd.task, ok, assisted, "guided", detail);
+                    if(ok)delete S.partialAnswers[`guided:${cd.task.id}`];
                     if (!ok) {
                       assisted = true;
+                      S.guidedAssisted=S.guidedAssisted||{};S.guidedAssisted[cd.task.id]=true;
                       recordMiss(cd.task);
                       setNav([
                         btn("See that idea again", "ghost", () => {
@@ -1576,8 +1666,10 @@
                   },
                   () => {
                     assisted = true;
+                    S.guidedAssisted=S.guidedAssisted||{};S.guidedAssisted[cd.task.id]=true;
                     recordMiss(cd.task);
                   },
+                  responseOptions(`guided:${cd.task.id}`),
                 ),
               );
               setNav([
@@ -1718,238 +1810,79 @@
           hint: `${name} = ${ctr ? "clicks / impressions" : "conversions / visitors"} x 100.`,
         };
       }
-      function makeRound(tasks, times) {
-        let queue = shuffled(
-          tasks.flatMap((task) => Array.from({ length: times }, () => task.id)),
-        );
-        for (let i = 1; i < queue.length; i++)
-          if (queue[i] === queue[i - 1]) {
-            const j = queue.findIndex((id, j) => j > i && id !== queue[i]);
-            if (j >= 0) [queue[i], queue[j]] = [queue[j], queue[i]];
+      function makeRound(tasks){
+        const queue=shuffled([...new Set(tasks.map(task=>task.id))]);
+        return {queue,total:queue.length,cleared:0,attempts:0,correct:0,assisted:false,revision:2};
+      }
+      function drillsFor(c){
+        const tasks=practicePool(c);let run=S.rounds[c.id];
+        if(!run)run=S.rounds[c.id]=makeRound(tasks);
+        S.session={id:c.id,stage:'practice'};save();
+        function finish(){
+          practiced(c);root.innerHTML='';root.appendChild(header(c));const next=C[C.indexOf(c)+1];
+          root.appendChild($(`<div class="card"><div class="lkick">Base practice complete</div><p class="big">${run.cleared}/${run.total}</p><p>Unique tasks completed in this pass. ${S.needsReview[c.id]?'Some responses need a later review and a separate independent check.':'Use a reserved case to check application in a different example.'}</p></div>`));
+          setNav([btn('All concepts','ghost',()=>go(home)),btn(next?'Next: '+next.title:'Independent check','cta',()=>go(()=>next?resumeConcept(next):mixedStart()))]);
+        }
+        function show(){
+          if(!run.queue.length)return finish();
+          const task=tasks.find(item=>item.id===run.queue[0]);
+          if(!task){archiveUnknown(run.queue.shift(),'practice');save();return show();}
+          root.innerHTML='';root.appendChild(header(c));root.appendChild($(`<p class="lesson-pace">BASE PRACTICE / ${run.queue.length} left<span>${run.cleared}/${run.total} answered</span></p>`));
+          let assisted=!!run.assisted;const key=`practice:${c.id}:${run.attempts}:${task.id}`;
+          const view=renderExercise(exerciseVariant(task,run.attempts),(ok,detail={})=>{
+            run.queue.shift();run.attempts++;if(ok&&!assisted){run.correct++;run.cleared++;}
+            recordResponse(task,ok,assisted,'practice',detail);run.assisted=false;delete S.partialAnswers[key];
+            if(!run.queue.length)practiced(c);save();
+            setNav([btn('Revisit the picture','ghost',()=>go(()=>learn(c))),btn(run.queue.length?'Next task':'Finish pass','cta',()=>go(show))]);
+          },()=>{assisted=true;run.assisted=true;recordMiss(task);save();},responseOptions(key));
+          root.appendChild(view);setNav([btn('Revisit the picture','ghost',()=>go(()=>learn(c)))]);
+        }show();
+      }
+      function allTasks(){return taskRegistry();}
+      function drill(){
+        S.session={stage:'review'};save();
+        function show(){
+          Object.values(S.reviewSchedule).forEach(entry=>{if(!findTask(entry.id)){archiveUnknown(entry.id,'review');delete S.reviewSchedule[entry.id];refreshReviewStatus(entry.concept);}});
+          const entries=Object.values(S.reviewSchedule),due=entries.filter(reviewDue);
+          if(!due.length){
+            root.innerHTML=`<h2>${entries.length?'Review is spacing out':'No task retries due'}</h2><p class="sub">${entries.length?'Answer three other task responses before revisiting a miss. Refreshing, going Back, or retrying that same task does not move it forward.':'Your saved task retries are clear. Independent case checks remain separate from retry success.'}</p>`;
+            setNav([btn('Continue learning','cta',()=>go(home)),btn('Independent check','ghost',()=>go(mixedStart))]);save();return;
           }
-        return {
-          queue,
-          total: queue.length,
-          cleared: 0,
-          attempts: 0,
-          correct: 0,
-          assisted: false,
-        };
+          const entry=due.find(item=>item.id===S.reviewActive?.activeTaskId)||due[0],task=findTask(entry.id);
+          if(S.reviewActive?.activeTaskId!==task.id)S.reviewActive={activeTaskId:task.id};
+          S.reviewActive=S.reviewActive||{activeTaskId:task.id};const exposure=TRANSFER.some(form=>form.id===task.id)?exposureFor(task,S.reviewActive):null;
+          let assisted=!!(exposure?.assisted||S.reviewActive.assisted);const key=`review:${entry.id}:${entry.fromSeq}`;
+          root.innerHTML='';root.appendChild(header(C.find(c=>c.id===task.concept)));
+          root.appendChild($(`<p class="lesson-pace">LATER REVIEW / ${due.length} due<span>${exposure?(exposure.firstExposure?'First exposure to a different case':'Repeat case; not new independent evidence'):'Same-task retry; independent check remains separate'}</span></p>`));
+          root.appendChild(renderExercise(exerciseVariant(task,S.reviewAttempts||0),(ok,detail={})=>{
+            S.reviewAttempts=(S.reviewAttempts||0)+1;recordResponse(task,ok,assisted,'review',detail,exposure);delete S.partialAnswers[key];S.reviewActive=null;save();setNav([btn('Continue','cta',()=>go(show))]);
+          },()=>{assisted=true;S.reviewActive.assisted=true;if(exposure)exposure.assisted=true;needsReview(task.concept,task.id);save();},responseOptions(key)));setNav([]);save();
+        }show();
       }
-      function drillsFor(c) {
-        const tasks = practicePool(c);
-        let run = S.rounds[c.id];
-        if (!run) run = S.rounds[c.id] = makeRound(tasks, 2);
-        S.session = { id: c.id, stage: "practice" };
-        save();
-        function finish() {
-          S.completed[c.id] = true;
-          S.positions[c.id] = 0;
-          S.session = null;
-          save();
-          root.innerHTML = "";
-          root.appendChild(header(c));
-          const nx = C[C.indexOf(c) + 1];
-          root.appendChild(
-            $(
-              `<div class="card"><div class="lkick">Practice complete</div><p class="big">${run.cleared}/${run.total}</p><p>Every skill answered correctly twice without help.</p><p class="sub">${run.attempts - run.correct} misses revisited. Now try the next concept.</p></div>`,
-            ),
-          );
-          setNav([
-            btn("All concepts", "ghost", () => go(home)),
-            btn(nx ? "Next: " + nx.title : "Mixed test", "cta", () =>
-              go(() => (nx ? resumeConcept(nx) : mixedStart())),
-            ),
-          ]);
-        }
-        function show() {
-          if (!run.queue.length) return finish();
-          const task = tasks.find((t) => t.id === run.queue[0]);
-          if (!task) {
-            run.queue.shift();
-            save();
-            return show();
-          }
-          root.innerHTML = "";
-          root.appendChild(header(c));
-          root.appendChild(
-            $(
-              `<p class="lesson-pace">PRACTICE / ${run.queue.length} left<span>${run.cleared}/${run.total} cleared / two per skill</span></p>`,
-            ),
-          );
-          let peeked = !!run.assisted;
-          const view = renderExercise(
-            exerciseVariant(task, run.attempts),
-            (ok) => {
-              const id = run.queue.shift();
-              run.attempts++;
-              if (ok && !peeked) {
-                run.correct++;
-                run.cleared++;
-                if (!run.queue.includes(id)) delete S.missbank[id];
-              } else {
-                run.queue.push(id);
-                recordMiss(task);
-              }
-              run.assisted = false;
-              if (!run.queue.length) {
-                S.completed[c.id] = true;
-                S.session = null;
-                S.positions[c.id] = 0;
-              }
-              save();
-              if (peeked)
-                view.appendChild(
-                  $(
-                    '<p class="note">Help was used. This item will return for an answer on your own.</p>',
-                  ),
-                );
-              setNav([
-                btn("Revisit the picture", "ghost", () => go(() => learn(c))),
-                btn(
-                  run.queue.length ? "Next exercise" : "Finish concept",
-                  "cta",
-                  () => go(show),
-                ),
-              ]);
-            },
-            () => {
-              peeked = true;
-              run.assisted = true;
-              recordMiss(task);
-              save();
-            },
-          );
-          root.appendChild(view);
-          setNav([
-            btn("Revisit the picture", "ghost", () => go(() => learn(c))),
-          ]);
-        }
-        show();
+      function mixedStart(){
+        root.innerHTML='<h2>Try a different case</h2><p class="sub">One reserved case form for each of the 18 concepts, mixed across topics. Components are checked separately. Previously opened forms are labeled repeat checks.</p>';
+        if(S.mixed)S.mixed.queue=(S.mixed.queue||[]).filter(id=>{if(TRANSFER.some(task=>task.id===id))return true;archiveUnknown(id,'independent-check');return false;});
+        setNav([btn('All concepts','ghost',()=>go(home)),S.mixed?btn(S.mixed.queue.length?'Resume independent check':'View last results','ghost',()=>go(mixedQ)):null,btn('Start 18-case check','cta',()=>{
+          const tasks=C.map(c=>chooseReserved(c.id)).filter(Boolean);
+          if(tasks.length!==18){root.appendChild($('<p class="mistake">The reserved cases are not fully loaded. Continue learning while the case bank loads.</p>'));return;}
+          if(S.mixed){S.checkHistory=S.checkHistory||[];S.checkHistory.push(S.mixed);}
+          S.mixed={queue:shuffled(tasks.map(task=>task.id)),answers:[],total:tasks.length,runId:++S.responseSeq};S.session={stage:'transfer'};save();go(mixedQ);
+        })]);save();
       }
-      function allTasks() {
-        return C.flatMap((c) => practicePool(c));
-      }
-      function drill() {
-        const bank = allTasks().filter((task) => S.missbank[task.id]);
-        if (!bank.length) {
-          root.innerHTML =
-            '<h2>No saved misses</h2><p class="sub">Missed skills from every lesson appear here until you answer them on your own.</p>';
-          setNav([btn("Continue learning", "cta", () => go(home))]);
-          return;
+      function mixedQ(){
+        const run=S.mixed;if(!run)return mixedStart();S.session={stage:'transfer'};
+        while(run.queue.length&&!TRANSFER.some(task=>task.id===run.queue[0]))archiveUnknown(run.queue.shift(),'independent-check');
+        if(!run.queue.length){
+          const correct=run.answers.filter(answer=>answer.ok&&!answer.assisted),fresh=correct.filter(answer=>answer.firstExposure);
+          root.innerHTML=`<h2>Case check complete</h2><p class="big">${correct.length}/${run.answers.length}</p><p class="sub">${fresh.length} forms passed on their first exposure without help. Repeated cases and retries are recorded separately. This sample does not establish exhaustive mastery.</p>`;
+          S.session=null;save();setNav([btn('All concepts','ghost',()=>go(home)),btn('Review due tasks','cta',()=>go(drill))]);return;
         }
-        let queue = S.missQueue || [];
-        queue = queue.filter((id) => bank.some((task) => task.id === id));
-        bank.forEach((task) => {
-          if (!queue.includes(task.id)) queue.push(task.id);
-        });
-        S.missQueue = queue;
-        save();
-        function show() {
-          if (!queue.length) {
-            S.missQueue = [];
-            save();
-            root.innerHTML = "<h2>Every saved miss cleared</h2>";
-            setNav([btn("Continue learning", "cta", () => go(home))]);
-            return;
-          }
-          const task = allTasks().find((t) => t.id === queue[0]);
-          let peeked = !!S.missAssisted;
-          root.innerHTML = "";
-          root.appendChild(header(C.find((c) => c.id === task.concept)));
-          root.appendChild(
-            $(`<p class="lesson-pace">SAVED MISSES / ${queue.length} left</p>`),
-          );
-          root.appendChild(
-            renderExercise(
-              exerciseVariant(task, S.reviewAttempts || 0),
-              (ok) => {
-                S.reviewAttempts = (S.reviewAttempts || 0) + 1;
-                const id = queue.shift();
-                if (ok && !peeked) delete S.missbank[id];
-                else queue.push(id);
-                S.missQueue = queue;
-                S.missAssisted = false;
-                save();
-                setNav([btn("Continue", "cta", () => go(show))]);
-              },
-              () => {
-                peeked = true;
-                S.missAssisted = true;
-                save();
-              },
-            ),
-          );
-          setNav([]);
-        }
-        show();
-      }
-      function mixedStart() {
-        root.innerHTML =
-          '<h2>Can you use the concepts?</h2><p class="sub">A mixed check across all 18 concepts: pictures, matching, ordering, calculations and fresh scenarios. No writing or self-grading.</p>';
-        setNav([
-          btn("All concepts", "ghost", () => go(home)),
-          S.mixed
-            ? btn(
-                S.mixed.queue.length
-                  ? "Resume mixed test"
-                  : "View last results",
-                "ghost",
-                () => go(mixedQ),
-              )
-            : null,
-          btn("Start mixed test", "cta", () => {
-            const tasks = C.flatMap((c) => {
-              const bank = practicePool(c);
-              return shuffled(bank).slice(0, 2);
-            });
-            S.mixed = {
-              queue: tasks.map((t) => t.id),
-              answers: [],
-              total: tasks.length,
-            };
-            save();
-            go(mixedQ);
-          }),
-        ]);
-      }
-      function mixedQ() {
-        const run = S.mixed;
-        if (!run.queue.length) {
-          const correct = run.answers.filter((a) => a.ok && !a.helped).length;
-          root.innerHTML = `<h2>Mixed test complete</h2><p class="big">${correct}/${run.total}</p><p class="sub">${run.total - correct} items added to saved misses. This score checks these exercises; writing practice can happen in chat when you feel ready.</p>`;
-          setNav([
-            btn("All concepts", "ghost", () => go(home)),
-            btn("Work through misses", "cta", () => go(drill)),
-          ]);
-          return;
-        }
-        const task = allTasks().find((t) => t.id === run.queue[0]);
-        let peeked = !!run.assisted;
-        root.innerHTML = "";
-        root.appendChild(header(C.find((c) => c.id === task.concept)));
-        root.appendChild(
-          $(`<p class="lesson-pace">MIXED TEST / ${run.queue.length} left</p>`),
-        );
-        root.appendChild(
-          renderExercise(
-            exerciseVariant(task, run.answers.length),
-            (ok) => {
-              run.queue.shift();
-              run.answers.push({ id: task.id, ok, helped: peeked });
-              if (!ok || peeked) recordMiss(task);
-              run.assisted = false;
-              save();
-              setNav([btn("Next", "cta", () => go(mixedQ))]);
-            },
-            () => {
-              peeked = true;
-              run.assisted = true;
-              save();
-            },
-          ),
-        );
-        setNav([]);
+        const task=TRANSFER.find(item=>item.id===run.queue[0]),exposure=exposureFor(task,run);let assisted=!!exposure.assisted;const key=`transfer:${run.runId}:${task.id}`;
+        root.innerHTML='';root.appendChild(header(C.find(c=>c.id===task.concept)));
+        root.appendChild($(`<p class="lesson-pace">INDEPENDENT CASE / ${run.queue.length} left<span>${exposure.firstExposure?'First exposure':'Repeat check; this form was opened before'}</span></p>`));
+        root.appendChild(renderExercise(task,(ok,detail={})=>{
+          recordResponse(task,ok,assisted,'transfer',detail,exposure);run.queue.shift();run.answers.push({id:task.id,ok,assisted,firstExposure:exposure.firstExposure,components:detail.components||[]});run.activeCase=null;delete S.partialAnswers[key];save();setNav([btn('Next case','cta',()=>go(mixedQ))]);
+        },()=>{assisted=true;exposure.assisted=true;needsReview(task.concept,task.id);save();},responseOptions(key)));setNav([]);save();
       }
 
       function sheet() {
@@ -1968,8 +1901,9 @@
         );
         setNav([]);
       }
+      save();
       const restoredConcept = C.find((c) => c.id === S.session?.id);
-      restoredConcept ? resumeConcept(restoredConcept) : home();
+      if(S.session?.stage==='transfer'&&S.mixed)mixedQ();else if(S.session?.stage==='review')drill();else restoredConcept?resumeConcept(restoredConcept):home();
     </script>
   </body>
 </html>

@@ -58,841 +58,157 @@
       body = `<g transform="translate(-74,-30) scale(1.35)">${body}</g>`;
     return svg(body);
   }
-  function installStyle() {
-    if (document.getElementById("studio-visual-style")) return;
-    const style = E("style");
-    style.id = "studio-visual-style";
-    style.textContent = `.studio .studio-controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.studio .studio-control{min-height:44px;padding:10px 13px;border:1px solid #ffffff40;border-radius:9px;background:#ffffff09;color:inherit;font:inherit;line-height:1.3}.studio .studio-control[aria-pressed=true]{border-color:#f4b24a;background:#f4b24a25}.studio .studio-feedback{font-size:16px;line-height:1.4;min-height:2.8em}.studio .studio-next{min-height:44px;padding:10px 18px;background:#f4b24a;color:#211805;border-radius:9px;font:inherit;font-weight:650}.studio .studio-next:disabled{opacity:.4}.studio .studio-cite{font-size:13px;color:#aaa69d}.studio .studio-hiker{animation:studio-hike 2.4s ease-in-out infinite}@keyframes studio-hike{50%{transform:translate(22px,-8px)}}.studio .studio-shot{animation:studio-cut 6s steps(1,end) infinite}@keyframes studio-cut{0%,32%{opacity:1}33%,65%{opacity:.55}66%,100%{opacity:.9}}@media(prefers-reduced-motion:reduce){.studio .studio-hiker,.studio .studio-shot{animation:none}}`;
-    document.head.appendChild(style);
+  const REVISION = 2;
+  const palette = ['#d84946','#e78a3e','#e8cb4b','#55a17b','#4e87c1','#966ab7','#df9eb8','#886746','#f3f2e9','#23252a'];
+  const names = ['Space','Line','Shape','Tone','Color','Movement','Rhythm'];
+  function frame(body, label='Visual teaching example') { return svg(body).replace('Trailwell hiking campaign composition',escape(label)); }
+  function card(x,y,w,h,fill,label,size=13){return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="7" fill="${fill}"/>`+text(x+8,y+h/2+5,label,size);}
+  function page(m={}) {
+    const bg=m.busy?'#624b67':'#274d4b',tone=Number(m.tone??45),color=m.hue===undefined?'#619b89':`hsl(${m.hue} ${m.sat??50}% ${m.light??55}%)`;
+    let body=`<rect width="360" height="222" rx="10" fill="${bg}"/>`+text(17,27,'NORTHLINE HEALTH',12)+text(17,53,'Care that fits your day.',20);
+    body+=`<rect x="16" y="71" width="145" height="105" rx="${m.shape==='pointed'?0:15}" fill="${color}"/><circle cx="88" cy="102" r="17" fill="#dcebe0"/><path d="M53 162q0-41 35-41t35 41" fill="#dcebe0"/>`;
+    for(let i=0;i<3;i++)body+=`<rect x="179" y="${77+i*30}" width="${m.busy?110-i*18:159}" height="${m.busy?13+i*4:12}" rx="4" fill="${m.busy?palette[i]:'#789b91'}"/>`;
+    body+=`<rect x="179" y="178" width="159" height="31" rx="7" fill="hsl(47 65% ${tone}%)"/>`+text(193,198,'Book a visit',14,tone>55?'#172b28':'#f2f3e9');
+    if(m.line==='diagonal')body+=`<path d="M148 92L187 181" stroke="#f3d886" stroke-width="4"/>`;
+    if(m.moving)body+=`<circle class="studio-hiker" cx="146" cy="92" r="9" fill="#f4b24a"/><path d="M146 92l22-8" stroke="#f4b24a" stroke-width="2" stroke-dasharray="3 3"/>`;
+    if(m.rhythm==='broken')body+=`<rect x="178" y="130" width="159" height="20" rx="4" fill="#e8c35c"/>`;
+    return frame(body,'A complete telehealth landing page');
   }
-  function workshop(id, c, memory, persist, complete, stages) {
-    installStyle();
-    const host = E("div", "studio");
-    let step = Math.min(
-      Math.max(Number(memory.step) || 0, 0),
-      stages.length - 1,
-    );
-    const answers = { ...(memory.answers || {}) };
-    const revealed = { ...(memory.revealed || {}) };
-    const bankOrders = { ...(memory.bankOrders || {}) };
-    let bankSeed = Number.isInteger(memory.bankSeed)
-      ? memory.bankSeed
-      : Math.floor(Math.random() * 4294967296);
-    function recallOrder(stage) {
-      if (bankOrders[step]) return bankOrders[step];
-      const order = [...stage.options];
-      let seed = bankSeed;
-      for (let i = order.length - 1; i > 0; i--) {
-        seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
-        const j = Math.floor((seed / 4294967296) * (i + 1));
-        [order[i], order[j]] = [order[j], order[i]];
-      }
-      bankOrders[step] = order;
-      persist({ bankSeed, bankOrders: { ...bankOrders } });
-      return order;
+  function spaceScene(mode) {
+    if(mode==='camera')return frame(`<rect width="360" height="222" fill="#2d454c"/>`+text(14,24,'PHYSICAL SET',14)+`<path d="M22 183L115 76H254L338 183Z" fill="#536b64"/><circle cx="143" cy="103" r="16" fill="#e6c8a1"/><path d="M118 169q0-49 25-49t25 49" fill="#e8b854"/><rect x="231" y="122" width="35" height="58" rx="8" fill="#6ab09a"/>`+text(23,208,'Distances between real objects and camera',13));
+    if(mode==='shape')return frame(`<rect width="360" height="222" fill="#2d454c"/><rect x="22" y="53" width="191" height="110" rx="5" fill="#6c9086"/><rect x="249" y="30" width="78" height="164" rx="5" fill="#6c9086"/>`+text(38,112,'WIDE SCREEN',16)+text(260,112,'TALL',15)+text(26,212,'Frame proportions change the composition',13));
+    return frame(`<rect width="360" height="222" fill="#2d454c"/>`+text(14,24,'TWO-DIMENSIONAL SCREEN',14)+`<rect x="30" y="46" width="300" height="144" rx="7" fill="#6b8f83"/><circle cx="118" cy="96" r="16" fill="#e6c8a1"/><path d="M93 162q0-49 25-49t25 49" fill="#e8b854"/><rect x="231" y="105" width="35" height="58" rx="8" fill="#6ab09a"/>`+text(35,211,'The depth of the set is flattened into a picture',13));
+  }
+  function lineScene(m={}) {
+    const base=ad({trail:m.route==='cta'?'button':m.route==='away'?'left':'product',trace:m.overlay,focus:m.target==='cta'?'button':undefined});
+    let extra='';
+    if(m.implied){extra=`<circle cx="188" cy="125" r="2" fill="#182b27"/><circle cx="211" cy="125" r="3" fill="#f4e6bc"/><circle cx="233" cy="125" r="3" fill="#f4e6bc"/>`;if(m.overlay)extra+=`<path d="M188 125H280" fill="none" stroke="#ffe6a5" stroke-width="3" stroke-dasharray="5 4"/>`+text(105,72,'The eye connects these points',12);}
+    if(m.extract)extra+=`<rect x="0" y="0" width="360" height="222" fill="#10242b" opacity=".83"/><path d="${m.extract==='trail'?'M120 222Q120 166 235 159T300 100':m.extract==='gaze'?'M188 125H280':'M35 152V99M327 157V112'}" fill="none" stroke="#f0d782" stroke-width="5"/>`;
+    return base.replace('</svg>',extra+'</svg>');
+  }
+  function analogous(base){
+    const hex=base.replace('#','');const rgb=[0,2,4].map(i=>parseInt(hex.slice(i,i+2),16)/255);const max=Math.max(...rgb),min=Math.min(...rgb),delta=max-min;let h=0;
+    if(delta)h=max===rgb[0]?((rgb[1]-rgb[2])/delta)%6:max===rgb[1]?(rgb[2]-rgb[0])/delta+2:(rgb[0]-rgb[1])/delta+4;
+    h=(h*60+378)%360;return `hsl(${h} 40% 65%)`;
+  }
+  function moodPalette(colors, labels=['Before','Problem','After']){
+    return frame(colors.map((value,i)=>{const base=typeof value==='string'?value:value.base,accent=typeof value==='string'?analogous(value):value.accent;const x=8+i*118;return `<rect x="${x}" y="24" width="110" height="174" rx="7" fill="${base}"/>`+text(x+8,48,labels[i],12)+`<rect x="${x+10}" y="65" width="90" height="12" rx="4" fill="${accent}"/><path d="M${x+6} 162L${x+37} 118L${x+76} 163L${x+106} 121V193H${x+6}Z" fill="${accent}"/><circle cx="${x+55}" cy="103" r="13" fill="#e8dbc4"/><path d="M${x+35} 165q0-43 20-43t20 43" fill="${accent}"/><path d="M${x+48} 131v24m15-24v24" stroke="${base}" stroke-width="3"/>`;}).join(''),'Three narrative scenes with coexisting palette colors');
+  }
+  function motionScene(m={}) {
+    if(m.method==='object')return ad({motion:'object'});
+    if(m.method==='camera')return ad({camera:true});
+    if(m.method==='attention')return ad({focus:m.focus==='action'?'button':'product'});
+    if(m.method==='induced')return trainScene(m.reveal);
+    return ad();
+  }
+  function trainScene(reveal=false){
+    return frame(`<rect width="360" height="222" fill="#29434d"/><rect x="16" y="29" width="328" height="150" rx="12" fill="#9aac9f"/><g class="studio-neighbor"><rect x="-70" y="53" width="480" height="100" fill="#d7b97c"/>`+[0,1,2,3,4].map(i=>`<rect x="${-50+i*100}" y="70" width="65" height="46" rx="6" fill="#4a6a76"/>`).join('')+`</g><rect x="16" y="29" width="328" height="150" rx="12" fill="none" stroke="#e4e0ca" stroke-width="20"/><circle cx="180" cy="103" r="5" fill="#14332d"/>`+text(18,207,reveal?'Neighbor moves left; your frame stays fixed':'Fix your eyes on the dot; compare time positions',13)+(!reveal?`<path d="M310 16H165m10-6-10 6 10 6" stroke="#eee3bd" stroke-width="2" fill="none"/>`+text(300,16,'t0',10)+text(180,16,'t1',10):'')+(reveal?`<path d="M140 18H50m10-7-10 7 10 7" stroke="#f4d889" stroke-width="3" fill="none"/>`+text(160,20,'ACTUAL MOTION',12):''),'Stationary train window with a moving neighboring train');
+  }
+  function motionPaths(m={}) {
+    const dirs=m.direction||'together',a=Number(m.a??2),b=Number(m.b??2),durationA=5-a,durationB=5-b;
+    const ticks=[60,133,207,280].map((x,i)=>`<circle cx="${x}" cy="83" r="5" fill="#70cbb5" opacity=".4"/><circle cx="${x}" cy="143" r="5" fill="#f4b24a" opacity=".4"/>`+text(x-8,106,`t${i}`,10)+text(x-8,167,`t${dirs==='opposed'?3-i:i}`,10)).join('');
+    return frame(`<style>@keyframes studio-path-forward{from{transform:translateX(0)}to{transform:translateX(220px)}}@keyframes studio-path-backward{from{transform:translateX(220px)}to{transform:translateX(0)}}@media(prefers-reduced-motion:reduce){.studio-path-person{animation:none!important}}</style><rect width="360" height="222" fill="#233e47"/>`+text(17,27,'Repeated positions along each motion path',14)+`<path d="M40 83H315M40 143H315" stroke="#78958d" stroke-dasharray="5 4"/><path d="M60 83h220m-13-9 13 9-13 9" stroke="#70cbb5" stroke-width="4" fill="none"/><path d="${dirs==='opposed'?'M280 143H60m13-9-13 9 13 9':'M60 143h220m-13-9 13 9-13 9'}" stroke="#f4b24a" stroke-width="4" fill="none"/>`+ticks+`<circle class="studio-path-person" style="animation:studio-path-forward ${durationA}s linear infinite" cx="60" cy="83" r="12" fill="#70cbb5"/><circle class="studio-path-person" style="animation:${dirs==='opposed'?'studio-path-backward':'studio-path-forward'} ${durationB}s linear infinite" cx="60" cy="143" r="12" fill="#f4b24a"/>`+text(18,203,`One repeated cycle: A ${durationA}s / B ${durationB}s`,13),'Recurring movement with directions and sequential time positions');
+  }
+  function cutsScene(durations=[1,1,1,1], shots=['Wide','Close','Wide','Close']) {
+    const total=durations.reduce((a,b)=>a+b,0);let elapsed=0,x=12;
+    const key=durations.map(String).join('-').replaceAll('.','_')+shots.join('');
+    const rules=durations.map((duration,i)=>{const start=elapsed/total*100;elapsed+=duration;return `${start}%{opacity:${shots[i]==='Wide'?1:0}}`;}).join('')+'100%{opacity:1}';
+    const strips=durations.map((duration,i)=>{const width=duration/total*336;const markup=`<rect x="${x}" y="137" width="${width-3}" height="37" fill="${shots[i]==='Wide'?'#426881':'#678d7d'}"/>`+text(x+3,160,String(i+1),11);x+=width;return markup;}).join('');
+    return frame(`<style>@keyframes visual-cuts-${key}{${rules}}@media(prefers-reduced-motion:reduce){.studio-cut-frame{animation:none!important}}</style><rect width="360" height="222" fill="#243d47"/><rect x="12" y="30" width="336" height="90" fill="#6d8f7c"/>`+text(22,51,'CLOSE',12)+`<circle cx="188" cy="65" r="15" fill="#ecd3ae"/><path d="M164 116q0-35 24-35t24 35" fill="#edbd5d"/><g class="studio-cut-frame" style="animation:visual-cuts-${key} ${total}s steps(1,end) infinite"><rect x="12" y="30" width="336" height="90" fill="#36534b"/><path d="M12 120L90 42L159 118L237 43L348 120" fill="#8fa99a"/>`+text(22,51,'WIDE',12)+`<circle cx="185" cy="94" r="5" fill="#edbd5d"/></g>`+strips+text(14,195,durations.map(t=>`${t}s`).join('  /  '),13)+text(14,215,'Shot widths show duration; colors show view type',12),'A playing edit sequence with its timeline');
+  }
+  function installStyle(){if(document.getElementById('studio-visual-style'))return;const style=E('style');style.id='studio-visual-style';style.textContent=`.studio .studio-controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.studio button,.studio select,.studio input{font:inherit}.studio .studio-control{min-height:44px;padding:9px 12px;border:1px solid #ffffff45;border-radius:8px;background:#ffffff09;color:inherit;line-height:1.35}.studio .studio-control[aria-pressed=true]{border-color:#f4b24a;background:#f4b24a24}.studio .studio-feedback{font-size:16px;line-height:1.4}.studio .studio-next,.studio .studio-check{min-height:44px;padding:10px 16px;border-radius:8px;background:#f4b24a;color:#211805;font:inherit;font-weight:650}.studio .studio-check{background:#76c8b1}.studio button:disabled{opacity:.4;cursor:default}.studio .studio-field{display:grid;grid-template-columns:minmax(100px,1fr) minmax(100px,1.1fr);gap:8px;align-items:center;width:100%;font-size:15px}.studio select{width:100%;min-height:44px;min-width:0;background:#29444d;color:#fff;border:1px solid #ffffff50;border-radius:7px;padding:6px}.studio input[type=range]{width:100%;min-height:44px;accent-color:#f4b24a}.studio .studio-cite{font-size:13px;color:#aaa69d}.studio .studio-note{padding:10px;background:#ffffff09;border-radius:8px;font-size:16px;line-height:1.4}.studio .studio-picture{position:relative}.studio .studio-hotspot{position:absolute;width:46px;height:46px;min-height:44px;border-radius:50%;background:#fff6;border:2px solid #fff;color:#102b29;font-weight:700;transform:translate(-50%,-50%)}.studio .studio-hotspot[aria-pressed=true]{background:#f4b24a}.studio .studio-hiker{animation:studio-hike 2.4s ease-in-out infinite}.studio .studio-neighbor{animation:studio-neighbor 4s linear infinite}@keyframes studio-hike{50%{transform:translate(22px,-8px)}}@keyframes studio-neighbor{to{transform:translateX(-100px)}}.studio .association-board{display:grid;grid-template-columns:1fr 1fr;gap:8px}.studio .association-board div{padding:9px;border-left:9px solid var(--chip);background:#ffffff08;border-radius:5px;font-size:14px;line-height:1.4}@media(prefers-reduced-motion:reduce){.studio .studio-hiker,.studio .studio-neighbor{animation:none}}`;document.head.appendChild(style);}
+  function workshop(id,c,memory,persist,complete,stageDefs){
+    installStyle();const host=E('div','studio');
+    const named=stageDefs.findIndex(stage=>stage.key===memory.stageKey);
+    let step=named>=0?named:Math.min(Math.max(Number(memory.step)||0,0),stageDefs.length-1);
+    const models=memory.revision===REVISION?structuredClone(memory.models||{}):{};
+    const results=memory.revision===REVISION?{...(memory.results||{})}:{};
+    const orders=memory.revision===REVISION?{...(memory.orders||{})}:{};
+    const seed=Number.isInteger(memory.seed)?memory.seed:Math.floor(Math.random()*4294967296);
+    const save=extra=>persist({revision:REVISION,stageKey:stageDefs[step].key,step,models:structuredClone(models),results:{...results},orders:{...orders},seed,...extra});
+    function order(stage){if(orders[stage.key])return orders[stage.key];const values=[...stage.bank];let next=seed;for(let i=values.length-1;i>0;i--){next=(Math.imul(next,1664525)+1013904223)>>>0;const j=Math.floor(next/4294967296*(i+1));[values[i],values[j]]=[values[j],values[i]];}orders[stage.key]=values;save({});return values;}
+    function paint(){
+      const stage=stageDefs[step];models[stage.key]??=structuredClone(stage.initial||{});const model=models[stage.key];
+      host.replaceChildren();host.dataset.stage=String(step);host.dataset.stageKey=stage.key;host.dataset.revision='2';host.dataset.stageKind=stage.worked?'worked':'construction';
+      host.append(E('p','step',`${stage.worked?'WORKED EXAMPLE':'YOUR TURN'} ${step+1} OF ${stageDefs.length}`),E('h3','',stage.title),E('p','',stage.prompt));
+      const picture=E('div','studio-picture');picture.innerHTML=stage.view(model);host.appendChild(picture);
+      const fields=E('div','studio-controls');const feedback=E('div','studio-feedback');feedback.setAttribute('aria-live','polite');
+      function sync(){if(!stage.hotspots)picture.innerHTML=stage.view(model);feedback.textContent=stage.worked?stage.explain(model):results[stage.key]===true?stage.reason:results[stage.key]===false?stage.wrong:'Make your changes, then check the complete result.';const checkButton=host.querySelector('.studio-check');if(checkButton)checkButton.disabled=results[stage.key]!==undefined;next.disabled=stage.worked?!stage.ready(model):results[stage.key]!==true;}
+      function set(patch,redraw=true){Object.assign(model,patch);model.touched=true;delete results[stage.key];save({});if(redraw)paint();else sync();}
+      function buttons(key,options){const wrap=E('div','studio-controls');for(const [value,label]of options){const b=E('button','studio-control',label);b.type='button';b.dataset.value=String(value);b.setAttribute('aria-pressed',String(model[key]===value));b.onclick=()=>set({[key]:value,seen:[...new Set([...(model.seen||[]),value])]});wrap.appendChild(b);}fields.appendChild(wrap);}
+      function slider(key,label,min,max,defaultValue){if(model[key]===undefined)model[key]=defaultValue;const row=E('label','studio-field');const title=E('span','',`${label}: ${model[key]??defaultValue}`);const input=E('input');input.type='range';input.min=min;input.max=max;input.step=1;input.value=model[key]??defaultValue;input.setAttribute('aria-label',label);input.oninput=()=>{title.textContent=`${label}: ${input.value}`;set({[key]:Number(input.value),used:[...new Set([...(model.used||[]),key])]},false);};row.append(title,input);fields.appendChild(row);}
+      function select(key,label,options){if(model[key]===undefined)model[key]=options[0][0];const row=E('label','studio-field');row.appendChild(E('span','',label));const input=E('select');input.setAttribute('aria-label',label);for(const [value,title]of options)input.appendChild(new Option(title,value));input.value=model[key]??options[0][0];input.onchange=()=>set({[key]:input.value});row.appendChild(input);fields.appendChild(row);}
+      function bank(){if(!model.revealed){const b=E('button','studio-control','Reveal the construction bank');b.type='button';b.onclick=()=>set({revealed:true});fields.appendChild(b);return;}for(const item of order(stage)){const b=E('button','studio-control',item);b.type='button';b.setAttribute('aria-pressed',String((model.selected||[]).includes(item)));b.onclick=()=>{const values=new Set(model.selected||[]);values.has(item)?values.delete(item):values.add(item);set({selected:[...values]});};fields.appendChild(b);}}
+      if(stage.controls)stage.controls({model,set,buttons,slider,select,bank,fields});
+      if(stage.hotspots)for(const spot of stage.hotspots){const b=E('button','studio-hotspot',spot.label);b.type='button';b.style.left=`${spot.x/360*100}%`;b.style.top=`${spot.y/222*100}%`;b.setAttribute('aria-label',spot.name);b.setAttribute('aria-pressed',String(model.target===spot.value));b.onclick=()=>set({target:spot.value});picture.appendChild(b);}
+      host.append(fields,feedback,E('p','studio-cite',stage.cite));
+      const nav=E('div','studio-controls');
+      if(!stage.worked){const check=E('button','studio-check','Check this construction');check.type='button';check.disabled=results[stage.key]!==undefined;check.onclick=()=>{const ok=!!model.touched&&stage.valid(model);results[stage.key]=ok;save({__attempt:{key:`${id}:${stage.key}:r2`,ok}});paint();};nav.appendChild(check);}
+      if(step){const back=E('button','studio-control','Previous step');back.type='button';back.onclick=()=>{step--;save({});paint();};nav.appendChild(back);}
+      const next=E('button','studio-next',step===stageDefs.length-1?'Practice new cases':'Continue');next.type='button';next.onclick=()=>{if(next.disabled)return;if(step===stageDefs.length-1){save({completed:true});complete();}else{step++;save({});paint();}};nav.appendChild(next);host.appendChild(nav);sync();
     }
-    function paint() {
-      host.replaceChildren();
-      host.dataset.stage = String(step);
-      const stage = stages[step],
-        picked = answers[step];
-      host.appendChild(
-        E("p", "step", `WORKSHOP ${step + 1} OF ${stages.length}`),
-      );
-      host.appendChild(E("h3", "", stage.title));
-      host.appendChild(E("p", "", stage.goal));
-      const picture = E("div", "studio-picture");
-      picture.innerHTML = stage.draw(picked);
-      host.appendChild(picture);
-      const controls = E("div", "studio-controls");
-      const feedback = E("p", "studio-feedback");
-      feedback.setAttribute("aria-live", "polite");
-      if (stage.recall) {
-        const selected = new Set(Array.isArray(picked) ? picked : []);
-        if (!revealed[step]) {
-          const reveal = E(
-            "button",
-            "studio-control studio-reveal",
-            "Reveal shuffled answer bank",
-          );
-          reveal.type = "button";
-          reveal.onclick = () => {
-            revealed[step] = true;
-            persist({ revealed: { ...revealed } });
-            paint();
-          };
-          controls.appendChild(reveal);
-        } else
-          recallOrder(stage).forEach((label) => {
-            const button = E("button", "studio-control", label);
-            button.type = "button";
-            button.setAttribute("aria-pressed", String(selected.has(label)));
-            button.onclick = () => {
-              selected.has(label)
-                ? selected.delete(label)
-                : selected.add(label);
-              answers[step] = [...selected];
-              persist({ step, answers: { ...answers } });
-              paint();
-            };
-            controls.appendChild(button);
-          });
-      } else
-        stage.options.forEach((option) => {
-          const button = E("button", "studio-control", option.label);
-          button.type = "button";
-          button.setAttribute("aria-pressed", String(picked === option.value));
-          button.onclick = () => {
-            answers[step] = option.value;
-            persist({ step, answers: { ...answers } });
-            paint();
-          };
-          controls.appendChild(button);
-        });
-      const hasAnswer = stage.recall
-        ? Array.isArray(picked) && picked.length > 0
-        : picked !== undefined;
-      const correct = hasAnswer && stage.valid(picked);
-      feedback.textContent = hasAnswer
-        ? correct
-          ? stage.why
-          : stage.wrong
-        : "Make a change, then look at what happened.";
-      host.append(
-        controls,
-        feedback,
-        E("p", "studio-cite", stage.cite || c.cite),
-      );
-      const nav = E("div", "studio-controls");
-      if (step) {
-        const back = E("button", "studio-control", "Previous action");
-        back.type = "button";
-        back.onclick = () => {
-          step--;
-          persist({ step, answers: { ...answers } });
-          paint();
-        };
-        nav.appendChild(back);
-      }
-      const next = E(
-        "button",
-        "studio-next",
-        step === stages.length - 1
-          ? "Test this on new examples"
-          : "Next action",
-      );
-      next.type = "button";
-      next.disabled = !correct;
-      next.onclick = () => {
-        if (!stage.valid(answers[step])) return;
-        if (step === stages.length - 1) {
-          persist({ step, answers: { ...answers }, completed: true });
-          complete();
-        } else {
-          step++;
-          persist({ step, answers: { ...answers } });
-          paint();
-        }
-      };
-      nav.appendChild(next);
-      host.appendChild(nav);
-    }
-    paint();
-    return host;
+    paint();return host;
   }
-  const action = (title, goal, options, answer, draw, why, wrong, cite) => ({
-    title,
-    goal,
-    options: options.map(([value, label]) => ({ value, label })),
-    valid: (value) => value === answer,
-    draw,
-    why,
-    wrong,
-    cite,
-  });
-
-  STUDIOS["linear-motif"] = (c, m, p, done) =>
-    workshop("linear-motif", c, m, p, done, [
-      action(
-        "Where does the trail send your eye?",
-        "Your hiking ad needs people to notice the bottle. Trace the strongest line before changing anything.",
-        [
-          ["left", "Keep trail leading out left"],
-          ["product", "Lead trail toward bottle"],
-        ],
-        "product",
-        (v) =>
-          ad({
-            trail: v === "product" ? "product" : "left",
-            trace: v !== undefined,
-          }),
-        "The trail is a line arrangement: a linear motif. Here it can guide attention to the product.",
-        "This trail leads away from the bottle. Diagonal alone is not enough; its destination matters.",
-        "W8S16 p39, p46",
-      ),
-      action(
-        "Strip away the scenery",
-        "Squint at the ad. Choose the overlay that exposes the dominant arrangement of lines.",
-        [
-          ["trace", "Trace the trail and target"],
-          ["color", "Change the bottle color"],
-        ],
-        "trace",
-        (v) =>
-          ad({
-            trace: v === "trace",
-            accent: v === "color" ? "#79c5c2" : undefined,
-          }),
-        "A linear motif reduces a picture to its basic stationary or moving lines. That reveals direction and intensity.",
-        "Changing color may affect attention, but it does not reveal the arrangement of lines.",
-        "W8S16 p39",
-      ),
-      action(
-        "Find a line that is not painted",
-        "Ignore the trail. Follow the hiker's gaze and the aligned points. Where does your mind connect them?",
-        [
-          ["bottle", "Toward the bottle"],
-          ["trees", "Toward the background trees"],
-          ["none", "No drawn line means no line exists"],
-        ],
-        "bottle",
-        (v) => {
-          const base = ad({ trail: "left" });
-          const points = `<circle cx="188" cy="125" r="2" fill="#182b27"/><circle cx="211" cy="125" r="3" fill="#f4e6bc"/><circle cx="233" cy="125" r="3" fill="#f4e6bc"/>`;
-          const overlay =
-            v === undefined
-              ? ""
-              : `<path d="M188 125H280" fill="none" stroke="#ffe6a5" stroke-width="3" stroke-dasharray="5 4"/>` +
-                text(125, 72, "Your mind connects the points", 12);
-          return base.replace("</svg>", points + overlay + "</svg>");
-        },
-        "Imaginary lines connect points of interest in the viewer's mind. Swain calls this perceptual process closure: the line was not physically drawn before the overlay.",
-        "The gaze and aligned points lead toward the bottle, even while the painted trail points elsewhere. A motif can include imagined lines.",
-        "W8S16 p38",
-      ),
-      action(
-        "A different goal: orderly and calm",
-        "Now this is a quiet trail-planning service. Reduce the line-based intensity rather than maximizing excitement.",
-        [
-          ["flat", "Use horizontal alignment"],
-          ["angle", "Keep a strong diagonal"],
-        ],
-        "flat",
-        (v) =>
-          ad({
-            headline: "Plan a quiet weekend.",
-            trail: v === "flat" ? "flat" : "product",
-            accent: "#8ac2b5",
-          }),
-        "Horizontal and vertical arrangements feel more orderly. Diagonals create stronger contrast against the screen frame.",
-        "A diagonal adds energy here. The right direction depends on the goal, not a rule that diagonal is always best.",
-        "W8S16 p41",
-      ),
-      action(
-        "Move the target, rethink the lines",
-        "The campaign now wants the signup action noticed. Choose the intervention that follows the attention goal.",
-        [
-          ["target", "Reframe toward the signup action"],
-          ["random", "Add unrelated diagonal stripes"],
-        ],
-        "target",
-        (v) =>
-          ad({
-            trail: v === "target" ? "button" : "product",
-            trace: v === "target",
-            focus: v === "target" ? "button" : undefined,
-          }),
-        "Audit where the dominant lines lead and recompose toward the important element. The composition must serve the desired action.",
-        "More diagonal marks can add intensity without guiding the eye to the intended target.",
-        "W8S16 p46",
-      ),
-    ]);
-  STUDIOS["contrast-affinity"] = (c, m, p, done) =>
-    workshop("contrast-affinity", c, m, p, done, [
-      action(
-        "Spend attention in one place",
-        "The visitor should notice the signup button. Keep the scene calm and make that action distinct.",
-        [
-          ["all", "Brighten everything"],
-          ["button", "Brighten just the action"],
-        ],
-        "button",
-        (v) =>
-          ad(
-            v === "all"
-              ? {
-                  sky: "#aa4a71",
-                  land: "#4e9d89",
-                  accent: "#68c9ff",
-                  cta: "#68c9ff",
-                }
-              : {
-                  accent: "#6a9187",
-                  cta: v === "button" ? "#f4b24a" : "#42695f",
-                },
-          ),
-        "Contrast is difference. A selective difference directs attention; affinity keeps surrounding elements similar and predictable.",
-        "When everything competes, nothing has a clear priority. More overall contrast is not always the right solution.",
-        "W8S16 p20",
-      ),
-      action(
-        "Change the desired feeling",
-        "For a calm outdoor-wellness campaign, choose a coherent treatment rather than a dramatic reveal.",
-        [
-          ["similar", "Similar colors and regular alignment"],
-          ["clash", "Clashing colors across the frame"],
-        ],
-        "similar",
-        (v) =>
-          ad(
-            v === "clash"
-              ? {
-                  headline: "Care, without the rush.",
-                  sky: "#9c4570",
-                  land: "#7e9d43",
-                  accent: "#df695b",
-                }
-              : {
-                  headline: "Care, without the rush.",
-                  sky: "#2c4e53",
-                  land: "#426a65",
-                  accent: "#98bfb0",
-                },
-          ),
-        "Affinity means similarity and lowers intensity. It supports a calmer, more predictable frame.",
-        "Clashing elements increase contrast and intensity, which conflicts with this calm goal.",
-        "W8S16 p20",
-      ),
-      action(
-        "Contrast can support a turning point",
-        "An outdoor ad moves from the problem into a reveal. Decide where to use the strongest difference.",
-        [
-          ["reveal", "At the product reveal"],
-          ["everywhere", "At every moment equally"],
-        ],
-        "reveal",
-        (v) =>
-          ad({
-            headline:
-              v === "reveal"
-                ? "Meet your next adventure."
-                : "Everything is shouting.",
-            sky: v === "everywhere" ? "#be5868" : "#253d43",
-            accent: "#f4b24a",
-            focus: v === "reveal" ? "product" : undefined,
-          }),
-        "Manipulating contrast and affinity controls both attention and visual intensity. Use the change where the narrative needs emphasis.",
-        "Unchanging maximum intensity removes the calm baseline that makes the reveal stand out.",
-        "W8S16 p20",
-      ),
-      action(
-        "Finish with a calmer frame",
-        "After the energetic reveal, show the relaxed outcome without losing the next action.",
-        [
-          ["resolve", "Calm surroundings, distinct action"],
-          ["noise", "Keep every element competing"],
-        ],
-        "resolve",
-        (v) =>
-          ad(
-            v === "noise"
-              ? {
-                  sky: "#9d4e6d",
-                  land: "#7d963f",
-                  accent: "#5da6d9",
-                  motion: "object",
-                }
-              : {
-                  headline: "Find your quiet trail.",
-                  sky: "#29494c",
-                  land: "#3c6260",
-                  accent: "#8fb3a4",
-                  cta: "#f0d89e",
-                },
-          ),
-        "Affinity can resolve intensity while selective contrast keeps the action visible. The emotional sequence and attention goal work together.",
-        "Keeping all elements in conflict does not deliver the calmer outcome this frame needs.",
-        "W8S16 p20",
-      ),
-    ]);
-  STUDIOS["color"] = (c, m, p, done) =>
-    workshop("color", c, m, p, done, [
-      action(
-        "One change at a time",
-        "The product is green. Make it blue while preserving the same saturation and brightness.",
-        [
-          ["hue", "Change hue"],
-          ["gray", "Remove saturation"],
-          ["dark", "Lower brightness"],
-        ],
-        "hue",
-        (v) =>
-          ad({
-            accent:
-              v === "hue"
-                ? "hsl(215 50% 55%)"
-                : v === "gray"
-                  ? "hsl(160 0% 55%)"
-                  : v === "dark"
-                    ? "hsl(160 50% 20%)"
-                    : "hsl(160 50% 55%)",
-          }),
-        "Hue is which color, represented by position on the color wheel. Saturation and brightness are different controls.",
-        "Gray changes purity; darker changes lightness. Neither alone changes green into a vivid blue.",
-        "W9S18 p36-39",
-      ),
-      action(
-        "Keep the hue, lower the energy",
-        "The service needs a softer, more subdued palette. Keep the same hue family.",
-        [
-          ["muted", "Reduce saturation"],
-          ["orange", "Switch to orange"],
-        ],
-        "muted",
-        (v) =>
-          ad({
-            accent:
-              v === "muted"
-                ? "#91a6b3"
-                : v === "orange"
-                  ? "#e59a58"
-                  : "#449fdb",
-          }),
-        "Saturation is color purity or vividness. Lower saturation approaches gray and softens the color energy.",
-        "Changing the hue chooses a different color family. That is a different intervention.",
-        "W9S18 p38",
-      ),
-      action(
-        "Direct the eye with lightness",
-        "Keep a blue brand palette. Make the action easier to notice through brightness.",
-        [
-          ["light", "Make the action lighter"],
-          ["background", "Make only the background brighter"],
-        ],
-        "light",
-        (v) =>
-          ad({
-            sky: v === "background" ? "#8baeb9" : "#253d43",
-            accent: "#5e8fc4",
-            cta: v === "light" ? "#badbfa" : "#35648b",
-          }),
-        "Brightness is relative lightness or darkness. Bright key elements can guide focus through a composition.",
-        "Brightening the surroundings shifts attention away from the action you need noticed.",
-        "W9S18 p39",
-      ),
-      action(
-        "Coordinate all three controls",
-        "Choose a coherent calm blue page with one clear action, rather than making every surface vivid.",
-        [
-          ["coherent", "Blue hue, muted setting, bright action"],
-          ["noisy", "Many vivid hues, same brightness"],
-        ],
-        "coherent",
-        (v) =>
-          ad(
-            v === "noisy"
-              ? {
-                  sky: "#9252b9",
-                  land: "#6b993d",
-                  accent: "#dc5f59",
-                  cta: "#d4a73e",
-                }
-              : {
-                  sky: "#293f51",
-                  land: "#3d5669",
-                  accent: "#80a4bb",
-                  cta: "#d0e4f5",
-                },
-          ),
-        "Hue aligns tone, saturation shapes energy, and brightness guides attention. Color authors the experience rather than merely decorating it.",
-        "All three properties should support the goal. Unrelated vivid colors compete with the intended action.",
-        "W9S18 p36",
-      ),
-    ]);
-  STUDIOS["color-story"] = (c, m, p, done) =>
-    workshop("color-story", c, m, p, done, [
-      action(
-        "Build calm continuity",
-        "Keep the page within neighboring colors so the visitor feels guided through it.",
-        [
-          ["neighbors", "Blue, teal, green"],
-          ["opposites", "Green, red, green"],
-        ],
-        "neighbors",
-        (v) =>
-          ad(
-            v === "opposites"
-              ? { sky: "#275e53", land: "#773c48", accent: "#d56773" }
-              : { sky: "#2b4a63", land: "#32645d", accent: "#6fae98" },
-          ),
-        "Analogous colors are neighbors on the wheel. They minimize contrast and support continuity, calm, and flow.",
-        "Opposing colors introduce more contrast. That can be useful, but it does not match this calm-continuity goal.",
-        "W9S18 p40",
-      ),
-      action(
-        "Now create one point of tension",
-        "Preserve a green scene but make the product stand out with hue contrast.",
-        [
-          ["complement", "Use a red product"],
-          ["neighbor", "Use another green product"],
-        ],
-        "complement",
-        (v) =>
-          ad({
-            sky: "#214a42",
-            land: "#396859",
-            accent: v === "complement" ? "#db6474" : "#75a98d",
-          }),
-        "Complementary hues are opposites. A red-green pairing creates higher contrast, like Swain's red button on a green page.",
-        "A neighboring green maintains affinity; it does not create the requested hue contrast.",
-        "W9S18 p40-41",
-      ),
-      action(
-        "Author a three-frame emotional arc",
-        "Choose a deliberate palette progression for a story moving from isolation to help to connection.",
-        [
-          ["arc", "Cool isolation, transition, warm connection"],
-          ["random", "Unrelated palettes with no story change"],
-        ],
-        "arc",
-        (v) =>
-          svg(
-            [0, 1, 2]
-              .map((j) => {
-                const colors =
-                  v === "random"
-                    ? ["#a4b447", "#815b9d", "#4ba5a7"]
-                    : ["#354d71", "#777076", "#c08751"];
-                return (
-                  `<rect x="${8 + j * 118}" y="30" width="110" height="150" rx="7" fill="${colors[j]}"/>` +
-                  text(
-                    18 + j * 118,
-                    58,
-                    ["Alone", "Help arrives", "Together"][j],
-                    12,
-                  ) +
-                  `<circle cx="${63 + j * 118}" cy="105" r="12" fill="#e1d9c8"/>` +
-                  `<path d="M${48 + j * 118} 153q0-31 15-31t15 31" fill="#e1d9c8"/>`
-                );
-              })
-              .join(""),
-          ),
-        "Color can separate worlds and express character states. Plan its changes in relation to the story's emotional movement.",
-        "A color change needs narrative purpose. Three different palettes alone do not communicate a coherent emotional arc.",
-        "W9S18 p37, p42-43",
-      ),
-      action(
-        "Separate two story worlds",
-        "The ad cuts between a detached indoor life and an energizing outdoor one. Make the palette change purposeful.",
-        [
-          ["worlds", "Cool indoor world, warm outdoor world"],
-          ["random", "Randomly change hues every cut"],
-        ],
-        "worlds",
-        (v) =>
-          svg(
-            `<rect width="360" height="222" rx="12" fill="#20333d"/><rect x="12" y="30" width="162" height="160" rx="7" fill="${v === "random" ? "#844e9e" : "#3c5877"}"/><rect x="186" y="30" width="162" height="160" rx="7" fill="${v === "random" ? "#4fa4a2" : "#a47a49"}"/>` +
-              text(28, 58, "INDOOR", 13) +
-              text(201, 58, "OUTDOOR", 13) +
-              `<rect x="43" y="100" width="90" height="55" fill="#afc1cd"/><path d="M201 162L247 91L325 162Z" fill="#e4c690"/>`,
-          ),
-        "Color can distinguish narrative worlds, as Swain's Traffic example separates cool and warm settings. The mapping supports the story.",
-        "Unmotivated changes make the viewer track arbitrary color shifts instead of the two story worlds.",
-        "W9S18 p42",
-      ),
-    ]);
-  STUDIOS["movement"] = (c, m, p, done) =>
-    workshop("movement", c, m, p, done, [
-      action(
-        "Move the subject, not the frame",
-        "Make the hiker move through a stable scene. Keep the mountains and bottle fixed.",
-        [
-          ["object", "Move the hiker"],
-          ["camera", "Move the camera"],
-        ],
-        "object",
-        (v) =>
-          ad({
-            motion: v === "object" ? "object" : undefined,
-            camera: v === "camera",
-          }),
-        "Object movement is physical movement within the frame. It can guide the eye, create rhythm, or convey depth.",
-        "Moving the whole frame is camera movement, a different source of motion.",
-        "W9S18 p44-46",
-      ),
-      action(
-        "Reveal through the camera",
-        "The product reveal needs closer framing while the product stays still.",
-        [
-          ["push", "Push the camera closer"],
-          ["walk", "Move only the hiker"],
-        ],
-        "push",
-        (v) =>
-          ad({
-            camera: v === "push",
-            motion: v === "walk" ? "object" : undefined,
-          }),
-        "Camera movement changes the frame's relationship to the subject. A push-in can emphasize a detail or build intimacy and tension.",
-        "Moving the hiker cannot reveal the same detail through closer framing.",
-        "W9S18 p45",
-      ),
-      action(
-        "Move attention without moving objects",
-        "Guide the eye from product to action with a sequence of emphasis. No object needs to move.",
-        [
-          ["attention", "Emphasize the signup action next"],
-          ["object", "Move the hiker again"],
-        ],
-        "attention",
-        (v) =>
-          ad({
-            focus: v === "attention" ? "button" : "product",
-            motion: v === "object" ? "object" : undefined,
-          }),
-        "Point-of-attention movement is the viewer's eye moving between important parts of a frame. It is distinct from object and camera motion.",
-        "The viewer's attention can move even when the scene's objects stay still.",
-        "W9S18 p47",
-      ),
-      action(
-        "Match motion to a new goal",
-        "A peaceful travel service needs continuity. Choose the relationship between moving subjects.",
-        [
-          ["matched", "Same direction and matched pace"],
-          ["conflict", "Opposing directions and sudden speed shifts"],
-        ],
-        "matched",
-        (v) =>
-          svg(
-            `<rect width="360" height="222" rx="12" fill="#29444d"/><path d="M30 90H330M30 150H330" stroke="#a9bcb8" stroke-dasharray="5 5"/>` +
-              text(35, 42, "Follow the paths", 18) +
-              `<path d="M55 90h230m-15-10 15 10-15 10" fill="none" stroke="#70cbb5" stroke-width="6"/><path d="${v === "conflict" ? "M285 150H55m15-10-15 10 15 10" : "M55 150h230m-15-10 15 10-15 10"}" fill="none" stroke="#f4b24a" stroke-width="6"/>`,
-          ),
-        "Consistent motion creates affinity, order, and flow. Conflicting directions or abrupt changes create contrast and tension.",
-        "Opposing paths and sudden changes create conflict, which contradicts this continuity goal.",
-        "W9S18 p49",
-      ),
-    ]);
-  function rhythmScene(mode) {
-    const durations =
-      mode === "change"
-        ? [1, 1, 1, 0.25, 0.25, 0.25, 0.25]
-        : mode === "fast"
-          ? Array(12).fill(0.5)
-          : Array(6).fill(1);
-    const total = durations.reduce((a, b) => a + b, 0);
-    let elapsed = 0;
-    const cuts =
-      durations
-        .map((duration, i) => {
-          const offset = (elapsed / total) * 100;
-          elapsed += duration;
-          return `${offset}%{opacity:${i % 2 ? 0 : 1}}`;
-        })
-        .join("") + `100%{opacity:1}`;
-    let x = 12;
-    const strips = durations
-      .map((duration, i) => {
-        const width = (duration / total) * 336;
-        const out =
-          `<rect x="${x}" y="132" width="${width - 3}" height="35" fill="${i % 2 ? "#678d7d" : "#426881"}"/>` +
-          text(x + 3, 154, String(i + 1), 11);
-        x += width;
-        return out;
-      })
-      .join("");
-    const wide =
-      `<g class="studio-cut-wide" style="animation:studio-cut-${mode} ${total}s steps(1,end) infinite"><rect x="12" y="38" width="336" height="80" fill="#36534b"/><path d="M12 118L78 58L144 112L225 46L348 118" fill="#7e9d91"/>` +
-      text(24, 62, "WIDE SHOT", 12) +
-      `<circle cx="185" cy="86" r="5" fill="#f4b24a"/><path d="M185 93v17" stroke="#f4b24a" stroke-width="7"/></g>`;
-    const close =
-      `<rect x="12" y="38" width="336" height="80" fill="#678d7d"/>` +
-      text(24, 62, "CLOSE SHOT", 12) +
-      `<circle cx="185" cy="75" r="17" fill="#edd2a2"/><path d="M159 118q0-31 26-31t26 31" fill="#f4b24a"/>`;
-    return svg(
-      `<style>@keyframes studio-cut-${mode}{${cuts}}@media(prefers-reduced-motion:reduce){.studio-cut-wide{animation:none!important}}</style><rect width="360" height="222" rx="12" fill="#20333d"/>` +
-        text(15, 25, "Watch the cuts; compare the timeline.", 14) +
-        close +
-        wide +
-        strips +
-        text(
-          15,
-          190,
-          mode === "change"
-            ? "1s, 1s, 1s, then 0.25s cuts"
-            : mode === "fast"
-              ? "0.5s cuts throughout"
-              : "1s cuts throughout",
-          14,
-        ) +
-        text(15, 212, "Panel width = time spent in that shot", 12),
-    );
+  const worked=(key,title,prompt,view,controls,explain,ready,cite)=>({key,title,prompt,view,controls,explain,ready,cite,worked:true});
+  const task=(key,title,prompt,view,controls,valid,reason,wrong,cite,initial={})=>({key,title,prompt,view,controls,valid,reason,wrong,cite,initial});
+  const propertyLabels={Space:'Space is the physical set, its flattened screen representation, and the screen\'s shape.',Line:'A line appears where tones differ. Lines can be actual edges or imagined connections; their arrangement guides attention.',Shape:'Shapes are built from lines. Rounded and pointed silhouettes change the visual feeling.',Tone:'Tone is brightness and darkness. Tonal differences create visible edges and separate objects from their background.',Color:'Color is hue, saturation, and brightness used to shape attention and emotion.',Movement:'Movement can come from objects, camera, or the viewer\'s shifting attention.',Rhythm:'Rhythm is repeated timing or spacing in still objects, motion, or edits.'};
+  STUDIOS.pillars=(c,m,p,d)=>workshop('pillars',c,m,p,d,[
+    worked('ingredients','See seven ingredients in one page','Tap each ingredient. The whole page stays visible while the chosen ingredient changes.',model=>page({tone:model.part==='Tone'?82:45,hue:model.part==='Color'?325:160,shape:model.part==='Shape'?'pointed':'round',line:model.part==='Line'?'diagonal':undefined,moving:model.part==='Movement',rhythm:model.part==='Rhythm'?'broken':undefined,busy:model.part==='Space'}),({buttons})=>buttons('part',names.map(name=>[name,name])),model=>propertyLabels[model.part]||'Bruce Block\'s seven visual ingredients can change both attention and emotional response. Inspect all seven.',model=>(model.seen||[]).length===7,'W8S16 p19-20, p37, p49; W9S18 p44, p50'),
+    worked('three-spaces','Space means three different things','Compare the real set, the image on a screen, and the screen itself.',model=>spaceScene(model.space),({buttons})=>buttons('space',[['camera','Physical set'],['screen','Screen representation'],['shape','Screen shape']]),model=>model.space==='camera'?'Physical space: real distances and objects in front of the camera.':model.space==='shape'?'Screen shape: the width-to-height frame itself changes what fits and where it sits.':'Two-dimensional screen space: a real scene becomes a flattened arrangement of visible forms.',model=>(model.seen||[]).length===3,'W8S16 p22'),
+    {...task('rebuild-seven','Rebuild the framework','Try recalling the full set before opening the bank. Construct the seven ingredients, excluding controls and outcomes.',model=>page({tone:(model.selected||[]).includes('Tone')?80:45,line:(model.selected||[]).includes('Line')?'diagonal':undefined,moving:(model.selected||[]).includes('Movement')}),({bank})=>bank(),model=>(model.selected||[]).length===7&&names.every(name=>model.selected.includes(name)),'The seven ingredients are space, line, shape, tone, color, movement, rhythm. Contrast and affinity are relationships between ingredients.','Some selections are controls or outcomes rather than ingredients. Recheck the complete set.','W8S16 p19-20'),bank:[...names,'Contrast','Affinity','Attention','Conversion']},
+    task('tone-edit','Make one controlled intervention','A clinic keeps its brand color and layout. Make the signup action lighter without changing its hue, shape, or position.',model=>page({tone:model.tone??45,hue:model.hue??160,shape:model.shape||'round'}),({slider,buttons})=>{slider('tone','Action brightness',20,90,45);slider('hue','Illustration hue',0,360,160);buttons('shape',[['round','Rounded illustration'],['pointed','Square illustration']]);},model=>(model.tone??45)>=70&&(model.hue??160)===160&&(model.shape||'round')==='round','Only tone needed to change. A framework is useful when it lets you isolate the ingredient responsible for the effect.','Keep the brand and shape fixed; change the light-dark relationship of the action.','W8S16 p20, p49')
+  ]);
+  STUDIOS['contrast-affinity']=(c,m,p,d)=>workshop('contrast-affinity',c,m,p,d,[
+    worked('relationships','Difference is not limited to color','Compare one controlled difference at a time while the rest of the page stays similar.',model=>page({tone:model.part==='tone'?88:45,line:model.part==='line'?'diagonal':undefined,shape:model.part==='shape'?'pointed':'round',rhythm:model.part==='rhythm'?'broken':undefined}),({buttons})=>buttons('part',[['tone','Tone difference'],['line','Line direction'],['shape','Shape difference'],['rhythm','Pattern break']]),model=>({tone:'A bright action against a darker setting creates tonal contrast.',line:'A diagonal differs from an orderly horizontal and vertical grid.',shape:'A sharp shape differs from the rounded visual vocabulary around it.',rhythm:'A break in repeated spacing creates contrast in rhythm.'}[model.part]||'Contrast means difference and raises visual intensity. Affinity means similarity and lowers it.'),model=>(model.seen||[]).length===4,'W8S16 p20, p41; W9S18 p51'),
+    task('quiet-action','Build calm surroundings with one clear action','The clinic wants reassurance and a visible booking action. Edit the page, then evaluate the whole composition.',model=>page({busy:model.setting==='varied',tone:model.tone??45,line:model.lines==='diagonal'?'diagonal':undefined}),({select,slider})=>{select('setting','Surrounding pattern',[['varied','Varied colors and spacing'],['coherent','One repeated visual vocabulary']]);select('lines','Dominant line pattern',[['diagonal','Strong crossing diagonal'],['ordered','Ordered horizontal layout']]);slider('tone','Action brightness',20,90,45);},model=>model.setting==='coherent'&&model.lines==='ordered'&&(model.tone??45)>=70,'Affinity makes the surroundings calmer; selective tonal contrast keeps the intended action visible.','The goal needs two simultaneous effects: a coherent setting and a distinct action. More contrast everywhere is not the target.','W8S16 p20'),
+    worked('baseline-reveal','Contrast is also a change over time','Compare a steady setting with one stronger reveal. The baseline makes the change perceptible.',model=>ad(model.frame==='reveal'?{sky:'#223e48',accent:'#e9aa49',focus:'product'}:{sky:'#304d4b',land:'#42645b',accent:'#7a9b8e'}),({buttons})=>buttons('frame',[['baseline','Before the reveal'],['reveal','Product reveal']]),model=>model.frame==='reveal'?'The reveal increases difference at a meaningful moment. Attention and emotional intensity change together.':'Similar surrounding elements establish affinity. The next difference can then carry more emphasis.',model=>(model.seen||[]).length===2,'W8S16 p20'),
+    task('new-composition','Solve a new attention problem','For an energetic trail launch, keep the setting readable but direct attention to the product before the signup action.',model=>ad({accent:model.product==='distinct'?'#efb34d':'#628f7c',sky:'#29474a',land:model.setting==='varied'?'#aa5f82':'#44675d',focus:model.emphasis}),({select})=>{select('setting','Landscape treatment',[['coherent','Related landscape tones'],['varied','Conflicting landscape tones']]);select('product','Product treatment',[['similar','Similar to the landscape'],['distinct','Distinct from the landscape']]);select('emphasis','First focal point',[['button','Signup action'],['product','Product']]);},model=>model.setting==='coherent'&&model.product==='distinct'&&model.emphasis==='product','The same contrast-affinity principle can serve a different goal by changing which element receives emphasis.','Evaluate where the difference is concentrated and what the viewer notices first, rather than maximizing all differences.','W8S16 p20, p46')
+  ]);
+  function freshPath(m={}){
+    const positions={a:[76,83],b:[287,95],c:[73,183]};const point=positions[m.target]||[265,182];
+    return frame(`<rect width="360" height="222" fill="#344d59"/><path d="M0 113L75 30L153 108L238 40L360 118V222H0Z" fill="#607e75"/><path d="M315 222Q231 174 172 154T76 83" stroke="#d7c59c" stroke-width="18" fill="none"/><path d="M301 134V62m-25 41 25-39 25 39" stroke="#234337" stroke-width="7" fill="none"/><circle cx="173" cy="133" r="8" fill="#eddbbd"/><path d="M173 143v33m0-20 23-12" stroke="#e7b65c" stroke-width="7"/>`+`<rect x="${point[0]-13}" y="${point[1]-24}" width="26" height="45" rx="7" fill="#efb34d"/>`+(m.extract?`<rect width="360" height="222" fill="#152a30" opacity=".75"/><path d="${m.extract==='a'?'M315 222Q231 174 172 154T76 83':m.extract==='b'?'M301 134V62':'M0 113H360'}" stroke="#f4d483" stroke-width="4" fill="none"/>`:''),'A new hiking composition with a dominant curved path');
   }
-  STUDIOS["rhythm"] = (c, m, p, done) =>
-    workshop("rhythm", c, m, p, done, [
-      action(
-        "Set a regular editing beat",
-        "Create predictable timing in a hiking montage. Each panel is a shot; its width represents its duration.",
-        [
-          ["regular", "Equal one-second shots"],
-          ["change", "Abruptly shorter shots"],
-        ],
-        "regular",
-        (v) => rhythmScene(v || "regular"),
-        "Consistent timing establishes affinity in rhythm. Rhythm can come from editing, moving objects, or stationary repetition.",
-        "The sudden timing change disrupts the beat. Establish a consistent pattern first.",
-        "W9S18 p50-51",
-      ),
-      action(
-        "Fast can still be regular",
-        "Make the montage faster while preserving a predictable beat.",
-        [
-          ["fast", "Twelve equal half-second shots"],
-          ["change", "Three long shots, then short bursts"],
-        ],
-        "fast",
-        (v) => rhythmScene(v || "regular"),
-        "Tempo is pace: more events per second. A fast, steady tempo is still regular; speed alone is not a sudden contrast.",
-        "The abrupt transition changes tempo. The goal here is faster but still consistent.",
-        "W9S18 p52",
-      ),
-      action(
-        "Make the turning point land",
-        "A storm interrupts the hike. Break the established pace at that story moment.",
-        [
-          ["change", "Switch from long shots to a short burst"],
-          ["fast", "Keep the same fast pace throughout"],
-        ],
-        "change",
-        (v) => rhythmScene(v || "regular"),
-        "A sudden change in timing creates contrast in tempo. The earlier steady beat makes the disruption noticeable.",
-        "A consistently fast sequence can feel urgent, but does not show a change at this turning point.",
-        "W9S18 p51-52",
-      ),
-      action(
-        "Control the alternating views",
-        "Wide / close / wide / close has established a pattern. Choose how to signal a new emotional disruption.",
-        [
-          ["break", "Interrupt the expected alternation"],
-          ["same", "Keep every interval and shot pattern identical"],
-        ],
-        "break",
-        (v) =>
-          svg(
-            `<rect width="360" height="222" fill="#20333d"/>` +
-              [0, 1, 2, 3, 4]
-                .map(
-                  (j) =>
-                    `<rect x="${10 + j * 69}" y="60" width="63" height="90" rx="4" fill="${v === "break" && j === 3 ? "#c7875c" : j % 2 ? "#678d7d" : "#426881"}"/>` +
-                    text(
-                      15 + j * 69,
-                      108,
-                      v === "break" && j === 3
-                        ? "BREAK"
-                        : j % 2
-                          ? "Close"
-                          : "Wide",
-                      12,
-                    ),
-                )
-                .join(""),
-          ),
-        "Alternation creates the baseline beat. Disrupting timing or the established visual pattern creates contrast and surprise.",
-        "Unchanged timing and alternation preserve affinity rather than marking a disruption.",
-        "W9S18 p53",
-      ),
-    ]);
-  STUDIOS["pillars"] = (c, m, p, done) => {
-    const names = [
-      "Space",
-      "Line",
-      "Shape",
-      "Tone",
-      "Color",
-      "Movement",
-      "Rhythm",
-    ];
-    const stages = [
-      action(
-        "Decompose one complete ad",
-        "A frame has several visual ingredients. Start by changing the brightness of the signup action.",
-        [
-          ["tone", "Make the action lighter"],
-          ["move", "Move the hiker"],
-        ],
-        "tone",
-        (v) =>
-          ad({
-            cta: v === "tone" ? "#e9efd7" : "#4e7368",
-            motion: v === "move" ? "object" : undefined,
-          }),
-        "Tone is light and dark. The same complete page also contains space, lines, shapes, color, movement, and rhythm.",
-        "Moving the hiker changes movement. Brightening a still button changes tone.",
-        "W8S16 p19-20, p49",
-      ),
-      action(
-        "A second intervention, same picture",
-        "Now guide attention through the arrangement of lines, keeping the product and page intact.",
-        [
-          ["line", "Lead the trail toward the product"],
-          ["hue", "Change only the product hue"],
-        ],
-        "line",
-        (v) =>
-          ad({
-            trail: v === "line" ? "product" : "left",
-            trace: v === "line",
-            accent: v === "hue" ? "#7aa7dd" : undefined,
-          }),
-        "Line is one pillar; its arrangement helps guide attention. Different ingredients give different ways to affect one image.",
-        "A hue change uses color. It does not change the lines guiding the eye.",
-        "W8S16 p37-46",
-      ),
-      {
-        title: "Reconstruct the whole framework",
-        goal: "Try naming all seven before opening the bank. Then reveal the shuffled cues and select exactly the seven pillars.",
-        recall: true,
-        options: [...names, "Contrast", "Affinity", "Conversion", "Headline"],
-        valid: (picked) =>
-          Array.isArray(picked) &&
-          picked.length === 7 &&
-          names.every((name) => picked.includes(name)),
-        draw: () => ad({ trace: true }),
-        why: "This was cued reconstruction: space, line, shape, tone, color, movement, rhythm. Contrast and affinity are controls, not extra pillars.",
-        wrong:
-          "Separate ingredients from controls and outcomes. Select seven, including the still-image ingredients and the time-based ones.",
-        cite: "W8S16 p19-20",
-      },
-      action(
-        "Use the framework rather than just naming it",
-        "For a calm page with one clear action, coordinate two interventions.",
-        [
-          ["combine", "Similar surroundings, brighter action"],
-          ["scatter", "Conflicting changes everywhere"],
-        ],
-        "combine",
-        (v) =>
-          ad(
-            v === "scatter"
-              ? {
-                  sky: "#9d4d6d",
-                  land: "#7d963f",
-                  accent: "#5da6d9",
-                  motion: "object",
-                  trace: true,
-                }
-              : {
-                  sky: "#29494c",
-                  land: "#3c6260",
-                  accent: "#8fb3a4",
-                  cta: "#f0d89e",
-                },
-          ),
-        "The pillars are what you adjust. Contrast and affinity are how you adjust them to guide attention and emotional response.",
-        "Naming all seven does not justify using all at maximum intensity. Coordinate them around the page's goal.",
-        "W8S16 p20",
-      ),
-    ];
-    return workshop("pillars", c, m, p, done, stages);
-  };
+  function lineRhythm(model={}){const count=Number(model.count??4);return frame(`<rect width="360" height="222" fill="#2c454e"/>`+Array.from({length:count},(_,i)=>{const regular=30+i*(300/Math.max(count-1,1));const x=model.spacing==='irregular'?25+(i*i*19)%300:regular;return `<rect x="${x}" y="60" width="5" height="100" fill="#d0d8bf"/>`;}).join('')+text(16,205,'Read the spacing and density, not movement',13),'Stationary line arrangement');}
+  STUDIOS['linear-motif']=(c,m,p,d)=>workshop('linear-motif',c,m,p,d,[
+    worked('real-lines','Reduce a picture to its basic lines','Compare three possible line arrangements while keeping the full composition in view.',model=>lineScene({extract:model.path,overlay:model.path==='trail'}),({buttons})=>buttons('path',[['trail','Trace the trail'],['trees','Trace the trees'],['gaze','Trace the gaze']]),model=>model.path==='trail'?'The broad trail is an actual visible edge pattern. Its direction can guide the eye toward the product.':model.path==='trees'?'Vertical and horizontal lines create order. Diagonals contrast with that orderly screen frame; not every visible line has equal dominance.':'Some paths are perceived without a painted line. The next example isolates that mechanism.',model=>(model.seen||[]).length===3,'W8S16 p37, p39, p41, p46'),
+    worked('closure','A line can exist only in the viewer\'s mind','Compare the picture with and without a trace connecting gaze and aligned points.',model=>lineScene({route:'away',implied:true,overlay:model.overlay==='show'}),({buttons})=>buttons('overlay',[['hide','Show the unmarked frame'],['show','Reveal the connection']]),model=>model.overlay==='show'?'Imaginary lines connect points of interest in the viewer\'s mind. Swain calls this perceptual process closure. The overlay makes that inferred path visible.':'The physical trail leads away. The gaze and aligned points imply another direction without a continuous drawn line.',model=>(model.seen||[]).length===2,'W8S16 p38'),
+    task('extract-new-motif','Extract the dominant path in a new image','Select the trace that preserves the strongest line arrangement of this composition.',model=>freshPath({extract:model.path}),({buttons})=>buttons('path',[['a','Trace A'],['b','Trace B'],['c','Trace C']]),model=>model.path==='a','The continuous trail dominates this picture. Reducing it to its line pattern preserves the path the eye follows.','Compare the strength and continuity of the selected trace with the actual whole scene.','W8S16 p39, p46'),
+    {...task('place-new-subject','Recompose around the actual path','Place the product where the dominant path brings attention. The trail direction differs from the worked example.',model=>freshPath(model),null,model=>model.target==='a','The trail now brings attention to the upper-left destination, so placing the product there uses the actual motif.','A rule like “always put the product on the right” fails when the dominant path changes. Follow this composition.','W8S16 p46'),hotspots:[{x:76,y:83,value:'a',label:'A',name:'Place product upper left'},{x:287,y:95,value:'b',label:'B',name:'Place product upper right'},{x:73,y:183,value:'c',label:'C',name:'Place product lower left'}]},
+    worked('line-density','Still lines can have a faster visual rhythm','Change the number and spacing of stationary lines. Nothing needs to move for the pattern to feel different.',model=>lineRhythm(model),({slider,buttons})=>{slider('count','Number of lines',3,12,4);buttons('spacing',[['regular','Even spacing'],['irregular','Uneven spacing']]);},model=>'A few evenly spaced lines create a slow, regular rhythm. Increasing their number or irregularity increases visual pace. The arrangement matters even in a still image.',model=>(model.used||[]).includes('count')&&(model.seen||[]).length===2,'W8S16 p39'),
+    task('build-line-rhythm','Construct a slow regular motif','For this quiet layout, use at most four stationary lines with a predictable interval. Build the pattern rather than adding motion.',model=>lineRhythm(model),({slider,buttons})=>{slider('count','Number of lines',3,12,9);buttons('spacing',[['regular','Even spacing'],['irregular','Uneven spacing']]);},model=>(model.count??9)<=4&&model.spacing==='regular','Sparse, evenly spaced lines establish the requested slow regular visual rhythm. Density and irregularity would raise the pace.','Compare the number of marks and their intervals. The goal needs both low density and a consistent relationship.','W8S16 p39'),
+    task('calm-reframe','Use line direction for a different emotional goal','A quiet travel service wants order rather than dramatic energy. Change the line arrangement while preserving its product.',model=>ad({trail:model.layout==='horizontal'?'flat':'product',accent:'#8cbaa8'}),({buttons})=>buttons('layout',[['diagonal','Converging diagonal arrangement'],['horizontal','Horizontal arrangement']]),model=>model.layout==='horizontal','Horizontal and vertical organization supports order; a strong diagonal adds contrast against the screen frame. The desired feeling determines the choice.','The dramatic diagonal creates more intensity. This brief calls for a quieter line relationship.','W8S16 p41')
+  ]);
+  const associations=[['Red','Energy, danger, love, passion'],['Orange','Warmth, friendliness, fun, energy'],['Yellow','Joy, intellect, attention, concentration'],['Green','Growth, success, health, peace, nature, environment'],['Blue','Trustworthiness, professionalism, calm, refreshment'],['Purple','Romance, luxury, success, abundance'],['Pink','Innocence, optimism, femininity'],['Brown','Outdoors, restraint, trust, earthiness'],['White','Spirituality, science, pureness, cleanliness'],['Black','Luxury, prestige, strength, mystery']];
+  function associationBoard(){return `<div class="association-board">${associations.map(([name,meaning],i)=>`<div style="--chip:${palette[i]}"><b>${name}</b><br>${escape(meaning)}</div>`).join('')}</div>`;}
+  STUDIOS.color=(c,m,p,d)=>workshop('color',c,m,p,d,[
+    worked('three-controls','Separate hue, saturation, and brightness','Move one control at a time. Watch what changes while the other two settings stay fixed.',model=>ad({accent:`hsl(${model.h??160} ${model.s??50}% ${model.l??55}%)`}),({slider})=>{slider('h','Hue',0,360,160);slider('s','Saturation',0,100,50);slider('l','Brightness',5,95,55);},model=>'Hue is position on the color wheel. Saturation is purity or vividness, approaching gray at zero. Brightness is lightness or darkness. These controls support emotional character, energy, and attention.',model=>(model.used||[]).length===3,'W9S18 p36-39'),
+    worked('course-associations','Read Swain\'s color vocabulary','These are course associations and examples, not universal guarantees. Change the campaign swatch and inspect the whole reference board.',model=>ad({accent:palette[Number(model.swatch??3)]})+associationBoard(),({buttons})=>buttons('swatch',associations.map(([name],i)=>[String(i),name])),model=>Number(model.swatch)===4?'Swain illustrates trustworthy blue with Chase and PayPal, professional blue with LinkedIn and IBM. A color should serve the intended brand relationship.':Number(model.swatch)===0?'Swain associates red with energy, danger, love, and passion: examples include Red Bull, First Alert, Hallmark, and Ferrari.':'Different meanings can overlap: green and blue can both feel calm, and brown also carries trust. State the specific intended association rather than treating a hue as one fixed emotion.',model=>model.touched,'W9S18 p13-35'),
+    task('isolate-saturation','Make a controlled version of a new campaign','Make this green product less vivid, while keeping its hue and brightness unchanged. Submit the complete settings.',model=>ad({accent:`hsl(${model.h??160} ${model.s??70}% ${model.l??55}%)`}),({slider})=>{slider('h','Hue',0,360,160);slider('s','Saturation',0,100,70);slider('l','Brightness',5,95,55);},model=>(model.h??160)===160&&(model.s??70)<=30&&(model.l??55)===55,'Only saturation changed. The product keeps its green hue and lightness but approaches gray.','Change vividness without changing which color it is or its relative lightness.','W9S18 p38'),
+    task('brand-and-focus','Coordinate brand tone and attention','Use Swain\'s professional association for a financial service, mute the surrounding image, and keep its booking action visibly light.',model=>page({hue:model.brand==='blue'?215:model.brand==='green'?150:340,sat:model.sat??70,tone:model.tone??45}),({select,slider})=>{select('brand','Brand hue',[['green','Green'],['blue','Blue'],['pink','Pink']]);slider('sat','Image saturation',0,100,70);slider('tone','Action brightness',20,90,45);},model=>model.brand==='blue'&&(model.sat??70)<=35&&(model.tone??45)>=70,'In Swain\'s examples blue supports professionalism. Lower surrounding saturation subdues energy, while brighter action directs attention.','Three different properties have different jobs. Check the course association, the image\'s vividness, and the action\'s lightness separately.','W9S18 p21-22, p36-39')
+  ]);
+  STUDIOS['color-story']=(c,m,p,d)=>workshop('color-story',c,m,p,d,[
+    worked('palette-relationships','See continuity and tension in the palette','Compare neighboring hues with opposing hues. The composition stays the same.',model=>moodPalette(model.scheme==='opposite'?[{base:'#38674e',accent:'#c8506c'},{base:'#b44c68',accent:'#3d8057'},{base:'#38674e',accent:'#c8506c'}]:['#31516c','#356b72','#4b8278']),({buttons})=>buttons('scheme',[['neighbors','Neighboring palette'],['opposite','Opposing palette']]),model=>model.scheme==='opposite'?'Complementary hues sit opposite each other and create more hue contrast. In Amélie, saturated red and green mirror psychological tension.':'Analogous hues are neighbors. They minimize hue contrast and support continuity, calm, and flow.',model=>(model.seen||[]).length===2,'W9S18 p40-41'),
+    worked('source-story-worlds','Color can distinguish narrative worlds','Compare two internally coherent palettes, then compare a single world with internal complementary tension.',model=>model.case==='amelie'?moodPalette([{base:'#2f684c',accent:'#cf536c'},{base:'#bb4b67',accent:'#3d8057'},{base:'#376d52',accent:'#cf536c'}],['Inner life','Tension','Outer world']):moodPalette(['#365d7a','#5c7b8a','#bb8a4d'],['Policy world','Detached','Human struggle']),({buttons})=>buttons('case',[['traffic','Traffic: two worlds'],['amelie','Amélie: inner tension']]),model=>model.case==='amelie'?'Amélie uses vivid red-green tension within the visual world. The clash supports the character\'s intense inner life and lonely outer reality.':'Traffic separates cool, desaturated blues/cyans from warm golds, ambers, and oranges. Each world is internally analogous; their difference helps distinguish narratives.',model=>(model.seen||[]).length===2,'W9S18 p41-43'),
+    task('construct-arc','Construct a purposeful three-frame arc','The story begins in calm routine, reaches emotional conflict, and ends with stable connection. Choose a palette relationship for each frame.',model=>moodPalette([model.first==='clash'?{base:'#356b50',accent:'#cc4f68'}:'#416e7a',model.middle==='clash'?{base:'#356b50',accent:'#cc4f68'}:'#4a7d74',model.last==='clash'?{base:'#356b50',accent:'#cc4f68'}:'#6d8d79']),({select})=>{const options=[['near','Blue/teal/green neighbors'],['clash','Saturated red/green pair']];select('first','Opening frame',options);select('middle','Conflict frame',options);select('last','Resolution frame',options);},model=>model.first==='near'&&model.middle==='clash'&&model.last==='near','A coherent arc uses affinity to establish routine, contrast for conflict, and affinity again for stability. The choices follow this brief, not a universal rule for every story.','Compare the relationship within each frame with its narrative job. Changing hues without a reason does not create an emotional arc.','W9S18 p37, p40-43'),
+    task('new-worlds','Distinguish two worlds without random color jumps','A new film alternates distant office policy with immediate fieldwork. Construct consistent palettes for each setting.',model=>moodPalette([model.office==='cool'?'#40657e':'#bc8b4e',model.field==='warm'?'#bc8b4e':'#40657e',model.office==='cool'?'#4b7185':'#bd8f55'],['Office','Field','Office return']),({select})=>{const opts=[['cool','Cool blues and cyans'],['warm','Warm golds and ambers']];select('office','Office palette',opts);select('field','Field palette',opts);},model=>model.office==='cool'&&model.field==='warm','This applies Swain\'s Traffic example: consistent palettes identify separate worlds while their contrast communicates a different human experience.','Keep each world internally coherent and align the chosen palette with the specific course example.','W9S18 p42')
+  ]);
+  STUDIOS.movement=(c,m,p,d)=>workshop('movement',c,m,p,d,[
+    worked('three-sources','Three ways to move the viewer through a frame','Compare a moving subject, a changing camera frame, and a change in what the eye attends to.',model=>motionScene({method:model.method,focus:'action'}),({buttons})=>buttons('method',[['object','Subject moves'],['camera','Frame moves closer'],['attention','Emphasis moves to action']]),model=>model.method==='object'?'Object movement: the subject physically moves within the frame. Movement attracts attention first, so an irrelevant moving object can steal focus. The dashed path preserves the motion information.':model.method==='camera'?'Camera movement changes our view of a still subject. A push-in can emphasize detail or convey intimacy and tension.':'Point-of-attention movement is the viewer\'s eye being guided between important parts of a frame. Objects can remain still.',model=>(model.seen||[]).length===3,'W9S18 p44-47'),
+    worked('induced-motion','When actual and perceived movement differ','Fix your eyes on the dot in the stationary window. The adjacent train moves. Then reveal the physical motion.',model=>trainScene(model.reference==='reveal'),({buttons})=>buttons('reference',[['watch','Watch from the fixed window'],['reveal','Reveal the actual motion']]),model=>model.reference==='reveal'?'The neighboring train actually moves left. Your fixed train can feel as though it moves right. Induced movement transfers motion to a nearby stationary object because we judge movement relatively.':'The stationary frame and moving surroundings create a competing reference. Swain uses this relative-motion illusion to express psychological experience.',model=>(model.seen||[]).length===2,'W9S18 p48'),
+    task('choose-motion-source','Reveal a new detail without moving the product','The product must remain still, but the viewer needs to inspect its surface more closely. Construct the reveal.',model=>motionScene({method:model.method}),({buttons})=>buttons('method',[['object','Move the subject across the scene'],['camera','Bring the camera frame closer'],['attention','Highlight the signup action']]),model=>model.method==='camera','Closer camera framing reveals detail in a still subject. The other controls can direct attention but do not create this closer view.','Match the mechanism to the visual result: a moving subject, a closer frame, and a focus cue do different jobs.','W9S18 p45-47'),
+    task('coordinate-paths','Make a two-person walk feel continuous','Set direction and pace for a calm, coherent travel sequence. Examine both paths before checking.',model=>motionPaths(model),({select,slider})=>{select('direction','Direction relationship',[['opposed','Opposing directions'],['together','Same direction']]);slider('a','Person A pace',1,4,2);slider('b','Person B pace',1,4,3);},model=>model.direction==='together'&&(model.a??2)===(model.b??3),'Matched direction and pace create affinity, stability, and flow. Conflicting directions or abrupt pace differences create contrast and tension.','Compare both subjects, not only one speed: continuity depends on their relationship.','W9S18 p49'),
+    task('induced-reference','Separate physical motion from apparent self-motion','Inspect a new trial from the fixed viewing frame. Use the visible trajectory to distinguish physical motion from possible induced self-motion.',()=>trainScene(false),({select})=>{select('actual','Physical movement',[['ours','Our train moves right'],['neighbor','Neighbor moves left']]);select('appears','Possible induced impression',[['ours','Our train seems to move right'],['neighbor','Our train seems to move left']]);},model=>model.actual==='neighbor'&&model.appears==='ours','The moving neighbor is the physical source. Relative motion can make the stationary observer\'s train appear to move in the opposite direction.','Distinguish what moves in the physical demonstration from what the fixed observer may perceive.','W9S18 p48')
+  ]);
+  function rhythmDomains(model){
+    if(model.domain==='still')return frame(`<rect width="360" height="222" fill="#233c46"/>`+[35,90,145,200,255,310].map((x,i)=>`<rect x="${x}" y="70" width="19" height="${i===4&&model.pattern==='break'?100:65}" fill="${i===4&&model.pattern==='break'?'#f4b24a':'#70b9a3'}"/>`).join('')+text(15,200,'Repeated spacing can create rhythm without motion',13),'Repeated still objects');
+    if(model.domain==='moving')return motionPaths({direction:'together',a:2,b:2});
+    return cutsScene([1,1,1,1]);
+  }
+  STUDIOS.rhythm=(c,m,p,d)=>workshop('rhythm',c,m,p,d,[
+    worked('sources-and-tools','Rhythm is more than how fast a video cuts','Inspect rhythm in still objects, repeated movement, and editing.',model=>rhythmDomains(model),({buttons})=>buttons('domain',[['still','Stationary repetition'],['moving','Repeated movement'],['edits','Shot sequence']]),model=>model.domain==='still'?'Repetition establishes an expectation through spacing or recurring forms. A still image can have visual rhythm.':model.domain==='moving'?'Repeated motion establishes a beat. Alternation is a recurring back-and-forth pattern, such as one subject then another.':'Editing has repetition, tempo (pace), and alternation (such as wide/close/wide/close). Consistent patterns create affinity; disruptions create contrast.',model=>(model.seen||[]).length===3,'W9S18 p50-53'),
+    worked('speed-versus-change','A fast beat can still be regular','Watch the cuts and compare their timelines. Distinguish the pace from a sudden change in that pace.',model=>cutsScene(model.tempo==='change'?[1,1,1,.25]:model.tempo==='fast'?[.5,.5,.5,.5]:[1,1,1,1]),({buttons})=>buttons('tempo',[['regular','One-second cuts'],['fast','Half-second cuts'],['change','Long cuts, then a short burst']]),model=>model.tempo==='change'?'The abrupt change disrupts an established tempo and creates contrast. Earlier repetition makes the disruption perceptible.':model.tempo==='fast'?'These cuts are faster but remain equally timed: regular rhythm at a faster tempo. Fast can evoke urgency; speed and consistency are different properties.':'Tempo is the pace of events. Slow can convey tension or grandeur; consistent timing provides a predictable baseline.',model=>(model.seen||[]).length===3,'W9S18 p51-52'),
+    task('build-turning-point','Edit the moment a storm interrupts a hike','Build a steady opening for three shots, then make the fourth shot disrupt that established pace.',model=>cutsScene([Number(model.t0??1),Number(model.t1??1),Number(model.t2??1),Number(model.t3??1)]),({select})=>{for(let i=0;i<4;i++)select(`t${i}`,`Shot ${i+1} duration`,[['1','1 second'],['2','2 seconds'],['0.5','0.5 seconds'],['0.25','0.25 seconds']]);},model=>Number(model.t0)===Number(model.t1)&&Number(model.t1)===Number(model.t2)&&Number(model.t3)<Number(model.t2),'The first three shots establish a regular tempo. The shorter fourth interrupts it, marking the story change.','A contrast needs an established expectation. Check the opening pattern and the change at the fourth shot separately.','W9S18 p51-52'),
+    task('construct-alternation','Build a new shot pattern with a purposeful break','Establish wide/close alternation for three views. On the last shot, stop the alternation and hold the wide landscape for at least two seconds.',model=>cutsScene([1,1,1,Number(model.lastTime??1)],[model.s0||'Wide',model.s1||'Wide',model.s2||'Wide',model.s3||'Close']),({select})=>{for(let i=0;i<4;i++)select(`s${i}`,`Shot ${i+1} view`,[['Wide','Wide landscape'],['Close','Close subject']]);select('lastTime','Last shot duration',[['1','1 second'],['2','2 seconds'],['3','3 seconds']]);},model=>model.s0==='Wide'&&model.s1==='Close'&&model.s2==='Wide'&&model.s3==='Wide'&&Number(model.lastTime)>=2,'Wide/close/wide establishes alternation. Repeating and holding the wide view breaks the expected close shot and changes emotional pacing.','Build the recurring relationship before breaking it. Both shot type and duration should serve the final landscape moment.','W9S18 p52-53'),
+    task('steady-new-sequence','Repair a new sequence without prescribing its speed','This tutorial has uneven shot timing. Repair the complete sequence so every interval is consistent; no particular speed is prescribed.',model=>cutsScene([Number(model.t0??1),Number(model.t1??2),Number(model.t2??1),Number(model.t3??2)]),({select})=>{for(let i=0;i<4;i++)select(`t${i}`,`Shot ${i+1} duration`,[['1','1 second'],['2','2 seconds'],['0.5','0.5 seconds']]);},model=>[model.t0,model.t1,model.t2,model.t3].every(value=>value!==undefined&&Number(value)===Number(model.t0)),'Affinity in tempo is consistency, not automatically slowness. A stable fast sequence and a stable slow sequence differ in pace but share regularity.','Do not confuse “slow” with “regular.” Compare every interval in the whole sequence.','W9S18 p51-53',{t0:'1',t1:'2',t2:'1',t3:'2'})
+  ]);
 })();

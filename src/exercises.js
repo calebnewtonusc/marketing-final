@@ -1,4 +1,4 @@
-function renderExercise(task, onResult, onPeek = () => {}) {
+function renderExercise(task, onResult, onPeek = () => {}, options = {}) {
   if (!document.getElementById("exercise-style")) {
     const style = document.createElement("style");
     style.id = "exercise-style";
@@ -42,7 +42,7 @@ function renderExercise(task, onResult, onPeek = () => {}) {
   host.appendChild(error);
   let submitted = false,
     peeked = false;
-  function submit(ok) {
+  function submit(ok, detail = {}) {
     if (submitted) return;
     submitted = true;
     error.textContent = "";
@@ -59,7 +59,7 @@ function renderExercise(task, onResult, onPeek = () => {}) {
       ),
     );
     host.appendChild(result);
-    onResult(ok);
+    onResult(ok, detail);
   }
   function button(label, handler, className = "ex-option") {
     const element = create("button", className, label);
@@ -116,7 +116,187 @@ function renderExercise(task, onResult, onPeek = () => {}) {
       }
     return document.importNode(svg, true);
   }
-  if (task.type === "tap") {
+  if (task.type === "bundle") {
+    const responses = { ...(options.responses || {}) };
+    const changed = () =>
+      options.onChange?.(JSON.parse(JSON.stringify(responses)));
+    const drawing = task.svg && svgMarkup(task.svg);
+    if (drawing) {
+      drawing.style.width = "100%";
+      drawing.style.height = "auto";
+      stage.appendChild(drawing);
+    }
+    const fields = create("div", "ex-bundle");
+    stage.appendChild(fields);
+    task.parts.forEach((part, position) => {
+      const group = create("fieldset", "ex-bundle-part");
+      group.dataset.part = part.id;
+      group.style.cssText =
+        "border:1px solid #ffffff30;border-radius:9px;padding:12px;margin:14px 0;min-width:0";
+      group.appendChild(create("legend", "", `${position + 1}. ${part.label}`));
+      if (part.type === "number") {
+        const input = create("input");
+        input.type = "number";
+        input.inputMode = "decimal";
+        input.step = "any";
+        input.dataset.field = part.id;
+        input.setAttribute("aria-label", part.label);
+        input.value = responses[part.id] ?? "";
+        input.oninput = () => {
+          responses[part.id] = input.value;
+          changed();
+        };
+        group.appendChild(input);
+      } else if (part.type === "choice") {
+        const select = create("select");
+        select.dataset.field = part.id;
+        select.setAttribute("aria-label", part.label);
+        select.appendChild(new Option("Choose", ""));
+        shuffle(part.o.map((label, index) => ({ label, index }))).forEach(
+          ({ label, index }) =>
+            select.appendChild(new Option(label, String(index))),
+        );
+        select.value = responses[part.id] ?? "";
+        select.onchange = () => {
+          responses[part.id] = select.value;
+          changed();
+        };
+        group.appendChild(select);
+      } else if (part.type === "set") {
+        const selected = new Set(
+          Array.isArray(responses[part.id]) ? responses[part.id] : [],
+        );
+        shuffle(part.o.map((label, index) => ({ label, index }))).forEach(
+          ({ label, index }) => {
+            const choice = button(label, () => {
+              selected.has(index)
+                ? selected.delete(index)
+                : selected.add(index);
+              choice.setAttribute("aria-pressed", String(selected.has(index)));
+              responses[part.id] = [...selected];
+              changed();
+            });
+            choice.dataset.setItem = String(index);
+            choice.setAttribute("aria-pressed", String(selected.has(index)));
+            group.appendChild(choice);
+          },
+        );
+      } else if (part.type === "order") {
+        let order = Array.isArray(responses[part.id])
+          ? [...responses[part.id]]
+          : [];
+        const sequence = create("div", "ex-sequence");
+        const bank = create("div");
+        const orderItems = shuffle(
+          part.items.map((label, index) => ({ label, index })),
+        );
+        function paintOrder() {
+          sequence.replaceChildren();
+          bank.replaceChildren();
+          order.forEach((index, slot) => {
+            const item = button(`${slot + 1}. ${part.items[index]}`, () => {
+              order.splice(slot, 1);
+              responses[part.id] = [...order];
+              changed();
+              paintOrder();
+            });
+            item.dataset.slot = String(slot);
+            sequence.appendChild(item);
+          });
+          orderItems.forEach(({ label, index }) => {
+            const item = button(label, () => {
+              order.push(index);
+              responses[part.id] = [...order];
+              changed();
+              paintOrder();
+            });
+            item.dataset.orderItem = String(index);
+            item.disabled = order.includes(index);
+            bank.appendChild(item);
+          });
+        }
+        group.append(sequence, bank);
+        paintOrder();
+      }
+      fields.appendChild(group);
+    });
+    check(() => {
+      const incomplete = task.parts.some((part) => {
+        const value = responses[part.id];
+        if (part.type === "set")
+          return (
+            !Array.isArray(value) ||
+            !value.length ||
+            new Set(value).size !== value.length ||
+            value.some(
+              (index) =>
+                !Number.isInteger(index) || index < 0 || index >= part.o.length,
+            )
+          );
+        if (part.type === "order")
+          return (
+            !Array.isArray(value) ||
+            value.length !== part.items.length ||
+            new Set(value).size !== value.length ||
+            value.some(
+              (index) =>
+                !Number.isInteger(index) ||
+                index < 0 ||
+                index >= part.items.length,
+            )
+          );
+        if (part.type === "number")
+          return (
+            value === undefined ||
+            String(value).trim() === "" ||
+            !Number.isFinite(Number(value))
+          );
+        if (part.type === "choice")
+          return (
+            value === undefined ||
+            String(value).trim() === "" ||
+            !Number.isInteger(Number(value)) ||
+            Number(value) < 0 ||
+            Number(value) >= part.o.length
+          );
+        return value === undefined || String(value).trim() === "";
+      });
+      if (incomplete) {
+        error.textContent = "Complete every part before checking the case.";
+        return;
+      }
+      const components = task.parts.map((part) => {
+        const value = responses[part.id];
+        let ok;
+        if (part.type === "number")
+          ok =
+            Number.isFinite(Number(value)) &&
+            Math.abs(Number(value) - part.answer) <= (part.tolerance ?? 0.01);
+        else if (part.type === "choice") ok = Number(value) === part.a;
+        else if (part.type === "set")
+          ok =
+            value.length === part.answers.length &&
+            part.answers.every((index) => value.includes(index));
+        else ok = value.every((index, slot) => index === slot);
+        return { id: part.id, skill: part.skill, ok };
+      });
+      const detail = create("div", "ex-components");
+      components.forEach((component, index) =>
+        detail.appendChild(
+          create(
+            "p",
+            "",
+            `${component.ok ? "Correct" : "Revisit"}: ${task.parts[index].label}`,
+          ),
+        ),
+      );
+      host.appendChild(detail);
+      submit(
+        components.every((component) => component.ok),
+        { components, responses: JSON.parse(JSON.stringify(responses)) },
+      );
+    });
+  } else if (task.type === "tap") {
     function target(id, html, className = "ex-target") {
       const element = button("", () => submit(id === task.answer), className);
       element.dataset.target = id;

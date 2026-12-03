@@ -1,0 +1,1510 @@
+[
+  {
+    "id": "transfer-funnel-a",
+    "concept": "funnel",
+    "form": "a",
+    "type": "bundle",
+    "q": "Build FoldNest’s conversion path using Swain’s landing-page model.",
+    "givens": "A Facebook ad promises “A workshop in one cabinet.” The team wants launch reservations. Available page content includes two expected benefits, a surprising capability, a real-life use scene, and a shared purpose. All are supported by the product.",
+    "cite": "W9S18 p57-69",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "The ad earns curiosity; the page develops the promise through expected benefits, surprise, lived use, purpose, and a final measurable action. Strong clicks with weak reservations direct attention to the page or offer.",
+    "parts": [
+      {
+        "id": "path",
+        "skill": "funnel.path",
+        "label": "Choose the traffic route.",
+        "type": "choice",
+        "o": [
+          "Facebook ad → FoldNest landing page → reservation",
+          "Facebook ad → unrelated product directory → follow account",
+          "FoldNest mission page → Facebook ad → team biography"
+        ],
+        "a": 0
+      },
+      {
+        "id": "page",
+        "skill": "funnel.sequence",
+        "label": "Arrange the page sections in the course sequence.",
+        "type": "order",
+        "items": [
+          "A workshop in one cabinet + product image",
+          "First invitation to join the launch list",
+          "Keep tools organized / reclaim floor space",
+          "The cabinet unfolds into a full workbench",
+          "An apartment maker finishes a repair then folds it away",
+          "Make practical making possible in small homes",
+          "Final reservation invitation + button"
+        ]
+      },
+      {
+        "id": "surprise",
+        "skill": "funnel.section-purpose",
+        "label": "Which section changes expectations rather than repeating the opening promise?",
+        "type": "choice",
+        "o": [
+          "Keep tools organized / reclaim floor space",
+          "The cabinet unfolds into a full workbench",
+          "Make practical making possible in small homes"
+        ],
+        "a": 1
+      },
+      {
+        "id": "diagnose",
+        "skill": "funnel.diagnosis",
+        "label": "The ad attracts many clicks but almost nobody reserves. What is the first investigation?",
+        "type": "choice",
+        "o": [
+          "Whether the landing page delivers the ad promise and makes the offer compelling",
+          "Whether a broader audience can double the same clicks",
+          "Whether the brand should replace all customer scenes with its founding team"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-funnel-b",
+    "concept": "funnel",
+    "form": "b",
+    "type": "bundle",
+    "q": "Build RainRoute’s conversion path using Swain’s landing-page model.",
+    "givens": "A Facebook ad promises “Arrive dry without carrying an umbrella.” The team wants launch reservations. Available page content includes two expected benefits, a surprising capability, a real-life use scene, and a shared purpose. All are supported by the product.",
+    "cite": "W9S18 p57-69",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "The ad earns curiosity; the page develops the promise through expected benefits, surprise, lived use, purpose, and a final measurable action. Strong clicks with weak reservations direct attention to the page or offer.",
+    "parts": [
+      {
+        "id": "path",
+        "skill": "funnel.path",
+        "label": "Choose the traffic route.",
+        "type": "choice",
+        "o": [
+          "Facebook ad → RainRoute landing page → reservation",
+          "Facebook ad → unrelated product directory → follow account",
+          "RainRoute mission page → Facebook ad → team biography"
+        ],
+        "a": 0
+      },
+      {
+        "id": "page",
+        "skill": "funnel.sequence",
+        "label": "Arrange the page sections in the course sequence.",
+        "type": "order",
+        "items": [
+          "Arrive dry without carrying an umbrella + product image",
+          "First invitation to join the launch list",
+          "Hands stay free / bag stays dry",
+          "The cape becomes a picnic sheet",
+          "A commuter cycles to work and packs the dry cape",
+          "Make everyday cycling comfortable",
+          "Final reservation invitation + button"
+        ]
+      },
+      {
+        "id": "surprise",
+        "skill": "funnel.section-purpose",
+        "label": "Which section changes expectations rather than repeating the opening promise?",
+        "type": "choice",
+        "o": [
+          "Hands stay free / bag stays dry",
+          "The cape becomes a picnic sheet",
+          "Make everyday cycling comfortable"
+        ],
+        "a": 1
+      },
+      {
+        "id": "diagnose",
+        "skill": "funnel.diagnosis",
+        "label": "The ad attracts many clicks but almost nobody reserves. What is the first investigation?",
+        "type": "choice",
+        "o": [
+          "Whether the landing page delivers the ad promise and makes the offer compelling",
+          "Whether a broader audience can double the same clicks",
+          "Whether the brand should replace all customer scenes with its founding team"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-persona-a",
+    "concept": "persona",
+    "form": "a",
+    "type": "bundle",
+    "q": "Use interview evidence to guide a product for Noor.",
+    "givens": "Across eight interviews, people in Noor’s group share these observations (field-note order): completed a short workplace scheduling course; coordinates 18 volunteer shifts every week; can edit spreadsheet formulas; wants volunteers to stop missing their shifts. A second group mainly wants occasional printed summaries. The first group is the primary design target. Names and portraits illustrate the research model.",
+    "cite": "W8S15 p17-31",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Personas group observed needs and behaviors. Activities concern what users do; motivations explain why; aptitudes include education/training and capability to learn; skills are current product-domain abilities. Primary needs guide the product; secondary additions must preserve that fit.",
+    "parts": [
+      {
+        "id": "evidence",
+        "skill": "persona.evidence",
+        "label": "Which finding most directly supports the first product priority?",
+        "type": "choice",
+        "o": [
+          "Noor’s age and portrait",
+          "The repeated behavior “coordinates 18 volunteer shifts every week” linked to the goal “wants volunteers to stop missing their shifts”",
+          "The team prefers a fashionable interface"
+        ],
+        "a": 1
+      },
+      {
+        "id": "lenses",
+        "skill": "persona.research-lenses",
+        "label": "Place these observations in Activities → Motivations → Aptitudes → Skills order.",
+        "type": "order",
+        "items": [
+          "coordinates 18 volunteer shifts every week",
+          "wants volunteers to stop missing their shifts",
+          "completed a short workplace scheduling course",
+          "can edit spreadsheet formulas"
+        ]
+      },
+      {
+        "id": "priority",
+        "skill": "persona.design",
+        "label": "Choose the strongest initial feature focus.",
+        "type": "choice",
+        "o": [
+          "optional printable roster",
+          "one-tap shift confirmation and reminders",
+          "A configurable dashboard with every feature for both groups at once"
+        ],
+        "a": 1
+      },
+      {
+        "id": "secondary",
+        "skill": "persona.primary-secondary",
+        "label": "How should the team handle the other group?",
+        "type": "choice",
+        "o": [
+          "Add optional printable roster if it does not undermine one-tap shift confirmation and reminders",
+          "Replace one-tap shift confirmation and reminders with optional printable roster because both groups matter equally",
+          "Rename the same persona and call it a second research segment"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-persona-b",
+    "concept": "persona",
+    "form": "b",
+    "type": "bundle",
+    "q": "Use interview evidence to guide a product for Ivo.",
+    "givens": "Across eight interviews, people in Ivo’s group share these observations (field-note order): already sets phone alarms confidently; wants to avoid losing seedlings while at work; checks seed trays twice daily; can learn from a short illustrated lesson. A second group mainly wants occasional printed summaries. The first group is the primary design target. Names and portraits illustrate the research model.",
+    "cite": "W8S15 p17-31",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Personas group observed needs and behaviors. Activities concern what users do; motivations explain why; aptitudes include education/training and capability to learn; skills are current product-domain abilities. Primary needs guide the product; secondary additions must preserve that fit.",
+    "parts": [
+      {
+        "id": "evidence",
+        "skill": "persona.evidence",
+        "label": "Which finding most directly supports the first product priority?",
+        "type": "choice",
+        "o": [
+          "Ivo’s age and portrait",
+          "The repeated behavior “checks seed trays twice daily” linked to the goal “wants to avoid losing seedlings while at work”",
+          "The team prefers a fashionable interface"
+        ],
+        "a": 1
+      },
+      {
+        "id": "lenses",
+        "skill": "persona.research-lenses",
+        "label": "Place these observations in Activities → Motivations → Aptitudes → Skills order.",
+        "type": "order",
+        "items": [
+          "checks seed trays twice daily",
+          "wants to avoid losing seedlings while at work",
+          "can learn from a short illustrated lesson",
+          "already sets phone alarms confidently"
+        ]
+      },
+      {
+        "id": "priority",
+        "skill": "persona.design",
+        "label": "Choose the strongest initial feature focus.",
+        "type": "choice",
+        "o": [
+          "optional export for a gardening club",
+          "tray-specific watering alerts",
+          "A configurable dashboard with every feature for both groups at once"
+        ],
+        "a": 1
+      },
+      {
+        "id": "secondary",
+        "skill": "persona.primary-secondary",
+        "label": "How should the team handle the other group?",
+        "type": "choice",
+        "o": [
+          "Add optional export for a gardening club if it does not undermine tray-specific watering alerts",
+          "Replace tray-specific watering alerts with optional export for a gardening club because both groups matter equally",
+          "Rename the same persona and call it a second research segment"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-hero-a",
+    "concept": "hero",
+    "form": "a",
+    "type": "bundle",
+    "q": "Reconstruct a complete product story from the supplied storyboard.",
+    "givens": "A pop-up baker wants to serve a Saturday market without waste. The problem: guesses quantities and runs out of best sellers. Product: BatchMap shows it understands unpredictable market demand. The proposed scenes below are all factual possibilities for this fictional product.",
+    "cite": "W10S20 p31-39, p58, p157",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "The customer, problem, guide, plan, action, overcoming, and success form one coherent story. Show action and obstacles in detail, then the changed life. Campbell’s broader pattern is departure, initiation, return.",
+    "parts": [
+      {
+        "id": "story",
+        "skill": "hero.storybrand-seven",
+        "label": "Arrange all seven scenes using the course StoryBrand sequence.",
+        "type": "order",
+        "items": [
+          "A pop-up baker wants to serve a Saturday market without waste",
+          "guesses quantities and runs out of best sellers",
+          "BatchMap shows it understands unpredictable market demand",
+          "Enter last week’s sales, set tomorrow’s stall, review a batch plan",
+          "The baker starts a market plan",
+          "She adjusts for rain and the app recalculates quantities",
+          "She closes with satisfied shoppers and little unsold stock"
+        ]
+      },
+      {
+        "id": "casting",
+        "skill": "hero.roles",
+        "label": "Choose the casting that keeps this story coherent.",
+        "type": "choice",
+        "o": [
+          "A pop-up baker drives the story; the product supports the customer",
+          "The product drives the story; A pop-up baker supplies an endorsement",
+          "The founder drives the story; the customer appears only at the end"
+        ],
+        "a": 0
+      },
+      {
+        "id": "frames",
+        "skill": "hero.visual-proof",
+        "label": "Select the two scenes that deserve most of the demonstration frames.",
+        "type": "set",
+        "o": [
+          "A logo animation and team slogan",
+          "The baker starts a market plan",
+          "She adjusts for rain and the app recalculates quantities",
+          "She closes with satisfied shoppers and little unsold stock"
+        ],
+        "answers": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": "journey",
+        "skill": "hero.journey",
+        "label": "Arrange Campbell’s three broad movements.",
+        "type": "order",
+        "items": [
+          "Departure from the familiar",
+          "Initiation through unfamiliar challenges",
+          "Return transformed"
+        ]
+      },
+      {
+        "id": "balance",
+        "skill": "hero.reason-emotion",
+        "label": "Which closing edit best connects proof and feeling?",
+        "type": "choice",
+        "o": [
+          "A long feature specification with no customer outcome",
+          "Show the resolved obstacle, then she closes with satisfied shoppers and little unsold stock",
+          "A smiling customer without showing how the obstacle was resolved"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-hero-b",
+    "concept": "hero",
+    "form": "b",
+    "type": "bundle",
+    "q": "Reconstruct a complete product story from the supplied storyboard.",
+    "givens": "A community choir leader wants to start rehearsals with everyone ready. The problem: members practice different versions of the score. Product: ChorusKit offers a shared rehearsal workspace. The proposed scenes below are all factual possibilities for this fictional product.",
+    "cite": "W10S20 p31-39, p58, p157",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "The customer, problem, guide, plan, action, overcoming, and success form one coherent story. Show action and obstacles in detail, then the changed life. Campbell’s broader pattern is departure, initiation, return.",
+    "parts": [
+      {
+        "id": "story",
+        "skill": "hero.storybrand-seven",
+        "label": "Arrange all seven scenes using the course StoryBrand sequence.",
+        "type": "order",
+        "items": [
+          "A community choir leader wants to start rehearsals with everyone ready",
+          "members practice different versions of the score",
+          "ChorusKit offers a shared rehearsal workspace",
+          "Upload the score, assign parts, send practice links",
+          "The leader creates a rehearsal room",
+          "A late score correction updates every member’s assigned part",
+          "The choir begins together and enjoys the rehearsal"
+        ]
+      },
+      {
+        "id": "casting",
+        "skill": "hero.roles",
+        "label": "Choose the casting that keeps this story coherent.",
+        "type": "choice",
+        "o": [
+          "A community choir leader drives the story; the product supports the customer",
+          "The product drives the story; A community choir leader supplies an endorsement",
+          "The founder drives the story; the customer appears only at the end"
+        ],
+        "a": 0
+      },
+      {
+        "id": "frames",
+        "skill": "hero.visual-proof",
+        "label": "Select the two scenes that deserve most of the demonstration frames.",
+        "type": "set",
+        "o": [
+          "A logo animation and team slogan",
+          "The leader creates a rehearsal room",
+          "A late score correction updates every member’s assigned part",
+          "The choir begins together and enjoys the rehearsal"
+        ],
+        "answers": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": "journey",
+        "skill": "hero.journey",
+        "label": "Arrange Campbell’s three broad movements.",
+        "type": "order",
+        "items": [
+          "Departure from the familiar",
+          "Initiation through unfamiliar challenges",
+          "Return transformed"
+        ]
+      },
+      {
+        "id": "balance",
+        "skill": "hero.reason-emotion",
+        "label": "Which closing edit best connects proof and feeling?",
+        "type": "choice",
+        "o": [
+          "A long feature specification with no customer outcome",
+          "Show the resolved obstacle, then the choir begins together and enjoys the rehearsal",
+          "A smiling customer without showing how the obstacle was resolved"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-media-a",
+    "concept": "media",
+    "form": "a",
+    "type": "bundle",
+    "q": "Interpret PocketPress’s channel mix and campaign evidence.",
+    "givens": "PocketPress publishes a repair guide on its own website; a craft newsletter independently recommends the guide; and pays a creator to demonstrate the press. The purchased promotion costs $240. It produces $840 in ad-attributed revenue. Total company revenue is $4,000; product and fulfillment costs have not yet been deducted.",
+    "cite": "W11S21 p18-20",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Category follows control and payment, even on the same platform. RoAS is attributed revenue divided by ad spend, times 100. Revenue return does not establish net profit or eliminate risk.",
+    "parts": [
+      {
+        "id": "classify",
+        "skill": "media.categories",
+        "label": "Place the events in Owned → Earned → Paid order.",
+        "type": "order",
+        "items": [
+          "publishes a repair guide on its own website",
+          "a craft newsletter independently recommends the guide",
+          "pays a creator to demonstrate the press"
+        ]
+      },
+      {
+        "id": "control",
+        "skill": "media.control",
+        "label": "Which statement explains why the last event differs from the independent recommendation?",
+        "type": "choice",
+        "o": [
+          "The platform determines category regardless of payment",
+          "Purchased exposure is paid; the independent recommendation was unpaid",
+          "Any creator mention is earned even when commissioned"
+        ],
+        "a": 1
+      },
+      {
+        "id": "roas",
+        "skill": "media.roas",
+        "label": "Calculate campaign RoAS as a percentage.",
+        "type": "number",
+        "answer": 350,
+        "tolerance": 0.01
+      },
+      {
+        "id": "interpret",
+        "skill": "media.claim-limits",
+        "label": "Which conclusion fits the evidence and course claim?",
+        "type": "choice",
+        "o": [
+          "350% RoAS means the company earned 350% net profit",
+          "350% exceeds Swain’s 300% shorthand, while costs and business risk still need examination",
+          "Total company revenue proves the campaign generated every sale"
+        ],
+        "a": 1
+      },
+      {
+        "id": "kpi",
+        "skill": "media.kpi",
+        "label": "For a prelaunch email page, which paired indicators distinguish ad interest from next-step intent?",
+        "type": "choice",
+        "o": [
+          "Likes and total company revenue",
+          "CTR and authentic email CVR",
+          "Follower count and impression frequency"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-media-b",
+    "concept": "media",
+    "form": "b",
+    "type": "bundle",
+    "q": "Interpret TrailTune’s channel mix and campaign evidence.",
+    "givens": "TrailTune posts route tips on its own social account; a hiking club voluntarily reposts those tips; and boosts the same post for local hikers. The purchased promotion costs $160. It produces $560 in ad-attributed revenue. Total company revenue is $4,000; product and fulfillment costs have not yet been deducted.",
+    "cite": "W11S21 p18-20",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Category follows control and payment, even on the same platform. RoAS is attributed revenue divided by ad spend, times 100. Revenue return does not establish net profit or eliminate risk.",
+    "parts": [
+      {
+        "id": "classify",
+        "skill": "media.categories",
+        "label": "Place the events in Owned → Earned → Paid order.",
+        "type": "order",
+        "items": [
+          "posts route tips on its own social account",
+          "a hiking club voluntarily reposts those tips",
+          "boosts the same post for local hikers"
+        ]
+      },
+      {
+        "id": "control",
+        "skill": "media.control",
+        "label": "Which statement explains why the last event differs from the independent recommendation?",
+        "type": "choice",
+        "o": [
+          "The platform determines category regardless of payment",
+          "Purchased exposure is paid; the independent recommendation was unpaid",
+          "Any creator mention is earned even when commissioned"
+        ],
+        "a": 1
+      },
+      {
+        "id": "roas",
+        "skill": "media.roas",
+        "label": "Calculate campaign RoAS as a percentage.",
+        "type": "number",
+        "answer": 350,
+        "tolerance": 0.01
+      },
+      {
+        "id": "interpret",
+        "skill": "media.claim-limits",
+        "label": "Which conclusion fits the evidence and course claim?",
+        "type": "choice",
+        "o": [
+          "350% RoAS means the company earned 350% net profit",
+          "350% exceeds Swain’s 300% shorthand, while costs and business risk still need examination",
+          "Total company revenue proves the campaign generated every sale"
+        ],
+        "a": 1
+      },
+      {
+        "id": "kpi",
+        "skill": "media.kpi",
+        "label": "For a prelaunch email page, which paired indicators distinguish ad interest from next-step intent?",
+        "type": "choice",
+        "o": [
+          "Likes and total company revenue",
+          "CTR and authentic email CVR",
+          "Follower count and impression frequency"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-fb-ad-a",
+    "concept": "fb-ad",
+    "form": "a",
+    "type": "bundle",
+    "q": "Assemble and evaluate LensLoop’s Facebook ad.",
+    "givens": "Unplaced ad assets from the creative folder, in arbitrary order: “Portable repair mat; launch this spring”; “A watch repairer finds a screw on an illuminated magnetic mat”; “Learn More”; “LensLoop”; “Keep every tiny part in sight”; “Tired of losing small screws during a repair?”. No finished ad layout is supplied. Apply W11S21’s anatomy and attention priority.",
+    "cite": "W11S21 p28, p31-32",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Anatomy identifies six slots; the viewer’s attention order differs from physical placement. A visible customer use and aligned headline make the promise coherent before supporting text and action.",
+    "parts": [
+      {
+        "id": "anatomy",
+        "skill": "fb-ad.six-parts",
+        "label": "Place assets into Page name → Primary text → Image/video → Headline → Description → CTA slots.",
+        "type": "order",
+        "items": [
+          "LensLoop",
+          "Tired of losing small screws during a repair?",
+          "A watch repairer finds a screw on an illuminated magnetic mat",
+          "Keep every tiny part in sight",
+          "Portable repair mat; launch this spring",
+          "Learn More"
+        ]
+      },
+      {
+        "id": "scan",
+        "skill": "fb-ad.attention",
+        "label": "Arrange the design priorities by the course’s expected attention sequence.",
+        "type": "order",
+        "items": [
+          "Image or video",
+          "Headline",
+          "Primary text",
+          "Remaining supporting details"
+        ]
+      },
+      {
+        "id": "revision",
+        "skill": "fb-ad.coherence",
+        "label": "The visual currently shows a founder at a desk. Which complete edit best develops the supplied promise?",
+        "type": "choice",
+        "o": [
+          "Use a watch repairer finds a screw on an illuminated magnetic mat; keep “Keep every tiny part in sight”; use “Learn More” for the matching next step",
+          "Keep the founder portrait; use “Keep every tiny part in sight”; move the benefit into the description only",
+          "Use a watch repairer finds a screw on an illuminated magnetic mat; replace the headline with a broad company mission; remove the next step"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-fb-ad-b",
+    "concept": "fb-ad",
+    "form": "b",
+    "type": "bundle",
+    "q": "Assemble and evaluate FreshFold’s Facebook ad.",
+    "givens": "Unplaced ad assets from the creative folder, in arbitrary order: “Bring lunch home without a bag full of containers.”; “Sign Up”; “A full lunch. A flatter bag.”; “A commuter folds an emptied lunch box flat beside a laptop”; “FreshFold”; “Reusable folding box; early access available”. No finished ad layout is supplied. Apply W11S21’s anatomy and attention priority.",
+    "cite": "W11S21 p28, p31-32",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Anatomy identifies six slots; the viewer’s attention order differs from physical placement. A visible customer use and aligned headline make the promise coherent before supporting text and action.",
+    "parts": [
+      {
+        "id": "anatomy",
+        "skill": "fb-ad.six-parts",
+        "label": "Place assets into Page name → Primary text → Image/video → Headline → Description → CTA slots.",
+        "type": "order",
+        "items": [
+          "FreshFold",
+          "Bring lunch home without a bag full of containers.",
+          "A commuter folds an emptied lunch box flat beside a laptop",
+          "A full lunch. A flatter bag.",
+          "Reusable folding box; early access available",
+          "Sign Up"
+        ]
+      },
+      {
+        "id": "scan",
+        "skill": "fb-ad.attention",
+        "label": "Arrange the design priorities by the course’s expected attention sequence.",
+        "type": "order",
+        "items": [
+          "Image or video",
+          "Headline",
+          "Primary text",
+          "Remaining supporting details"
+        ]
+      },
+      {
+        "id": "revision",
+        "skill": "fb-ad.coherence",
+        "label": "The visual currently shows a founder at a desk. Which complete edit best develops the supplied promise?",
+        "type": "choice",
+        "o": [
+          "Use a commuter folds an emptied lunch box flat beside a laptop; keep “A full lunch. A flatter bag.”; use “Sign Up” for the matching next step",
+          "Keep the founder portrait; use “A full lunch. A flatter bag.”; move the benefit into the description only",
+          "Use a commuter folds an emptied lunch box flat beside a laptop; replace the headline with a broad company mission; remove the next step"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-funnel-stages-a",
+    "concept": "funnel-stages",
+    "form": "a",
+    "type": "bundle",
+    "q": "Plan messages for different visitors considering a portable espresso maker.",
+    "givens": "Interview statements in collection order: Has watched this maker’s demo and asks about cleaning; Has never considered why campsite coffee tastes weak; Trusts this maker and waits for a launch offer; Complains that campsite coffee tastes weak; Compares portable brewing methods but knows no brands. These are awareness signals, not guaranteed purchase predictions.",
+    "cite": "W11S21 p33-38",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "The five awareness levels become progressively more specific. Swain’s funnel stages overlap: attention, trust, and action are goals, rather than rigid one-to-one awareness boxes.",
+    "parts": [
+      {
+        "id": "awareness",
+        "skill": "funnel-stages.awareness",
+        "label": "Arrange the statements from least to most aware.",
+        "type": "order",
+        "items": [
+          "Has never considered why campsite coffee tastes weak",
+          "Complains that campsite coffee tastes weak",
+          "Compares portable brewing methods but knows no brands",
+          "Has watched this maker’s demo and asks about cleaning",
+          "Trusts this maker and waits for a launch offer"
+        ]
+      },
+      {
+        "id": "middle",
+        "skill": "funnel-stages.overlap",
+        "label": "Select all awareness levels included in Swain’s MOFU diagram.",
+        "type": "set",
+        "o": [
+          "Unaware",
+          "Problem aware",
+          "Solution aware",
+          "Product aware",
+          "Most aware"
+        ],
+        "answers": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "cold",
+        "skill": "funnel-stages.message",
+        "label": "What should a cold first-contact ad prioritize?",
+        "type": "choice",
+        "o": [
+          "A useful or intriguing introduction to earn attention",
+          "A loyalty offer assuming prior product trust",
+          "Detailed checkout instructions without context"
+        ],
+        "a": 0
+      },
+      {
+        "id": "ready",
+        "skill": "funnel-stages.message",
+        "label": "What best serves the final interviewee?",
+        "type": "choice",
+        "o": [
+          "A generic problem definition",
+          "A clear offer, relevant reassurance, and a direct next action",
+          "A comparison of categories that omits this product"
+        ],
+        "a": 1
+      },
+      {
+        "id": "overlap",
+        "skill": "funnel-stages.overlap-map",
+        "label": "Choose the complete course mapping.",
+        "type": "choice",
+        "o": [
+          "TOFU: unaware/problem/solution; MOFU: problem/solution/product; BOFU: product/most aware",
+          "TOFU: unaware only; MOFU: problem only; BOFU: solution/product/most aware",
+          "TOFU: unaware/problem; MOFU: solution only; BOFU: product only"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-funnel-stages-b",
+    "concept": "funnel-stages",
+    "form": "b",
+    "type": "bundle",
+    "q": "Plan messages for different visitors considering a renter-friendly window shade.",
+    "givens": "Interview statements in collection order: Compares ways to reduce glare without drilling; Has selected this shade and waits for the order link; Complains about glare on a laptop; Knows this shade and checks its dimensions; Has never thought about afternoon glare. These are awareness signals, not guaranteed purchase predictions.",
+    "cite": "W11S21 p33-38",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "The five awareness levels become progressively more specific. Swain’s funnel stages overlap: attention, trust, and action are goals, rather than rigid one-to-one awareness boxes.",
+    "parts": [
+      {
+        "id": "awareness",
+        "skill": "funnel-stages.awareness",
+        "label": "Arrange the statements from least to most aware.",
+        "type": "order",
+        "items": [
+          "Has never thought about afternoon glare",
+          "Complains about glare on a laptop",
+          "Compares ways to reduce glare without drilling",
+          "Knows this shade and checks its dimensions",
+          "Has selected this shade and waits for the order link"
+        ]
+      },
+      {
+        "id": "middle",
+        "skill": "funnel-stages.overlap",
+        "label": "Select all awareness levels included in Swain’s MOFU diagram.",
+        "type": "set",
+        "o": [
+          "Unaware",
+          "Problem aware",
+          "Solution aware",
+          "Product aware",
+          "Most aware"
+        ],
+        "answers": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "cold",
+        "skill": "funnel-stages.message",
+        "label": "What should a cold first-contact ad prioritize?",
+        "type": "choice",
+        "o": [
+          "A useful or intriguing introduction to earn attention",
+          "A loyalty offer assuming prior product trust",
+          "Detailed checkout instructions without context"
+        ],
+        "a": 0
+      },
+      {
+        "id": "ready",
+        "skill": "funnel-stages.message",
+        "label": "What best serves the final interviewee?",
+        "type": "choice",
+        "o": [
+          "A generic problem definition",
+          "A clear offer, relevant reassurance, and a direct next action",
+          "A comparison of categories that omits this product"
+        ],
+        "a": 1
+      },
+      {
+        "id": "overlap",
+        "skill": "funnel-stages.overlap-map",
+        "label": "Choose the complete course mapping.",
+        "type": "choice",
+        "o": [
+          "TOFU: unaware/problem/solution; MOFU: problem/solution/product; BOFU: product/most aware",
+          "TOFU: unaware only; MOFU: problem only; BOFU: solution/product/most aware",
+          "TOFU: unaware/problem; MOFU: solution only; BOFU: product only"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-super-ads-a",
+    "concept": "super-ads",
+    "form": "a",
+    "type": "bundle",
+    "q": "Build a coherent Super Ad for a portable document scanner.",
+    "givens": "The team has a small validation budget and one ad concept. The creative folder contains these verified lines in arbitrary order: “Scan a receipt in one pass without a flatbed”; “Join the launch list for an early-buyer discount”; “Paper receipts eating your travel bag?”. An unrelated lifestyle giveaway is also proposed.",
+    "cite": "W11S21 p40-45",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "A Super Ad begins with a TOFU hook and can combine MOFU reasons and BOFU action. The same customer and product must remain coherent throughout; the course example is evidence of one campaign, not a promise.",
+    "parts": [
+      {
+        "id": "jobs",
+        "skill": "super-ads.jobs",
+        "label": "Arrange the three lines from attention through persuasion to action.",
+        "type": "order",
+        "items": [
+          "Paper receipts eating your travel bag?",
+          "Scan a receipt in one pass without a flatbed",
+          "Join the launch list for an early-buyer discount"
+        ]
+      },
+      {
+        "id": "why",
+        "skill": "super-ads.budget",
+        "label": "Why choose this format for the case?",
+        "type": "choice",
+        "o": [
+          "It combines funnel jobs when a small test cannot sustain separate campaigns",
+          "It guarantees the course example’s cost per lead for every product",
+          "It lets the team omit a product reason because the hook does everything"
+        ],
+        "a": 0
+      },
+      {
+        "id": "coherence",
+        "skill": "super-ads.coherence",
+        "label": "Which proposed change most weakens interpretation of genuine product intent?",
+        "type": "choice",
+        "o": [
+          "Make the product difference visible in the image",
+          "Replace launch access with an unrelated high-value prize",
+          "Give the offer a clear next step"
+        ],
+        "a": 1
+      },
+      {
+        "id": "inspect",
+        "skill": "super-ads.evaluation",
+        "label": "Select the checks needed before treating the draft as a complete Super Ad.",
+        "type": "set",
+        "o": [
+          "A stranger has a reason to pay attention",
+          "The same customer sees a reason to choose the product",
+          "There is an aligned offer and next action",
+          "The draft reproduces Zero Breeze’s reported outcome"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transfer-super-ads-b",
+    "concept": "super-ads",
+    "form": "b",
+    "type": "bundle",
+    "q": "Build a coherent Super Ad for a wall-safe plant shelf.",
+    "givens": "The team has a small validation budget and one ad concept. The creative folder contains these verified lines in arbitrary order: “Reserve launch access for the first-batch offer”; “No floor space left for your plants?”; “Mount a shelf without drilling into rental walls”. An unrelated lifestyle giveaway is also proposed.",
+    "cite": "W11S21 p40-45",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "A Super Ad begins with a TOFU hook and can combine MOFU reasons and BOFU action. The same customer and product must remain coherent throughout; the course example is evidence of one campaign, not a promise.",
+    "parts": [
+      {
+        "id": "jobs",
+        "skill": "super-ads.jobs",
+        "label": "Arrange the three lines from attention through persuasion to action.",
+        "type": "order",
+        "items": [
+          "No floor space left for your plants?",
+          "Mount a shelf without drilling into rental walls",
+          "Reserve launch access for the first-batch offer"
+        ]
+      },
+      {
+        "id": "why",
+        "skill": "super-ads.budget",
+        "label": "Why choose this format for the case?",
+        "type": "choice",
+        "o": [
+          "It combines funnel jobs when a small test cannot sustain separate campaigns",
+          "It guarantees the course example’s cost per lead for every product",
+          "It lets the team omit a product reason because the hook does everything"
+        ],
+        "a": 0
+      },
+      {
+        "id": "coherence",
+        "skill": "super-ads.coherence",
+        "label": "Which proposed change most weakens interpretation of genuine product intent?",
+        "type": "choice",
+        "o": [
+          "Make the product difference visible in the image",
+          "Replace launch access with an unrelated high-value prize",
+          "Give the offer a clear next step"
+        ],
+        "a": 1
+      },
+      {
+        "id": "inspect",
+        "skill": "super-ads.evaluation",
+        "label": "Select the checks needed before treating the draft as a complete Super Ad.",
+        "type": "set",
+        "o": [
+          "A stranger has a reason to pay attention",
+          "The same customer sees a reason to choose the product",
+          "There is an aligned offer and next action",
+          "The draft reproduces Zero Breeze’s reported outcome"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transfer-audiences-a",
+    "concept": "audiences",
+    "form": "a",
+    "type": "bundle",
+    "q": "Choose a defensible audience test for a repairable commuter backpack.",
+    "givens": "Initial goal: new relevant customers, no subscriber or visitor data. Three available Core paths: A: all adults worldwide (12,000,000); B: US cities the company ships to, essential age/language, cycling + commuting (1,200,000); C: the same geography plus 11 required niche interests ANDed together (9,000). Later, the team has a useful list of purchasers and wants new people like them. Audience estimates are case givens, not current platform forecasts.",
+    "cite": "W11S22 p21-24, p42-44",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Core uses relevant chosen traits when data is absent. The course recommends roughly 500,000-3,000,000 people and a few naturally overlapping interests. Custom supports retargeting and exclusions; Lookalike finds new similar people, trading similarity for reach as size increases.",
+    "parts": [
+      {
+        "id": "path",
+        "skill": "audiences.filters",
+        "label": "Which initial path best fits the stated goal and course guidance?",
+        "type": "choice",
+        "o": [
+          "Path A",
+          "Path B",
+          "Path C"
+        ],
+        "a": 1
+      },
+      {
+        "id": "tradeoff",
+        "skill": "audiences.size",
+        "label": "Why is the strongest path preferable?",
+        "type": "choice",
+        "o": [
+          "The largest possible audience always makes delivery efficient",
+          "Relevant geography and a few overlapping interests preserve reach within the course’s approximate range",
+          "Eleven AND filters guarantee purchase intent even with little reach"
+        ],
+        "a": 1
+      },
+      {
+        "id": "new",
+        "skill": "audiences.types",
+        "label": "After the purchaser list exists, what best fits the new reach goal?",
+        "type": "choice",
+        "o": [
+          "Retarget only the purchaser list with a Custom Audience",
+          "Build a 1-2% Lookalike from the useful Custom seed, excluding existing purchasers",
+          "Use the purchaser emails as interests inside a Core Audience"
+        ],
+        "a": 1
+      },
+      {
+        "id": "retarget",
+        "skill": "audiences.custom",
+        "label": "If instead the goal becomes reminding previous site visitors, what changes?",
+        "type": "choice",
+        "o": [
+          "Use a Custom Audience from site interaction data",
+          "Use a Lookalike because its members are previous visitors",
+          "Remove all visitor data and rely only on worldwide age filters"
+        ],
+        "a": 0
+      },
+      {
+        "id": "expand",
+        "skill": "audiences.lookalike-size",
+        "label": "What tradeoff follows increasing the Lookalike percentage toward 10%?",
+        "type": "choice",
+        "o": [
+          "Greater reach with less close similarity than the smaller seed-based range",
+          "Fewer people with guaranteed higher purchase rates",
+          "No change because percentages describe only ad spending"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-audiences-b",
+    "concept": "audiences",
+    "form": "b",
+    "type": "bundle",
+    "q": "Choose a defensible audience test for a compact kitchen herb kit.",
+    "givens": "Initial goal: new relevant customers, no subscriber or visitor data. Three available Core paths: A: all adults worldwide (9,000,000); B: English-speaking UK regions the company serves, essential age/language, cooking + indoor gardening (850,000); C: the same geography plus 11 required niche interests ANDed together (7,000). Later, the team has a useful list of purchasers and wants new people like them. Audience estimates are case givens, not current platform forecasts.",
+    "cite": "W11S22 p21-24, p42-44",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Core uses relevant chosen traits when data is absent. The course recommends roughly 500,000-3,000,000 people and a few naturally overlapping interests. Custom supports retargeting and exclusions; Lookalike finds new similar people, trading similarity for reach as size increases.",
+    "parts": [
+      {
+        "id": "path",
+        "skill": "audiences.filters",
+        "label": "Which initial path best fits the stated goal and course guidance?",
+        "type": "choice",
+        "o": [
+          "Path A",
+          "Path B",
+          "Path C"
+        ],
+        "a": 1
+      },
+      {
+        "id": "tradeoff",
+        "skill": "audiences.size",
+        "label": "Why is the strongest path preferable?",
+        "type": "choice",
+        "o": [
+          "The largest possible audience always makes delivery efficient",
+          "Relevant geography and a few overlapping interests preserve reach within the course’s approximate range",
+          "Eleven AND filters guarantee purchase intent even with little reach"
+        ],
+        "a": 1
+      },
+      {
+        "id": "new",
+        "skill": "audiences.types",
+        "label": "After the purchaser list exists, what best fits the new reach goal?",
+        "type": "choice",
+        "o": [
+          "Retarget only the purchaser list with a Custom Audience",
+          "Build a 1-2% Lookalike from the useful Custom seed, excluding existing purchasers",
+          "Use the purchaser emails as interests inside a Core Audience"
+        ],
+        "a": 1
+      },
+      {
+        "id": "retarget",
+        "skill": "audiences.custom",
+        "label": "If instead the goal becomes reminding previous site visitors, what changes?",
+        "type": "choice",
+        "o": [
+          "Use a Custom Audience from site interaction data",
+          "Use a Lookalike because its members are previous visitors",
+          "Remove all visitor data and rely only on worldwide age filters"
+        ],
+        "a": 0
+      },
+      {
+        "id": "expand",
+        "skill": "audiences.lookalike-size",
+        "label": "What tradeoff follows increasing the Lookalike percentage toward 10%?",
+        "type": "choice",
+        "o": [
+          "Greater reach with less close similarity than the smaller seed-based range",
+          "Fewer people with guaranteed higher purchase rates",
+          "No change because percentages describe only ad spending"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-zero-budget-a",
+    "concept": "zero-budget",
+    "form": "a",
+    "type": "bundle",
+    "q": "Plan a zero-ad-spend traffic experiment for a repair-kit reservation page.",
+    "givens": "You have $0 cash, exactly four team hours, and seven calendar days. Goal: test two independently tracked, relevant distribution sources this week. Your mending community has approved a useful guide with a disclosed link. A relevant 18,000-follower mending creator knows your contributions and agrees to a 90-minute short Q&A, with permission to publish it and a voluntary share this week. A larger relevant community reviews new posts in 10 days. All plans are unpaid. Plan A: community guide 90 min + short Q&A 90 min + tracking setup 30 min + publishing/distribution 30 min. Plan B: richer filmed interview 180 min + community guide 90 min + tracking/publishing 30 min. Plan C: community guide 90 min + adapted guide for the larger community 90 min + tracking/publishing 60 min. A richer film could provide reusable future material; the larger group offers more potential reach. Your page and basic analytics are ready.",
+    "cite": "W12S24 p18-20; W13S25 p13-15",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Plan A requires 240 minutes and has two accessible sources this week. Plan B requires 300 minutes; Plan C fits the work budget but its second source cannot publish before the seven-day deadline. Relevant unpaid work still has time and access costs. Dream 100 relationships and featuring a creator can earn possible sharing, not guaranteed exposure. Distinct links and genuine emails support source comparisons.",
+    "parts": [
+      {
+        "id": "plan",
+        "skill": "zero-budget.constraints",
+        "label": "Which plan meets the experiment’s stated constraints?",
+        "type": "choice",
+        "o": [
+          "Plan A: guide and short Q&A",
+          "Plan B: richer interview and guide",
+          "Plan C: guides for two communities"
+        ],
+        "a": 0
+      },
+      {
+        "id": "relationship",
+        "skill": "zero-budget.dream100",
+        "label": "Reconstruct the relationship-first route.",
+        "type": "order",
+        "items": [
+          "List relevant people and communities holding the persona’s attention",
+          "Engage and contribute useful material",
+          "Invite a relevant person into your own useful content",
+          "Offer the finished feature for voluntary sharing"
+        ]
+      },
+      {
+        "id": "method",
+        "skill": "zero-budget.trojan-horse",
+        "label": "Which invitation applies the course’s Trojan Horse approach?",
+        "type": "choice",
+        "o": [
+          "Invite the creator to the agreed 90-minute short Q&A about practical mending techniques, with an optional share afterward",
+          "Ask for a promotional post before contributing anything",
+          "Purchase a placement but label it an interview"
+        ],
+        "a": 0
+      },
+      {
+        "id": "track",
+        "skill": "zero-budget.attribution",
+        "label": "How should the team distinguish traffic and leads from the two sources?",
+        "type": "choice",
+        "o": [
+          "Use one generic link and attribute all leads to the larger account",
+          "Give each source a distinct tracked link or UTM, retain its source with arrivals/signups, and count genuine emails",
+          "Count total followers as visits and use page likes as leads"
+        ],
+        "a": 1
+      },
+      {
+        "id": "interpret",
+        "skill": "zero-budget.evidence",
+        "label": "The forum yields 60 tracked arrivals and 15 genuine emails; the creator yields 100 arrivals and 10 genuine emails. Which report is supported?",
+        "type": "choice",
+        "o": [
+          "The creator’s larger audience proves stronger intent",
+          "The forum has 25% CVR versus 10% for the creator; keep source counts and investigate fit before generalizing",
+          "The creator owes another post because the first produced fewer leads"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-zero-budget-b",
+    "concept": "zero-budget",
+    "form": "b",
+    "type": "bundle",
+    "q": "Plan a zero-ad-spend traffic experiment for a balcony-growing waitlist.",
+    "givens": "You have $0 cash, exactly four team hours, and seven calendar days. Goal: test two independently tracked, relevant distribution sources this week. Your balcony gardening community has approved a useful guide with a disclosed link. A relevant 32,000-follower container gardener knows your contributions and agrees to a 90-minute short Q&A, with permission to publish it and a voluntary share this week. A larger relevant community reviews new posts in 10 days. All plans are unpaid. Plan A: community guide 90 min + short Q&A 90 min + tracking setup 30 min + publishing/distribution 30 min. Plan B: richer filmed interview 180 min + community guide 90 min + tracking/publishing 30 min. Plan C: community guide 90 min + adapted guide for the larger community 90 min + tracking/publishing 60 min. A richer film could provide reusable future material; the larger group offers more potential reach. Your page and basic analytics are ready.",
+    "cite": "W12S24 p18-20; W13S25 p13-15",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Plan A requires 240 minutes and has two accessible sources this week. Plan B requires 300 minutes; Plan C fits the work budget but its second source cannot publish before the seven-day deadline. Relevant unpaid work still has time and access costs. Dream 100 relationships and featuring a creator can earn possible sharing, not guaranteed exposure. Distinct links and genuine emails support source comparisons.",
+    "parts": [
+      {
+        "id": "plan",
+        "skill": "zero-budget.constraints",
+        "label": "Which plan meets the experiment’s stated constraints?",
+        "type": "choice",
+        "o": [
+          "Plan A: guide and short Q&A",
+          "Plan B: richer interview and guide",
+          "Plan C: guides for two communities"
+        ],
+        "a": 0
+      },
+      {
+        "id": "relationship",
+        "skill": "zero-budget.dream100",
+        "label": "Reconstruct the relationship-first route.",
+        "type": "order",
+        "items": [
+          "List relevant people and communities holding the persona’s attention",
+          "Engage and contribute useful material",
+          "Invite a relevant person into your own useful content",
+          "Offer the finished feature for voluntary sharing"
+        ]
+      },
+      {
+        "id": "method",
+        "skill": "zero-budget.trojan-horse",
+        "label": "Which invitation applies the course’s Trojan Horse approach?",
+        "type": "choice",
+        "o": [
+          "Invite the creator to the agreed 90-minute short Q&A about balcony-growing techniques, with an optional share afterward",
+          "Ask for a promotional post before contributing anything",
+          "Purchase a placement but label it an interview"
+        ],
+        "a": 0
+      },
+      {
+        "id": "track",
+        "skill": "zero-budget.attribution",
+        "label": "How should the team distinguish traffic and leads from the two sources?",
+        "type": "choice",
+        "o": [
+          "Use one generic link and attribute all leads to the larger account",
+          "Give each source a distinct tracked link or UTM, retain its source with arrivals/signups, and count genuine emails",
+          "Count total followers as visits and use page likes as leads"
+        ],
+        "a": 1
+      },
+      {
+        "id": "interpret",
+        "skill": "zero-budget.evidence",
+        "label": "The forum yields 60 tracked arrivals and 15 genuine emails; the creator yields 100 arrivals and 10 genuine emails. Which report is supported?",
+        "type": "choice",
+        "o": [
+          "The creator’s larger audience proves stronger intent",
+          "The forum has 25% CVR versus 10% for the creator; keep source counts and investigate fit before generalizing",
+          "The creator owes another post because the first produced fewer leads"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-ctr-a",
+    "concept": "ctr",
+    "form": "a",
+    "type": "bundle",
+    "q": "Audit a new campaign before recommending the next experiment.",
+    "givens": "Day 1: 2,400 ad appearances, 48 landing-link clicks. Day 2: 3,600 appearances, 72 landing-link clicks. These non-overlapping days are the full campaign; repeat appearances count. Unique reach: 2,800; likes: 310; authentic emails: 30. Exclude a separate 400-appearance/20-click team preview from the campaign. The prelaunch plan recorded CTR ≥2% and email CVR ≥20% as targets. Use Swain’s tiers on the calculated percentage; no rounding into a different tier.",
+    "cite": "W13S25 p11-16; W11S22 p25, p27",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Use 120 campaign clicks and 6,000 campaign impressions; reach, likes, emails, and the preview are different records. CTR is 2%, High in Swain’s tiers. Email CVR is 25%; both stated targets were met.",
+    "parts": [
+      {
+        "id": "top",
+        "skill": "ctr.counts",
+        "label": "What count belongs above the fraction?",
+        "type": "number",
+        "answer": 120,
+        "tolerance": 0.01
+      },
+      {
+        "id": "bottom",
+        "skill": "ctr.counts",
+        "label": "What count belongs below the fraction?",
+        "type": "number",
+        "answer": 6000,
+        "tolerance": 0.01
+      },
+      {
+        "id": "rate",
+        "skill": "ctr.calculate",
+        "label": "Enter campaign CTR as a percentage.",
+        "type": "number",
+        "answer": 2,
+        "tolerance": 0.01
+      },
+      {
+        "id": "benchmark",
+        "skill": "ctr.benchmark",
+        "label": "Which course tier applies?",
+        "type": "choice",
+        "o": [
+          "Excellent",
+          "High",
+          "Average",
+          "Needs revision"
+        ],
+        "a": 1
+      },
+      {
+        "id": "decision",
+        "skill": "ctr.diagnosis",
+        "label": "Which conclusion and next step fit the prelaunch targets?",
+        "type": "choice",
+        "o": [
+          "Both targets were met; preserve the baseline and test one defined improvement",
+          "CTR missed its target while the page converts 30%; test creative or targeting first",
+          "CTR proves nobody wants the product; abandon it immediately"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-ctr-b",
+    "concept": "ctr",
+    "form": "b",
+    "type": "bundle",
+    "q": "Audit a new campaign before recommending the next experiment.",
+    "givens": "Day 1: 5,000 ad appearances, 20 landing-link clicks. Day 2: 3,000 appearances, 20 landing-link clicks. These non-overlapping days are the full campaign; repeat appearances count. Unique reach: 3,700; likes: 180; authentic emails: 12. Exclude a separate 400-appearance/20-click team preview from the campaign. The prelaunch plan recorded CTR ≥2% and email CVR ≥20% as targets. Use Swain’s tiers on the calculated percentage; no rounding into a different tier.",
+    "cite": "W13S25 p11-16; W11S22 p25, p27",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Use 40 campaign clicks and 8,000 campaign impressions; reach, likes, emails, and the preview are different records. CTR is 0.5%, Needs revision in Swain’s tiers. Email CVR is 30%; improve the weak ad step before changing a page that converts visitors.",
+    "parts": [
+      {
+        "id": "top",
+        "skill": "ctr.counts",
+        "label": "What count belongs above the fraction?",
+        "type": "number",
+        "answer": 40,
+        "tolerance": 0.01
+      },
+      {
+        "id": "bottom",
+        "skill": "ctr.counts",
+        "label": "What count belongs below the fraction?",
+        "type": "number",
+        "answer": 8000,
+        "tolerance": 0.01
+      },
+      {
+        "id": "rate",
+        "skill": "ctr.calculate",
+        "label": "Enter campaign CTR as a percentage.",
+        "type": "number",
+        "answer": 0.5,
+        "tolerance": 0.01
+      },
+      {
+        "id": "benchmark",
+        "skill": "ctr.benchmark",
+        "label": "Which course tier applies?",
+        "type": "choice",
+        "o": [
+          "Excellent",
+          "High",
+          "Average",
+          "Needs revision"
+        ],
+        "a": 3
+      },
+      {
+        "id": "decision",
+        "skill": "ctr.diagnosis",
+        "label": "Which conclusion and next step fit the prelaunch targets?",
+        "type": "choice",
+        "o": [
+          "Both targets were met; preserve the baseline and test one defined improvement",
+          "CTR missed its target while the page converts 30%; test creative or targeting first",
+          "CTR proves nobody wants the product; abandon it immediately"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-cvr-a",
+    "concept": "cvr",
+    "form": "a",
+    "type": "bundle",
+    "q": "Clean the evidence and evaluate a new landing-page test.",
+    "givens": "The full campaign has 1,000 ad appearances and 40 tracked landing-link arrivals, with 110 unrelated social likes. The raw signup records are displayed below in timestamp order. Retain the first valid live target-user signup per email; compare addresses after trimming spaces and ignoring letter case. “Live” means a real target-user submission. Team tests and malformed addresses do not count. No other traffic entered this test. Before launch, the team set CTR ≥2% and email CVR ≥20%. Use Swain’s course tiers without rounding into another tier.",
+    "cite": "W13S25 p13-16; W11S22 p25, p27",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Retain r01, r02, r05, r06, r08, r10, r11, r13, r14: 9 genuine unique live emails. Normalize email case/spaces, retain only the first copy, and exclude malformed/test rows. 9/40 ×100 = 22.5% CVR. CTR is 4%. Both predeclared targets were met; Swain calls this High, validated, without guaranteeing business success.",
+    "parts": [
+      {
+        "id": "clean",
+        "skill": "cvr.records",
+        "label": "Select every record that should be retained.",
+        "type": "set",
+        "o": [
+          "r01 | 'ada@example.org' | live",
+          "r02 | 'ben@example.org' | live",
+          "r03 | ' ADA@example.org ' | live",
+          "r04 | 'tester@example.org' | team test",
+          "r05 | 'cora@example.org' | live",
+          "r06 | 'dev@example.org' | live",
+          "r07 | 'broken@' | live",
+          "r08 | 'elin@example.org' | live",
+          "r09 | 'ben@example.org' | live",
+          "r10 | 'faye@example.org' | live",
+          "r11 | 'gino@example.org' | live",
+          "r12 | 'test2@example.org' | team test",
+          "r13 | 'hana@example.org' | live",
+          "r14 | 'ivo@example.org' | live",
+          "r15 | 'CORA@example.org' | live"
+        ],
+        "answers": [
+          0,
+          1,
+          4,
+          5,
+          7,
+          9,
+          10,
+          12,
+          13
+        ]
+      },
+      {
+        "id": "top",
+        "skill": "cvr.counts",
+        "label": "What count belongs above the fraction?",
+        "type": "number",
+        "answer": 9,
+        "tolerance": 0.01
+      },
+      {
+        "id": "bottom",
+        "skill": "cvr.counts",
+        "label": "What count belongs below the fraction?",
+        "type": "number",
+        "answer": 40,
+        "tolerance": 0.01
+      },
+      {
+        "id": "rate",
+        "skill": "cvr.calculate",
+        "label": "Enter campaign email CVR as a percentage.",
+        "type": "number",
+        "answer": 22.5,
+        "tolerance": 0.01
+      },
+      {
+        "id": "decision",
+        "skill": "cvr.benchmark-diagnosis",
+        "label": "Which classification and action are supported?",
+        "type": "choice",
+        "o": [
+          "High, validated in Swain’s class framework; both targets met, retain the baseline without claiming guaranteed business success",
+          "Needs revision in Swain’s framework; ad interest is strong, so investigate the landing page or offer",
+          "Medium, promising; change the ad audience because page conversion alone proves targeting is wrong"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-cvr-b",
+    "concept": "cvr",
+    "form": "b",
+    "type": "bundle",
+    "q": "Clean the evidence and evaluate a new landing-page test.",
+    "givens": "The full campaign has 1,250 ad appearances and 50 tracked landing-link arrivals, with 110 unrelated social likes. The raw signup records are displayed below in timestamp order. Retain the first valid live target-user signup per email; compare addresses after trimming spaces and ignoring letter case. “Live” means a real target-user submission. Team tests and malformed addresses do not count. No other traffic entered this test. Before launch, the team set CTR ≥2% and email CVR ≥20%. Use Swain’s course tiers without rounding into another tier.",
+    "cite": "W13S25 p13-16; W11S22 p25, p27",
+    "hint": "Reconstruct the course framework, then apply it to the evidence in this case. Check each component before submitting.",
+    "why": "Retain r01, r03, r06, r07: 4 genuine unique live emails. Normalize email case/spaces, retain only the first copy, and exclude malformed/test rows. 4/50 ×100 = 8% CVR. CTR is 4%. Swain calls this Needs revision. Strong ad interest with weak page conversion directs the next test to the page or offer.",
+    "parts": [
+      {
+        "id": "clean",
+        "skill": "cvr.records",
+        "label": "Select every record that should be retained.",
+        "type": "set",
+        "o": [
+          "r01 | 'mira@example.org' | live",
+          "r02 | 'invalid.example.org' | live",
+          "r03 | 'noel@example.org' | live",
+          "r04 | ' MIRA@example.org ' | live",
+          "r05 | 'test@example.org' | team test",
+          "r06 | 'ola@example.org' | live",
+          "r07 | 'piya@example.org' | live",
+          "r08 | 'NOEL@example.org' | live",
+          "r09 | 'piya@example.org' | live",
+          "r10 | 'preview@example.org' | team test"
+        ],
+        "answers": [
+          0,
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "id": "top",
+        "skill": "cvr.counts",
+        "label": "What count belongs above the fraction?",
+        "type": "number",
+        "answer": 4,
+        "tolerance": 0.01
+      },
+      {
+        "id": "bottom",
+        "skill": "cvr.counts",
+        "label": "What count belongs below the fraction?",
+        "type": "number",
+        "answer": 50,
+        "tolerance": 0.01
+      },
+      {
+        "id": "rate",
+        "skill": "cvr.calculate",
+        "label": "Enter campaign email CVR as a percentage.",
+        "type": "number",
+        "answer": 8,
+        "tolerance": 0.01
+      },
+      {
+        "id": "decision",
+        "skill": "cvr.benchmark-diagnosis",
+        "label": "Which classification and action are supported?",
+        "type": "choice",
+        "o": [
+          "High, validated in Swain’s class framework; both targets met, retain the baseline without claiming guaranteed business success",
+          "Needs revision in Swain’s framework; ad interest is strong, so investigate the landing page or offer",
+          "Medium, promising; change the ad audience because page conversion alone proves targeting is wrong"
+        ],
+        "a": 1
+      }
+    ]
+  }
+]

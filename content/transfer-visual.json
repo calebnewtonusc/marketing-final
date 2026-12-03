@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "transfer-pillars-a",
+    "concept": "pillars",
+    "form": "a",
+    "type": "bundle",
+    "q": "Plan the visual system for this new scene.",
+    "givens": "A museum kiosk film shows a ceramic bowl on a lit plinth, a receding corridor, and visitors moving past. It must also fit a tall phone display.",
+    "cite": "W8S16 p17-22, p37, p49-50",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "The seven components are distinct from their relationships and effects. Space includes physical arrangement, its 2D rendering and display shape. Light/dark separation makes edges visible, and a changed outline changes shape.",
+    "parts": [
+      {
+        "id": "framework",
+        "skill": "visual-components-reconstruction",
+        "label": "Reconstruct Block’s complete seven-component set.",
+        "type": "set",
+        "o": [
+          "Exposure",
+          "Space",
+          "Harmony",
+          "Line",
+          "Shape",
+          "Story",
+          "Tone",
+          "Color",
+          "Attention",
+          "Movement",
+          "Rhythm",
+          "Perspective"
+        ],
+        "answers": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          9,
+          10
+        ]
+      },
+      {
+        "id": "space",
+        "skill": "space-three-meanings",
+        "label": "Which production log correctly distinguishes all three meanings of space?",
+        "type": "choice",
+        "o": [
+          "Repositioning the subject changes the physical set; cropping changes its 2D image; a different display proportion changes screen shape.",
+          "Cropping changes physical space; repositioning the subject changes only the flattened image; display proportion changes screen shape.",
+          "Repositioning changes physical space; changing display proportions changes only the image; cropping changes the screen’s shape."
+        ],
+        "a": 0
+      },
+      {
+        "id": "tone-shape",
+        "skill": "tone-and-shape-application",
+        "label": "The subject outline disappears into its backdrop, and an otherwise soft composition gains a jagged badge. Which account follows the lecture?",
+        "type": "choice",
+        "o": [
+          "Change hue at equal lightness to restore the missing tonal edge; treat the jagged outline as a change in shape.",
+          "Separate foreground/background lightness to restore the edge; treat the jagged outline as a change in shape.",
+          "Separate foreground/background lightness to restore the edge; treat the new jagged outline as movement contrast."
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-pillars-b",
+    "concept": "pillars",
+    "form": "b",
+    "type": "bundle",
+    "q": "Plan the visual system for this new scene.",
+    "givens": "A harbor rescue explainer shows a buoy before distant cranes, a rectangular map inset, and a rescue boat crossing the frame. It must also fit a wide station display.",
+    "cite": "W8S16 p17-22, p37, p49-50",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "The seven components are distinct from their relationships and effects. Space includes physical arrangement, its 2D rendering and display shape. Light/dark separation makes edges visible, and a changed outline changes shape.",
+    "parts": [
+      {
+        "id": "framework",
+        "skill": "visual-components-reconstruction",
+        "label": "Reconstruct Block’s complete seven-component set.",
+        "type": "set",
+        "o": [
+          "Rhythm",
+          "Mood",
+          "Tone",
+          "Shape",
+          "Space",
+          "Closure",
+          "Movement",
+          "Line",
+          "Color",
+          "Contrast",
+          "Attention",
+          "Exposure"
+        ],
+        "answers": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "id": "space",
+        "skill": "space-three-meanings",
+        "label": "Which production log correctly distinguishes all three meanings of space?",
+        "type": "choice",
+        "o": [
+          "Repositioning the subject changes the physical set; cropping changes its 2D image; a different display proportion changes screen shape.",
+          "Cropping changes physical space; repositioning the subject changes only the flattened image; display proportion changes screen shape.",
+          "Repositioning changes physical space; changing display proportions changes only the image; cropping changes the screen’s shape."
+        ],
+        "a": 0
+      },
+      {
+        "id": "tone-shape",
+        "skill": "tone-and-shape-application",
+        "label": "The subject outline disappears into its backdrop, and an otherwise soft composition gains a jagged badge. Which account follows the lecture?",
+        "type": "choice",
+        "o": [
+          "Change hue at equal lightness to restore the missing tonal edge; treat the jagged outline as a change in shape.",
+          "Separate foreground/background lightness to restore the edge; treat the jagged outline as a change in shape.",
+          "Separate foreground/background lightness to restore the edge; treat the new jagged outline as movement contrast."
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "transfer-contrast-affinity-a",
+    "concept": "contrast-affinity",
+    "form": "a",
+    "type": "bundle",
+    "q": "Choose a revision for a transit-ticket kiosk.",
+    "givens": "Four square fare tiles share equal brightness, equal spacing and upward arrows. The selected ticket should stand out while the surrounding interface remains calm. A looping header currently has every arrow moving upward at the same speed.",
+    "cite": "W8S16 p20; W9S18 p49, p51-53",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Similarity supplies a controlled baseline; a local difference in shape, tone or motion can guide attention. A consistent fast motion remains affinity; an abrupt reversal is contrast.",
+    "parts": [
+      {
+        "id": "baseline",
+        "skill": "affinity-recognition",
+        "label": "What does the current tile group primarily establish?",
+        "type": "choice",
+        "o": [
+          "Tonal contrast between the pale tiles and the darker page surrounding them.",
+          "Shape, tone and spacing affinity within the repeated tile group.",
+          "Movement contrast between the moving header and the stationary fare tiles."
+        ],
+        "a": 1
+      },
+      {
+        "id": "revision",
+        "skill": "contrast-selective-application",
+        "label": "Which revisions can distinguish the selected tile without making every tile compete?",
+        "type": "set",
+        "o": [
+          "Give only the selection a circular outline among squares.",
+          "Increase only the selection’s light/dark difference from the backdrop.",
+          "Enlarge all four tiles equally within the repeated grid.",
+          "Give every tile the same bright contrasting border."
+        ],
+        "answers": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "motion",
+        "skill": "contrast-beyond-color",
+        "label": "Which header change creates contrast between arrows after the change is established?",
+        "type": "choice",
+        "o": [
+          "Gradually double all arrows’ speeds together, then maintain their matched upward travel.",
+          "Keep the matching upward travel.",
+          "Make one arrow abruptly reverse while the others continue upward."
+        ],
+        "a": 2
+      },
+      {
+        "id": "effect",
+        "skill": "contrast-attention-intensity",
+        "label": "What is the intended result of a single conspicuous difference?",
+        "type": "choice",
+        "o": [
+          "Concentrate initial attention and stronger visual reaction at the selected tile.",
+          "Lower local intensity by making the selection follow its neighbors’ visual pattern.",
+          "Spread emphasis across the grid by increasing every tile’s shared brightness."
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-contrast-affinity-b",
+    "concept": "contrast-affinity",
+    "form": "b",
+    "type": "bundle",
+    "q": "Resolve a visual hierarchy in a monochrome repair film.",
+    "givens": "A bench holds five identical pale rectangular tools against a dark mat. All lie parallel and enter frame together at a matched pace. The final tool is the one needed to solve the problem. Color changes are unavailable.",
+    "cite": "W8S16 p20; W9S18 p49, p51-53",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Contrast concerns difference across the visual components, including line, tone and movement. Its intended attention effect is distinct from a promised business outcome.",
+    "parts": [
+      {
+        "id": "baseline",
+        "skill": "affinity-recognition",
+        "label": "Which property currently creates affinity?",
+        "type": "choice",
+        "o": [
+          "The tools share orientation, outline and movement within their group.",
+          "The pale tool group contrasts tonally with the dark surface beneath it.",
+          "The moving group differs from the stationary bench on which it appears."
+        ],
+        "a": 0
+      },
+      {
+        "id": "revision",
+        "skill": "contrast-selective-application",
+        "label": "Select revisions that isolate the needed tool through a specific difference.",
+        "type": "set",
+        "o": [
+          "Rotate only that tool diagonally across the parallel group.",
+          "Keep neighbors dim while making the needed tool brighter.",
+          "Increase spacing equally between all five tools.",
+          "Give every tool a matching bright outline against the mat."
+        ],
+        "answers": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "motion",
+        "skill": "contrast-beyond-color",
+        "label": "Which version most increases movement intensity at the solution?",
+        "type": "choice",
+        "o": [
+          "Every tool continues at a higher but matched speed.",
+          "The needed tool abruptly advances against the others’ retreat.",
+          "Every tool slows together smoothly and stays aligned."
+        ],
+        "a": 1
+      },
+      {
+        "id": "effect",
+        "skill": "contrast-attention-intensity",
+        "label": "Which rationale supports the revision?",
+        "type": "choice",
+        "o": [
+          "Emphasize the complete group by giving every tool a matching strong outline.",
+          "Strengthen predictability by keeping the selected tool aligned with its neighbors.",
+          "Use a local difference against the established similarity to attract attention and heighten reaction."
+        ],
+        "a": 2
+      }
+    ]
+  },
+  {
+    "id": "transfer-linear-motif-a",
+    "concept": "linear-motif",
+    "form": "a",
+    "type": "bundle",
+    "q": "Read the composition before revising it.",
+    "givens": "A greenhouse seed supplier commissioned this poster to direct attention to the pale seed packet. Inspect the composition itself before choosing a reduction.",
+    "cite": "W8S16 p37-41, p46",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Linear motif reduces actual and implied alignments to a useful skeleton. Closure connects separated points; directions guide attention, and repeated stationary lines establish rhythm.",
+    "parts": [
+      {
+        "id": "extraction",
+        "skill": "linear-motif-extraction",
+        "label": "Which reduction preserves the strongest continuous attention route toward the pale subject?",
+        "type": "choice",
+        "o": [
+          "A rising alignment of separated blue points at the right.",
+          "Broad diagonal edges rising from lower left toward upper middle.",
+          "Thin horizontal bands extending across the bottom of the frame."
+        ],
+        "a": 1
+      },
+      {
+        "id": "closure",
+        "skill": "line-closure",
+        "label": "Which feature requires closure to perceive a connecting line?",
+        "type": "choice",
+        "o": [
+          "The broad continuous edges leading toward the pale subject.",
+          "The thin parallel bands extending across the lower frame.",
+          "The separated colored points aligned along the right side."
+        ],
+        "a": 2
+      },
+      {
+        "id": "direction",
+        "skill": "line-attention-direction",
+        "label": "The pale subject moves to the opposite corner. Which revision preserves the dominant edges’ attention job?",
+        "type": "choice",
+        "o": [
+          "Redirect the dominant edges toward the subject’s new position.",
+          "Retain their old endpoint and increase the edges’ brightness.",
+          "Retain their endpoint and add more equally spaced parallel edges."
+        ],
+        "a": 0
+      },
+      {
+        "id": "order",
+        "skill": "line-direction-intensity",
+        "label": "Which comparison fits the lecture’s frame-relative model?",
+        "type": "choice",
+        "o": [
+          "The shared diagonal direction creates more order relative to the screen than the horizontal supports do.",
+          "The diagonals depart from frame-aligned supports, which supply an orderly horizontal/vertical baseline.",
+          "The parallel edges share direction, so their similarity cancels their contrast with the frame."
+        ],
+        "a": 1
+      },
+      {
+        "id": "density",
+        "skill": "line-static-rhythm",
+        "label": "The lower bands become a repeated pattern. Which treatment creates a slower regular rhythm?",
+        "type": "choice",
+        "o": [
+          "Many narrowly spaced bars with changing gaps.",
+          "A few bars with equal intervals between neighbors.",
+          "Many clustered bars separated by unequal empty areas."
+        ],
+        "a": 1
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Composed poster with pale subject, colored structures, separate points and supports\"><rect width=\"420\" height=\"220\" fill=\"#172333\"/><path d=\"M35 175L225 45M55 175L240 45\" stroke=\"#ffbf69\" stroke-width=\"8\"/><circle cx=\"250\" cy=\"37\" r=\"18\" fill=\"#fff\"/><circle cx=\"300\" cy=\"120\" r=\"7\" fill=\"#72ddf7\"/><circle cx=\"335\" cy=\"90\" r=\"7\" fill=\"#72ddf7\"/><circle cx=\"370\" cy=\"60\" r=\"7\" fill=\"#72ddf7\"/><path d=\"M20 193H390M20 205H390\" stroke=\"#78958d\" stroke-width=\"3\"/><path d=\"M80 15V150M115 15V120\" stroke=\"#78958d\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "id": "transfer-linear-motif-b",
+    "concept": "linear-motif",
+    "form": "b",
+    "type": "bundle",
+    "q": "Read the composition before revising it.",
+    "givens": "A night market commissioned this poster to direct attention to the pale entrance sign. Inspect the composition itself before choosing a reduction.",
+    "cite": "W8S16 p37-41, p46",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Linear motif reduces actual and implied alignments to a useful skeleton. Closure connects separated points; directions guide attention, and repeated stationary lines establish rhythm.",
+    "parts": [
+      {
+        "id": "extraction",
+        "skill": "linear-motif-extraction",
+        "label": "Which reduction preserves the strongest continuous attention route toward the pale subject?",
+        "type": "choice",
+        "o": [
+          "A descending alignment of separated blue points at the right.",
+          "Broad diagonal edges descending from upper left toward lower middle.",
+          "Thin horizontal bands extending across the bottom of the frame."
+        ],
+        "a": 1
+      },
+      {
+        "id": "closure",
+        "skill": "line-closure",
+        "label": "Which feature requires closure to perceive a connecting line?",
+        "type": "choice",
+        "o": [
+          "The broad continuous edges leading toward the pale subject.",
+          "The thin parallel bands extending across the lower frame.",
+          "The separated colored points aligned along the right side."
+        ],
+        "a": 2
+      },
+      {
+        "id": "direction",
+        "skill": "line-attention-direction",
+        "label": "The pale subject moves to the opposite corner. Which revision preserves the dominant edges’ attention job?",
+        "type": "choice",
+        "o": [
+          "Redirect the dominant edges toward the subject’s new position.",
+          "Retain their old endpoint and increase the edges’ brightness.",
+          "Retain their endpoint and add more equally spaced parallel edges."
+        ],
+        "a": 0
+      },
+      {
+        "id": "order",
+        "skill": "line-direction-intensity",
+        "label": "Which comparison fits the lecture’s frame-relative model?",
+        "type": "choice",
+        "o": [
+          "The shared diagonal direction creates more order relative to the screen than the horizontal supports do.",
+          "The diagonals depart from frame-aligned supports, which supply an orderly horizontal/vertical baseline.",
+          "The parallel edges share direction, so their similarity cancels their contrast with the frame."
+        ],
+        "a": 1
+      },
+      {
+        "id": "density",
+        "skill": "line-static-rhythm",
+        "label": "The lower bands become a repeated pattern. Which treatment creates a slower regular rhythm?",
+        "type": "choice",
+        "o": [
+          "Many narrowly spaced bars with changing gaps.",
+          "A few bars with equal intervals between neighbors.",
+          "Many clustered bars separated by unequal empty areas."
+        ],
+        "a": 1
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Composed poster with pale subject, colored structures, separate points and supports\"><rect width=\"420\" height=\"220\" fill=\"#172333\"/><path d=\"M35 40L225 165M35 57L215 177\" stroke=\"#ffbf69\" stroke-width=\"8\"/><rect x=\"238\" y=\"165\" width=\"28\" height=\"28\" fill=\"#fff\"/><circle cx=\"300\" cy=\"45\" r=\"7\" fill=\"#72ddf7\"/><circle cx=\"335\" cy=\"80\" r=\"7\" fill=\"#72ddf7\"/><circle cx=\"370\" cy=\"115\" r=\"7\" fill=\"#72ddf7\"/><path d=\"M20 193H390M20 205H390\" stroke=\"#78958d\" stroke-width=\"3\"/><path d=\"M80 15V150M115 15V120\" stroke=\"#78958d\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "id": "transfer-color-a",
+    "concept": "color",
+    "form": "a",
+    "type": "bundle",
+    "q": "Audit the color controls and the agency’s rationale.",
+    "givens": "A conservation lab builds a dark green monitoring screen. Sample A is H=120, S=70, B=35; B is H=120, S=20, B=35; C is H=120, S=70, B=85. It needs a subdued backdrop and a prominent reading.",
+    "cite": "W9S18 p13-39",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Hue is wheel position, saturation is vividness, and brightness is lightness. The ten association groups are Swain’s strategic examples, not guaranteed or universal psychological effects.",
+    "parts": [
+      {
+        "id": "controls",
+        "skill": "color-hbs-discrimination",
+        "label": "Which diagnosis matches the numeric swatches?",
+        "type": "choice",
+        "o": [
+          "B differs by hue; C differs by saturation.",
+          "B differs by saturation; C differs by brightness.",
+          "B differs by brightness; C differs by hue."
+        ],
+        "a": 1
+      },
+      {
+        "id": "application",
+        "skill": "color-hbs-application",
+        "label": "Which swatch allocation creates a muted backdrop and a lighter reading while retaining the original green hue?",
+        "type": "choice",
+        "o": [
+          "Use B for the background and C for the reading.",
+          "Use A for the background and C for the reading.",
+          "Use B for the background and A for the reading."
+        ],
+        "a": 0
+      },
+      {
+        "id": "associations-one",
+        "skill": "color-course-associations-warm-green",
+        "label": "For a portfolio of lab, outdoor and public-event brands, select every pairing that occurs in Swain’s association list.",
+        "type": "set",
+        "o": [
+          "Red-danger, passion",
+          "Orange-friendly, fun",
+          "Yellow-intellect, concentration",
+          "Green-health, environment",
+          "Yellow-mystery, prestige",
+          "Orange-science, purity"
+        ],
+        "answers": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "associations-two",
+        "skill": "color-course-associations-blue-purple",
+        "label": "Which additional brand briefs fit the taught pairings?",
+        "type": "set",
+        "o": [
+          "Blue-professional, refreshing",
+          "Purple-romance, abundance",
+          "Blue-danger, passion",
+          "Purple-cleanliness, science"
+        ],
+        "answers": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "associations-three",
+        "skill": "color-course-associations-neutrals-pink",
+        "label": "Select the remaining source-supported pairings, treating them as course associations rather than universal audience responses.",
+        "type": "set",
+        "o": [
+          "Pink-innocence, optimism, femininity",
+          "Brown-outdoors, restraint, trust, earthy",
+          "White-spirituality, science, purity, cleanliness",
+          "Black-luxury, prestige, strength, mystery",
+          "Brown-refreshment, femininity",
+          "White-danger, abundance"
+        ],
+        "answers": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transfer-color-b",
+    "concept": "color",
+    "form": "b",
+    "type": "bundle",
+    "q": "Audit the color controls and the agency’s rationale.",
+    "givens": "An astronomy ticket app uses blue. Swatch X is H=240, S=65, B=40; Y is H=270, S=65, B=40; Z is H=240, S=15, B=40. Its color identity may change, but its background should become quieter.",
+    "cite": "W9S18 p13-39",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Hue is wheel position, saturation is vividness, and brightness is lightness. The ten association groups are Swain’s strategic examples, not guaranteed or universal psychological effects.",
+    "parts": [
+      {
+        "id": "controls",
+        "skill": "color-hbs-discrimination",
+        "label": "Which diagnosis matches the numeric swatches?",
+        "type": "choice",
+        "o": [
+          "Y differs by brightness; Z differs by hue.",
+          "Y differs by hue; Z differs by saturation.",
+          "Y differs by saturation; Z differs by brightness."
+        ],
+        "a": 1
+      },
+      {
+        "id": "application",
+        "skill": "color-hbs-application",
+        "label": "Which plan mutes the background while retaining its original blue hue, then makes the action lighter without increasing saturation?",
+        "type": "choice",
+        "o": [
+          "Use Z for the background; raise the action’s B while holding H=240 and S=65.",
+          "Use Y for the background; raise the action’s B while holding H=240 and S=65.",
+          "Use Z for the background; raise the action’s S while holding H=240 and B=40."
+        ],
+        "a": 0
+      },
+      {
+        "id": "associations-one",
+        "skill": "color-course-associations-warm-green",
+        "label": "The agency is choosing hues for four new brands. Which proposals use Swain’s taught associations?",
+        "type": "set",
+        "o": [
+          "Green for growth and peace",
+          "Yellow for joy and attention",
+          "Orange for warmth and energy",
+          "Red for love and energy",
+          "Green for mystery and innocence",
+          "Red for cleanliness and concentration"
+        ],
+        "answers": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "associations-two",
+        "skill": "color-course-associations-blue-purple",
+        "label": "Which agency rationales match the source?",
+        "type": "set",
+        "o": [
+          "Purple can support luxury and success.",
+          "Blue can support trustworthiness and calm.",
+          "Blue can support romance and abundance.",
+          "Purple can support science and cleanliness."
+        ],
+        "answers": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "associations-three",
+        "skill": "color-course-associations-neutrals-pink",
+        "label": "Select every source-aligned rationale for the remaining briefs.",
+        "type": "set",
+        "o": [
+          "Pink can support optimism and innocence.",
+          "Brown can support an outdoor, restrained brand.",
+          "White can support a science-and-cleanliness brief.",
+          "Black can support a strength-and-mystery brief.",
+          "Pink can support professionalism and refreshment.",
+          "Black can support joy and concentration."
+        ],
+        "answers": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transfer-color-story-a",
+    "concept": "color-story",
+    "form": "a",
+    "type": "bundle",
+    "q": "Plan an archive-theft short film and its ticket page.",
+    "givens": "The opening follows a detached investigator in a blue/cyan office. A separate storyline follows a witness in amber/orange street light. The climax needs an abrupt clash; the ticket page needs continuity with one conspicuous action. Use the traditional course color wheel.",
+    "cite": "W9S18 p36-43",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Analogous groups can stabilize a scene; complementary hues introduce contrast. Recurring palettes distinguish worlds, and planned change across narrative events supports a character arc.",
+    "parts": [
+      {
+        "id": "worlds",
+        "skill": "palette-narrative-worlds",
+        "label": "What job can the two recurring palettes perform?",
+        "type": "choice",
+        "o": [
+          "Assign one palette to moral reliability and the other to moral uncertainty throughout the story.",
+          "Differentiate the story worlds and their emotional conditions as the film cuts between threads.",
+          "Unify the threads chiefly through equal saturation despite their distinct recurring hue groups."
+        ],
+        "a": 1
+      },
+      {
+        "id": "relations",
+        "skill": "palette-relationships",
+        "label": "Which relationship diagnosis is correct?",
+        "type": "choice",
+        "o": [
+          "Blue/cyan and amber/orange form analogous groups; blue/orange form a complementary pair.",
+          "Blue/cyan and amber/orange form complementary groups; blue/orange form an analogous pair.",
+          "Each thread uses an analogous group, so the hue relationship between the threads is analogous too."
+        ],
+        "a": 0
+      },
+      {
+        "id": "climax",
+        "skill": "palette-emotional-application",
+        "label": "Which climax palette best introduces a deliberate hue clash?",
+        "type": "choice",
+        "o": [
+          "Make the blue/cyan group more vivid while keeping its neighboring hue relationship.",
+          "Put saturated blue and orange together so opposing hues clash inside one frame.",
+          "Create a light/dark split within muted blue while holding the scene’s hue group constant."
+        ],
+        "a": 1
+      },
+      {
+        "id": "page",
+        "skill": "palette-attention-versus-continuity",
+        "label": "Which page plan preserves hue continuity in the fields while reserving a contrasting hue for the action?",
+        "type": "choice",
+        "o": [
+          "Repeat a blue/orange contrast in every section and give the action that same recurring treatment.",
+          "Keep neighboring blue/cyan fields and reserve an orange accent for the booking action.",
+          "Keep neighboring blue/cyan fields and identify the action through spacing while matching its hue and tone."
+        ],
+        "a": 1
+      },
+      {
+        "id": "arc",
+        "skill": "palette-change-over-time",
+        "label": "The witness moves from isolation to connection. Which evidence would best support a deliberate color arc?",
+        "type": "choice",
+        "o": [
+          "Link the palette transition to connection and sustain it through that character’s later scenes.",
+          "Switch both threads together at the film midpoint to maintain a synchronized overall palette.",
+          "Keep the character palette fixed and let each new location’s color carry the change instead."
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-color-story-b",
+    "concept": "color-story",
+    "form": "b",
+    "type": "bundle",
+    "q": "Design the visual arc of a community-radio launch.",
+    "givens": "One thread shows a volunteer isolated in blue/blue-green rooms; another shows a welcoming street broadcast in red-orange/orange light. The site’s green/yellow-green fields should stay coherent while its Join action stands out. The final scene brings the volunteer into the broadcast. Use the traditional course color wheel.",
+    "cite": "W9S18 p36-43",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Color relationships and saturation are different controls. A planned palette transition can communicate connection; it needs story context rather than a universal equation between a hue and an emotion.",
+    "parts": [
+      {
+        "id": "worlds",
+        "skill": "palette-narrative-worlds",
+        "label": "Why keep the threads’ palettes consistent before the meeting?",
+        "type": "choice",
+        "o": [
+          "Help viewers recognize the two worlds and their emotional conditions across cuts.",
+          "Preserve the volunteer’s cool identity through later scenes even when the emotional state changes.",
+          "Unify both threads chiefly by their neighboring-hue relationships rather than their distinct palettes."
+        ],
+        "a": 0
+      },
+      {
+        "id": "relations",
+        "skill": "palette-relationships",
+        "label": "Which description fits the palette relationships?",
+        "type": "choice",
+        "o": [
+          "Both neighboring thread groups are complementary; red/green form an analogous pair.",
+          "Both thread groups are analogous; red/green form a complementary pair.",
+          "Each thread uses analogous hues, so any red/green combination belongs to that same relationship."
+        ],
+        "a": 1
+      },
+      {
+        "id": "climax",
+        "skill": "palette-emotional-application",
+        "label": "A brief disagreement needs stronger hue tension within one frame. Which proposal applies the course relationship?",
+        "type": "choice",
+        "o": [
+          "Put red beside green at visible intensity to oppose the hues.",
+          "Put vivid orange beside red-orange to intensify the neighboring group.",
+          "Put a very light blue beside a dark blue to intensify tonal separation."
+        ],
+        "a": 0
+      },
+      {
+        "id": "page",
+        "skill": "palette-attention-versus-continuity",
+        "label": "Which page plan preserves hue continuity in the fields while reserving a contrasting hue for the action?",
+        "type": "choice",
+        "o": [
+          "Match Join to the neighboring green fields and identify it through spacing instead of hue contrast.",
+          "Repeat a red/green pair in every section and give Join the same treatment as other elements.",
+          "Retain neighboring green fields and reserve a red accent for the Join action."
+        ],
+        "a": 2
+      },
+      {
+        "id": "arc",
+        "skill": "palette-change-over-time",
+        "label": "Which production choice makes the final palette serve the narrative?",
+        "type": "choice",
+        "o": [
+          "Move the volunteer into the broadcast’s warm palette at connection and sustain that change afterward.",
+          "Shift both threads to warm colors at equal time intervals to synchronize the overall film palette.",
+          "Keep the volunteer cool through the meeting and reserve warm colors as the broadcast’s fixed location identity."
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-movement-a",
+    "concept": "movement",
+    "form": "a",
+    "type": "bundle",
+    "q": "Diagnose the film’s movement and choose a resolution.",
+    "givens": "In a miniature train film: shot 1 locks the camera while a trolley crosses; shot 2 physically dollies toward a still conductor; shot 3 holds a still map while attention shifts from a bright station dot to a route label. In shot 4 a large moving backdrop makes a fixed foreground signal seem to drift.",
+    "cite": "W9S18 p44-49",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Object, camera and viewer attention provide movement. Induced movement specifically concerns a stationary object appearing to move relative to a moving neighbor. Matched paths and pace create affinity; conflict creates contrast.",
+    "parts": [
+      {
+        "id": "sources",
+        "skill": "movement-three-sources",
+        "label": "Assign the primary movement sources in shots 1, 2 and 3.",
+        "type": "choice",
+        "o": [
+          "Camera; viewer attention; object.",
+          "Object; camera; viewer attention.",
+          "Viewer attention; object; camera."
+        ],
+        "a": 1
+      },
+      {
+        "id": "induced",
+        "skill": "movement-induced-relative",
+        "label": "Which explanation fits shot 4?",
+        "type": "choice",
+        "o": [
+          "The stationary marker’s apparent drift is object movement because its screen location seems to change.",
+          "The moving surround changes the relative reference, making its stationary neighbor appear to move.",
+          "The effect is attention movement because looking between surround and marker changes the perceived relation."
+        ],
+        "a": 1
+      },
+      {
+        "id": "camera",
+        "skill": "movement-camera-emotion",
+        "label": "The director wants intimacy or tension around the still subject. Which revision follows the lecture?",
+        "type": "choice",
+        "o": [
+          "Move the camera physically closer to the still subject during the emotional beat.",
+          "Move the camera sideways at a fixed distance to reveal more of the surrounding space.",
+          "Hold a wide fixed frame while a foreground subject crosses toward the main figure."
+        ],
+        "a": 0
+      },
+      {
+        "id": "resolution",
+        "skill": "movement-affinity-contrast",
+        "label": "The problem scene has opposing paths and abrupt speed changes. Which resolution creates movement affinity?",
+        "type": "choice",
+        "o": [
+          "Retain opposing directions but slow the subjects to the same speed.",
+          "Retain abrupt trajectories but give the camera a smooth tracking path.",
+          "Align the subjects’ direction and pace and match them with smooth camera motion."
+        ],
+        "a": 2
+      },
+      {
+        "id": "attention",
+        "skill": "movement-priority-application",
+        "label": "A tiny animated corner icon competes with a stationary important instruction. Under Swain’s attention model, what is the best diagnosis?",
+        "type": "choice",
+        "o": [
+          "Reduce peripheral motion or place it along the instruction’s intended attention path.",
+          "Enlarge the instruction while leaving the corner animation as the first moving element.",
+          "Synchronize the peripheral animation to create a coherent moving border around the still instruction."
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "transfer-movement-b",
+    "concept": "movement",
+    "form": "b",
+    "type": "bundle",
+    "q": "Diagnose the film’s movement and choose a resolution.",
+    "givens": "In an aquarium film: shot 1 fixes the lens while a fish crosses; shot 2 physically tracks toward a stationary diver mannequin; shot 3 holds a still poster as attention travels from a bright fish illustration to its warning. In shot 4 a moving striped surround makes a fixed central marker appear to slide.",
+    "cite": "W9S18 p44-49",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Object, camera and viewer attention provide movement. Induced movement specifically concerns a stationary object appearing to move relative to a moving neighbor. Matched paths and pace create affinity; conflict creates contrast.",
+    "parts": [
+      {
+        "id": "sources",
+        "skill": "movement-three-sources",
+        "label": "Assign the primary movement sources in shots 1, 2 and 3.",
+        "type": "choice",
+        "o": [
+          "The fish supplies object motion, the physical lens track supplies camera motion, and the poster supplies a path for viewer attention.",
+          "All three require the aquarium and poster themselves to move.",
+          "The fish crossing is camera motion; the lens track is attention motion; the still poster is object motion."
+        ],
+        "a": 0
+      },
+      {
+        "id": "induced",
+        "skill": "movement-induced-relative",
+        "label": "Which explanation fits shot 4?",
+        "type": "choice",
+        "o": [
+          "The moving surround changes the relative reference, making its stationary neighbor appear to move.",
+          "The effect is attention movement because looking between surround and marker changes the perceived relation.",
+          "The stationary marker’s apparent drift is object movement because its screen location seems to change."
+        ],
+        "a": 0
+      },
+      {
+        "id": "camera",
+        "skill": "movement-camera-emotion",
+        "label": "The director wants intimacy or tension around the still subject. Which revision follows the lecture?",
+        "type": "choice",
+        "o": [
+          "Move the camera sideways at a fixed distance to reveal more of the surrounding space.",
+          "Hold a wide fixed frame while a foreground subject crosses toward the main figure.",
+          "Move the camera physically closer to the still subject during the emotional beat."
+        ],
+        "a": 2
+      },
+      {
+        "id": "resolution",
+        "skill": "movement-affinity-contrast",
+        "label": "The problem scene has opposing paths and abrupt speed changes. Which resolution creates movement affinity?",
+        "type": "choice",
+        "o": [
+          "Retain abrupt trajectories but give the camera a smooth tracking path.",
+          "Align the subjects’ direction and pace and match them with smooth camera motion.",
+          "Retain opposing directions but slow the subjects to the same speed."
+        ],
+        "a": 1
+      },
+      {
+        "id": "attention",
+        "skill": "movement-priority-application",
+        "label": "A tiny animated corner icon competes with a stationary important instruction. Under Swain’s attention model, what is the best diagnosis?",
+        "type": "choice",
+        "o": [
+          "Enlarge the instruction while leaving the corner animation as the first moving element.",
+          "Synchronize the peripheral animation to create a coherent moving border around the still instruction.",
+          "Reduce peripheral motion or place it along the instruction’s intended attention path."
+        ],
+        "a": 2
+      }
+    ]
+  },
+  {
+    "id": "transfer-rhythm-a",
+    "concept": "rhythm",
+    "form": "a",
+    "type": "bundle",
+    "q": "Predict the edit, then choose a purposeful break.",
+    "givens": "A clock-repair film alternates a hands close-up (A) and a bench wide shot (B). Read the unlabeled editing pattern below. Each rectangle is a shot; boundary numbers are elapsed seconds.",
+    "cite": "W9S18 p50-53",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Equal shot lengths establish tempo affinity and alternating subjects establish an expectation. A longer discovery shot breaks that baseline; fast and slow describe pace, not by themselves contrast or affinity.",
+    "parts": [
+      {
+        "id": "prediction",
+        "skill": "rhythm-alternation-prediction",
+        "label": "If the established visual pattern continues, which shot appears next?",
+        "type": "choice",
+        "o": [
+          "A",
+          "B",
+          "A and B overlaid"
+        ],
+        "a": 0
+      },
+      {
+        "id": "timing",
+        "skill": "rhythm-tempo-prediction",
+        "label": "At what elapsed second would that next shot end if timing also continues?",
+        "type": "number",
+        "answer": 10,
+        "tolerance": 0.01
+      },
+      {
+        "id": "framework",
+        "skill": "rhythm-framework-reconstruction",
+        "label": "Which mechanisms are operating in this timeline?",
+        "type": "set",
+        "o": [
+          "Repetition of a consistent pattern.",
+          "A steady tempo.",
+          "Back-and-forth alternation.",
+          "An abrupt change in tempo already visible.",
+          "Random timing with no expectation."
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "break",
+        "skill": "rhythm-purposeful-break",
+        "label": "The key discovery should feel like a distinct pause after the established sequence. Which edit serves that goal?",
+        "type": "choice",
+        "o": [
+          "Continue exactly the same shot lengths throughout the discovery.",
+          "Hold the discovery shot much longer than the established duration.",
+          "Speed every shot uniformly from the beginning and maintain that pace without a change at discovery."
+        ],
+        "a": 1
+      },
+      {
+        "id": "transfer",
+        "skill": "rhythm-static-and-moving",
+        "label": "Which account transfers the same principle beyond this edit?",
+        "type": "choice",
+        "o": [
+          "Only music has rhythm; still images cannot.",
+          "A fast steady sequence is always contrast; a slow sequence is always affinity.",
+          "Repeated still-image spacing or recurring movement can establish rhythm too; a break in an established pattern creates contrast."
+        ],
+        "a": 2
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 279 145\" role=\"img\" aria-label=\"Editing timeline showing shot letters and boundary times in seconds\"><rect width=\"279\" height=\"145\" fill=\"#172333\"/><rect x=\"20\" y=\"38\" width=\"56\" height=\"60\" fill=\"#264c66\" stroke=\"#fff\"/><text x=\"48.0\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"14\">A</text><text x=\"20\" y=\"120\" fill=\"#fff\" font-size=\"11\">0</text><rect x=\"76\" y=\"38\" width=\"56\" height=\"60\" fill=\"#264c66\" stroke=\"#fff\"/><text x=\"104.0\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"14\">B</text><text x=\"76\" y=\"120\" fill=\"#fff\" font-size=\"11\">2</text><rect x=\"132\" y=\"38\" width=\"56\" height=\"60\" fill=\"#264c66\" stroke=\"#fff\"/><text x=\"160.0\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"14\">A</text><text x=\"132\" y=\"120\" fill=\"#fff\" font-size=\"11\">4</text><rect x=\"188\" y=\"38\" width=\"56\" height=\"60\" fill=\"#264c66\" stroke=\"#fff\"/><text x=\"216.0\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"14\">B</text><text x=\"188\" y=\"120\" fill=\"#fff\" font-size=\"11\">6</text><text x=\"244\" y=\"120\" fill=\"#fff\" font-size=\"11\">8s</text></svg>"
+  },
+  {
+    "id": "transfer-rhythm-b",
+    "concept": "rhythm",
+    "form": "b",
+    "type": "bundle",
+    "q": "Predict the edit, then choose a purposeful break.",
+    "givens": "A climbing film alternates a route wide shot (X) and a grip close-up (Y). Read the unlabeled editing pattern below. Each rectangle is a shot; boundary numbers are elapsed seconds.",
+    "cite": "W9S18 p50-53",
+    "hint": "Compare each proposed decision with the visible scene or stated production evidence. Reconstruct the course framework before choosing.",
+    "why": "Equal shot lengths establish tempo affinity and alternating subjects establish an expectation. A longer discovery shot breaks that baseline; fast and slow describe pace, not by themselves contrast or affinity.",
+    "parts": [
+      {
+        "id": "prediction",
+        "skill": "rhythm-alternation-prediction",
+        "label": "If the established visual pattern continues, which shot appears next?",
+        "type": "choice",
+        "o": [
+          "Y",
+          "X",
+          "X and Y overlaid"
+        ],
+        "a": 1
+      },
+      {
+        "id": "timing",
+        "skill": "rhythm-tempo-prediction",
+        "label": "At what elapsed second would that next shot end if timing also continues?",
+        "type": "number",
+        "answer": 15,
+        "tolerance": 0.01
+      },
+      {
+        "id": "framework",
+        "skill": "rhythm-framework-reconstruction",
+        "label": "Which mechanisms are operating in this timeline?",
+        "type": "set",
+        "o": [
+          "The X/Y shot sequence repeats.",
+          "Every rectangle lasts the same amount of time.",
+          "The view switches back and forth between route and grip.",
+          "The shown shot durations already accelerate.",
+          "No recurring visual pattern can be inferred."
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "break",
+        "skill": "rhythm-purposeful-break",
+        "label": "The key discovery should feel like a distinct pause after the established sequence. Which edit serves that goal?",
+        "type": "choice",
+        "o": [
+          "Keep each discovery shot at the established three seconds.",
+          "Pause on the discovery for substantially more than three seconds.",
+          "Use uniformly short shots from the opening onward, with no special duration at the discovery."
+        ],
+        "a": 1
+      },
+      {
+        "id": "transfer",
+        "skill": "rhythm-static-and-moving",
+        "label": "Which account transfers the same principle beyond this edit?",
+        "type": "choice",
+        "o": [
+          "A row of climbing holds cannot establish rhythm until it moves.",
+          "Three-second timing has affinity only because it is slow.",
+          "Regular hold spacing and a repeated reach can also create a baseline; a sudden gap or hesitation can break it."
+        ],
+        "a": 2
+      }
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 391 145\" role=\"img\" aria-label=\"Editing timeline showing shot letters and boundary times in seconds\"><rect width=\"391\" height=\"145\" fill=\"#172333\"/><rect x=\"20\" y=\"38\" width=\"84\" height=\"60\" fill=\"#264c66\" stroke=\"#fff\"/><text x=\"62.0\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"14\">X</text><text x=\"20\" y=\"120\" fill=\"#fff\" font-size=\"11\">0</text><rect x=\"104\" y=\"38\" width=\"84\" height=\"60\" fill=\"#264c66\" stroke=\"#fff\"/><text x=\"146.0\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"14\">Y</text><text x=\"104\" y=\"120\" fill=\"#fff\" font-size=\"11\">3</text><rect x=\"188\" y=\"38\" width=\"84\" height=\"60\" fill=\"#264c66\" stroke=\"#fff\"/><text x=\"230.0\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"14\">X</text><text x=\"188\" y=\"120\" fill=\"#fff\" font-size=\"11\">6</text><rect x=\"272\" y=\"38\" width=\"84\" height=\"60\" fill=\"#264c66\" stroke=\"#fff\"/><text x=\"314.0\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"14\">Y</text><text x=\"272\" y=\"120\" fill=\"#fff\" font-size=\"11\">9</text><text x=\"356\" y=\"120\" fill=\"#fff\" font-size=\"11\">12s</text></svg>"
+  }
+]
